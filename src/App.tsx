@@ -14,27 +14,17 @@ type Person = {
 };
 const PEOPLE = raw as Person[];
 
-/* Editorial assets: exact person matches, source and reuse terms recorded.
-   No automatic name matching or generated portraits. */
-type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string };
-const pd = "Public domain (US government)";
-const portraits: Record<string, MediaAsset> = {
-  "Tony Xu": { file: "TechCrunch Disrupt San Francisco 2018 - day 1 (43784924924) (cropped).jpg", credit: "Kimberly White/Getty Images for TechCrunch; via TechCrunch", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/" },
-  "Sundar Pichai": { file: "Sundar Pichai (2023) cropped 2.jpg", credit: "Lukasz Kobus / European Commission; © European Union", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/" },
-  "Pete Buttigieg": { file: "Pete Buttigieg official photo.jpg", credit: "US Department of Transportation", license: pd },
-  "Susan Rice": { file: "Susan Rice official photo.jpg", credit: "Chuck Kennedy / White House", license: pd },
-  "Tom Cotton": { file: "Tom Cotton official Senate photo.jpg", credit: "U.S. Senate Photo Office", license: pd },
-  "Bobby Jindal": { file: "Bobby Jindal's official congressional portrait.jpg", credit: "United States Congress", license: pd },
-};
-const logos: Record<string, MediaAsset> = {
-  "Tony Xu": { file: "DoorDash Logo.svg", credit: "DoorDash", license: "Public domain text logo; trademark may apply" },
-  "Tan Hooi Ling": { file: "Grab Logo.svg", credit: "Grab Holdings Inc.", license: "Public domain text logo; trademark may apply" },
-  "Sundar Pichai": { file: "Google 2015 logo.png", credit: "Google Inc. (2015–2026 logo)", license: "Public domain text logo; trademark may apply" },
-  "Jane Fraser": { file: "Citi logo March 2023.svg", credit: "Citigroup", license: "Public domain text logo; trademark may apply" },
-};
+/* Source-reviewed media only. Candidate matches are never rendered automatically. */
+import manifest from "./editorial-media.json";
+type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; reviewed: string };
+const portraits = manifest.portraits as Record<string, MediaAsset | undefined>;
+const logos = manifest.logos as Record<string, MediaAsset | undefined>;
+const cached = import.meta.glob("./media-cache/*.json", { eager: true, import: "default" }) as Record<string, { data: string }>;
+const portrait = (p: Person) => portraits[String(p.id)];
+const logo = (p: Person) => logos[p.org];
 const assetFile = (a: MediaAsset) => encodeURIComponent(a.file.replaceAll(" ", "_"));
 const assetSource = (a: MediaAsset) => "https://commons.wikimedia.org/wiki/File:" + assetFile(a);
-const assetUrl = (a: MediaAsset, width: number) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + assetFile(a) + "?width=" + width;
+const assetUrl = (a: MediaAsset, width: number) => cached["./media-cache/" + a.file.replaceAll(" ", "_") + ".json"]?.data ?? "https://commons.wikimedia.org/wiki/Special:FilePath/" + assetFile(a) + "?width=" + width;
 
 function EditorialImage({ asset, alt, className, width }: { asset: MediaAsset; alt: string; className: string; width: number }) {
   const [failed, setFailed] = useState(false);
@@ -43,11 +33,11 @@ function EditorialImage({ asset, alt, className, width }: { asset: MediaAsset; a
 }
 
 function MediaCredits({ p }: { p: Person }) {
-  const items = ([["Portrait", portraits[p.n]], ["Logo", logos[p.n]]] as const).filter(([, a]) => !!a);
+  const items = ([["Portrait", portrait(p)], ["Logo", logo(p)]] as const).filter((entry): entry is readonly ["Portrait" | "Logo", MediaAsset] => Boolean(entry[1]));
   if (!items.length) return null;
   return <div className="mt-6 border-t pt-3 text-xs leading-relaxed text-muted-foreground">
     <p className="mb-1 font-medium text-foreground">Image credits</p>
-    {items.map(([label, a]) => <p key={label}>{label}: <a href={assetSource(a)} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · displayed with a crop." : "."}</p>)}
+    {items.map(([label, a]) => <p key={label}>{label}: <a href={assetSource(a)} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · resized and displayed with a crop." : "."}</p>)}
   </div>;
 }
 
@@ -93,7 +83,7 @@ function face(p: Person): React.CSSProperties {
 function CardFace({ p, big }: { p: Person; big?: boolean }) {
   return (
     <div className="relative h-full w-full overflow-hidden rounded-2xl" style={face(p)}>
-      {portraits[p.n] && <EditorialImage key={p.n} asset={portraits[p.n]} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-top" />}
+      {portrait(p) && <EditorialImage key={p.n} asset={portrait(p)!} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-top" />}
       <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/15" />
       <div className="absolute inset-0 flex flex-col justify-between p-4">
         <div className="flex items-start justify-between">
@@ -104,7 +94,7 @@ function CardFace({ p, big }: { p: Person; big?: boolean }) {
           <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/75">{FIELDS[p.s]}</p>
           <p className={`font-display mt-1 font-medium leading-[1.02] text-white ${big ? "text-[30px]" : "text-[24px]"}`} style={{ textWrap: "balance" }}>{p.n}</p>
           <div className="mt-1.5 flex items-center gap-2">
-            {logos[p.n] && <EditorialImage key={p.n} asset={logos[p.n]} alt="" width={250} className="h-6 max-w-[82px] shrink-0 rounded bg-white px-1.5 py-1 object-contain" />}
+            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" width={250} className="h-6 max-w-[82px] shrink-0 rounded bg-white px-1.5 py-1 object-contain" />}
             <p className="truncate text-[14px] font-light text-white/90">{p.org}</p>
           </div>
         </div>
@@ -316,7 +306,7 @@ export default function App() {
 
         {mode === "grid" && (
           <footer className="mx-auto grid w-full max-w-[1280px] gap-2 border-t px-5 py-6 text-[13px] font-light text-muted-foreground md:px-8">
-            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Selected cards use attributed editorial portraits and company logos; other cards retain abstract artwork. Logos identify organizations and do not imply endorsement.</p>
+            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Selected cards use source-reviewed editorial portraits and organization logos; other cards retain abstract artwork. Logos identify organizations and do not imply endorsement.</p>
             <p><b className="font-medium text-foreground">Sources.</b>{" "}
               <a className="text-foreground underline" href="https://en.wikipedia.org/wiki/List_of_former_employees_of_McKinsey_%26_Company">Wikipedia's list of former McKinsey employees</a>;{" "}
               <a className="text-foreground underline" href="https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns">McKinsey's 2023 list of alumni-founded unicorns</a>;{" "}
@@ -330,14 +320,14 @@ export default function App() {
           {person && (
             <div>
               <div className="relative h-56 w-full overflow-hidden" style={face(person)}>
-                {portraits[person.n] && <EditorialImage key={person.n} asset={portraits[person.n]} alt={person.n} width={500} className="absolute inset-0 h-full w-full object-cover object-[center_20%]" />}
+                {portrait(person) && <EditorialImage key={person.n} asset={portrait(person)!} alt={person.n} width={500} className="absolute inset-0 h-full w-full object-cover object-[center_20%]" />}
               </div>
               <div className="-mt-10 bg-gradient-to-b from-transparent to-[hsl(var(--popover))] px-5 pb-6 pt-10 sm:px-6" style={{ backgroundSize: "100% 40px", backgroundRepeat: "no-repeat" }}>
                 <SheetHeader className="space-y-1 text-left">
                   <p className="flag text-3xl leading-none" aria-hidden>{flag(person.c)}</p>
                   <SheetTitle className="font-display pt-2 text-[32px] font-medium leading-[1.02]">{person.n}</SheetTitle>
                   <SheetDescription className="text-[15px] text-foreground">{person.role}</SheetDescription>
-                  {logos[person.n] && <EditorialImage key={person.n} asset={logos[person.n]} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
+                  {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
                 </SheetHeader>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal" style={{ color: `var(--${person.s})`, borderColor: `var(--${person.s})` }}>{FIELDS[person.s]}</Badge>
