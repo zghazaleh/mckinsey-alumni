@@ -85,9 +85,30 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "reviewed": "2026-12-04"
     },
+    "45": {
+      "file": "Roelof Botha.jpg",
+      "credit": "TechCrunch / Dave Getzschman",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
     "46": {
       "file": "TechCrunch Disrupt NY 2016 - Day 3 (26348657713).jpg",
       "credit": "TechCrunch / Noam Galai",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "49": {
+      "file": "David O. Sacks.jpg",
+      "credit": "Robert Scoble",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "54": {
+      "file": "TomokoNambaJI1.jpg",
+      "credit": "Joi Ito",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "reviewed": "2026-12-04"
@@ -181,6 +202,43 @@
       "file": "Vodafone Logo.svg",
       "credit": "Giov.c / Vodafone",
       "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Novartis": {
+      "file": "Novartis-Logo-2023.svg",
+      "credit": "Novartis",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Morgan Stanley": {
+      "file": "Morgan Stanley Logo.png",
+      "credit": "Morgan Stanley / Jessica L Schnurr",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Wealthsimple": {
+      "file": "Wealthsimple 2026 logo.svg",
+      "credit": "Wealthsimple Technologies Inc.",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Rappi": {
+      "file": "Rappi logo.svg",
+      "credit": "Rappi",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "On": {
+      "file": "On-cloud-logo-white-background.svg",
+      "credit": "On AG / Rico-gtb",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Jumia": {
+      "file": "JumiaLogo (14).png",
+      "credit": "JumiaGroup",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "reviewed": "2026-12-04"
     }
   },
@@ -435,7 +493,7 @@
       "portraitQuery": "Vas Narasimhan",
       "logoQuery": "Novartis",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 28,
@@ -516,7 +574,7 @@
       "portraitQuery": "James Gorman",
       "logoQuery": "Morgan Stanley",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 37,
@@ -596,7 +654,7 @@
       "organization": "Sequoia Capital",
       "portraitQuery": "Roelof Botha",
       "logoQuery": "Sequoia Capital",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -632,7 +690,7 @@
       "organization": "Yammer",
       "portraitQuery": "David Sacks",
       "logoQuery": "Yammer",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -677,7 +735,7 @@
       "organization": "DeNA",
       "portraitQuery": "Tomoko Namba",
       "logoQuery": "DeNA",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -1029,7 +1087,7 @@
       "portraitQuery": "Brett Huneycutt",
       "logoQuery": "Wealthsimple",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 94,
@@ -1038,7 +1096,7 @@
       "portraitQuery": "Michael Katchen",
       "logoQuery": "Wealthsimple",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 95,
@@ -1308,7 +1366,7 @@
       "portraitQuery": "Andrés Bilbao",
       "logoQuery": "Rappi",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 125,
@@ -1398,7 +1456,7 @@
       "portraitQuery": "Caspar Coppetti",
       "logoQuery": "On (company)",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 135,
@@ -1524,7 +1582,7 @@
       "portraitQuery": "Jeremy Hodara",
       "logoQuery": "Jumia",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 149,
@@ -1533,7 +1591,7 @@
       "portraitQuery": "Sacha Poignonnec",
       "logoQuery": "Jumia",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     }
   ]
 }
