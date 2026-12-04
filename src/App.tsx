@@ -230,12 +230,15 @@ function Grid({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void 
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             <AnimatePresence mode="popLayout" initial={false}>
               {g.people.map((p) => (
-                <motion.button layout key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
+                <motion.div layout key={p.id}
                   initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.94 }}
                   transition={{ type: "spring", stiffness: 420, damping: 36, mass: 0.7 }}
-                  className="aspect-[1/1.25] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white">
-                  <CardFace p={p} />
-                </motion.button>
+                  className="aspect-[1/1.25] min-w-0">
+                  <button type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
+                    className="block h-full w-full rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white">
+                    <CardFace p={p} />
+                  </button>
+                </motion.div>
               ))}
             </AnimatePresence>
           </div>
