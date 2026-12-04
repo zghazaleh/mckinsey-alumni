@@ -1,0 +1,1499 @@
+{
+  "portraits": {
+    "0": {
+      "file": "Kyriakos Mitsotakis 2026.jpg",
+      "credit": "Yorgos Karahalis; © European Union, 2026",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "1": {
+      "file": "Pete Buttigieg official photo.jpg",
+      "credit": "US Department of Transportation",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
+    "3": {
+      "file": "Tom Cotton official Senate photo.jpg",
+      "credit": "U.S. Senate Photo Office",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
+    "4": {
+      "file": "Susan Rice official photo.jpg",
+      "credit": "Chuck Kennedy / White House",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
+    "6": {
+      "file": "Sylvia Mathews Burwell official portrait.jpg",
+      "credit": "US Department of Health and Human Services",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
+    "10": {
+      "file": "William Hague (2010).jpg",
+      "credit": "Rob Hunt / Foreign, Commonwealth and Development Office",
+      "license": "Open Government Licence 3.0",
+      "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "reviewed": "2026-12-04"
+    },
+    "17": {
+      "file": "Sundar Pichai (2023) cropped 2.jpg",
+      "credit": "Lukasz Kobus / European Commission; © European Union, 2023",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "18": {
+      "file": "Sheryl Sandberg.jpg",
+      "credit": "World Economic Forum / swiss-image.ch / Jolanda Flubacher",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "35": {
+      "file": "Jane Fraser, President of Citigroup at Singapore FinTech Festival.jpg",
+      "credit": "Eesan1969",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "46": {
+      "file": "TechCrunch Disrupt NY 2016 - Day 3 (26348657713).jpg",
+      "credit": "TechCrunch / Noam Galai",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "59": {
+      "file": "Chelsea Clinton.jpg",
+      "credit": "Kyle Cassidy",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "reviewed": "2026-12-04"
+    },
+    "61": {
+      "file": "Angela Duckworth at NERD.jpg",
+      "credit": "GRuban",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "63": {
+      "file": "Mohsin Hamid reading, Brooklyn.jpg",
+      "credit": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "65": {
+      "file": "Josh Singer in 2018.jpg",
+      "credit": "NASA / Aubrey Gemignani",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    }
+  },
+  "logos": {
+    "DoorDash": {
+      "file": "DoorDash Logo.svg",
+      "credit": "DoorDash",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Grab": {
+      "file": "Grab Logo.svg",
+      "credit": "Grab Holdings Inc.",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Citigroup": {
+      "file": "Citi logo March 2023.svg",
+      "credit": "Citigroup",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Careem": {
+      "file": "Careem Logo.svg",
+      "credit": "Careem",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Allianz": {
+      "file": "Allianz.svg",
+      "credit": "Allianz SE",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Meta": {
+      "file": "Meta Platforms logo.svg",
+      "credit": "Meta Platforms",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Boeing": {
+      "file": "Boeing full logo.svg",
+      "credit": "Boeing / Richard Burch Eiber",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Vodafone": {
+      "file": "Vodafone Logo.svg",
+      "credit": "Giov.c / Vodafone",
+      "license": "Public domain text logo (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    }
+  },
+  "roster": [
+    {
+      "id": 0,
+      "name": "Kyriakos Mitsotakis",
+      "organization": "Prime Minister, Greece",
+      "portraitQuery": "Kyriakos Mitsotakis",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 1,
+      "name": "Pete Buttigieg",
+      "organization": "US Transportation Secretary",
+      "portraitQuery": "Pete Buttigieg",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 2,
+      "name": "Bobby Jindal",
+      "organization": "Governor of Louisiana",
+      "portraitQuery": "Bobby Jindal",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 3,
+      "name": "Tom Cotton",
+      "organization": "US Senator",
+      "portraitQuery": "Tom Cotton",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 4,
+      "name": "Susan Rice",
+      "organization": "US National Security Adviser",
+      "portraitQuery": "Susan Rice",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 5,
+      "name": "Naheed Nenshi",
+      "organization": "Mayor of Calgary",
+      "portraitQuery": "Naheed Nenshi",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 6,
+      "name": "Sylvia Mathews Burwell",
+      "organization": "US Health Secretary",
+      "portraitQuery": "Sylvia Mathews Burwell",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 7,
+      "name": "Dave McCormick",
+      "organization": "US Senator",
+      "portraitQuery": "Dave McCormick",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 8,
+      "name": "Greg Hunt",
+      "organization": "Health Minister, Australia",
+      "portraitQuery": "Greg Hunt",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 9,
+      "name": "Parit Wacharasindhu",
+      "organization": "MP, Thailand",
+      "portraitQuery": "Parit Wacharasindhu",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 10,
+      "name": "William Hague",
+      "organization": "UK Foreign Secretary",
+      "portraitQuery": "William Hague",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 11,
+      "name": "Toshimitsu Motegi",
+      "organization": "Foreign Minister, Japan",
+      "portraitQuery": "Toshimitsu Motegi",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 12,
+      "name": "Corrado Passera",
+      "organization": "Minister, Italy",
+      "portraitQuery": "Corrado Passera",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 13,
+      "name": "Wopke Hoekstra",
+      "organization": "EU Commissioner",
+      "portraitQuery": "Wopke Hoekstra",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 14,
+      "name": "Jayant Sinha",
+      "organization": "Minister, India",
+      "portraitQuery": "Jayant Sinha",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 15,
+      "name": "Dominic Barton",
+      "organization": "Ambassador to China",
+      "portraitQuery": "Dominic Barton",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 16,
+      "name": "Isobel Coleman",
+      "organization": "US Ambassador, UN",
+      "portraitQuery": "Isobel Coleman",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 17,
+      "name": "Sundar Pichai",
+      "organization": "Alphabet",
+      "portraitQuery": "Sundar Pichai",
+      "logoQuery": "Alphabet Inc.",
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 18,
+      "name": "Sheryl Sandberg",
+      "organization": "Meta",
+      "portraitQuery": "Sheryl Sandberg",
+      "logoQuery": "Meta Platforms",
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 19,
+      "name": "Jørgen Vig Knudstorp",
+      "organization": "LEGO",
+      "portraitQuery": "Jørgen Vig Knudstorp",
+      "logoQuery": "The Lego Group",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 20,
+      "name": "John Malone",
+      "organization": "Liberty Media",
+      "portraitQuery": "John Malone",
+      "logoQuery": "Liberty Media",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 21,
+      "name": "Kevin Sharer",
+      "organization": "Amgen",
+      "portraitQuery": "Kevin Sharer",
+      "logoQuery": "Amgen",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 22,
+      "name": "Sarah Friar",
+      "organization": "OpenAI",
+      "portraitQuery": "Sarah Friar",
+      "logoQuery": "OpenAI",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 23,
+      "name": "Joey Wat",
+      "organization": "Yum China",
+      "portraitQuery": "Joey Wat",
+      "logoQuery": "Yum China",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 24,
+      "name": "Delphine Arnault",
+      "organization": "Dior",
+      "portraitQuery": "Delphine Arnault",
+      "logoQuery": "Christian Dior",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 25,
+      "name": "James McNerney",
+      "organization": "Boeing",
+      "portraitQuery": "James McNerney",
+      "logoQuery": "Boeing",
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 26,
+      "name": "Frank Appel",
+      "organization": "Deutsche Post DHL",
+      "portraitQuery": "Frank Appel",
+      "logoQuery": "DHL Group",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 27,
+      "name": "Vas Narasimhan",
+      "organization": "Novartis",
+      "portraitQuery": "Vas Narasimhan",
+      "logoQuery": "Novartis",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 28,
+      "name": "Helmut Panke",
+      "organization": "BMW",
+      "portraitQuery": "Helmut Panke",
+      "logoQuery": "BMW",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 29,
+      "name": "Thomas Kurian",
+      "organization": "Google Cloud",
+      "portraitQuery": "Thomas Kurian",
+      "logoQuery": "Google Cloud",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 30,
+      "name": "Lou Gerstner",
+      "organization": "IBM",
+      "portraitQuery": "Lou Gerstner",
+      "logoQuery": "IBM",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 31,
+      "name": "Hubert Joly",
+      "organization": "Best Buy",
+      "portraitQuery": "Hubert Joly",
+      "logoQuery": "Best Buy",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 32,
+      "name": "Ian Davis",
+      "organization": "Rolls-Royce",
+      "portraitQuery": "Ian Davis",
+      "logoQuery": "Rolls-Royce Holdings",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 33,
+      "name": "Greg Case",
+      "organization": "Aon",
+      "portraitQuery": "Greg Case",
+      "logoQuery": "Aon",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 34,
+      "name": "Vittorio Colao",
+      "organization": "Vodafone",
+      "portraitQuery": "Vittorio Colao",
+      "logoQuery": "Vodafone",
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 35,
+      "name": "Jane Fraser",
+      "organization": "Citigroup",
+      "portraitQuery": "Jane Fraser",
+      "logoQuery": "Citigroup",
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 36,
+      "name": "James Gorman",
+      "organization": "Morgan Stanley",
+      "portraitQuery": "James Gorman",
+      "logoQuery": "Morgan Stanley",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 37,
+      "name": "Oliver Bäte",
+      "organization": "Allianz",
+      "portraitQuery": "Oliver Bäte",
+      "logoQuery": "Allianz",
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 38,
+      "name": "Peter Sands",
+      "organization": "Standard Chartered",
+      "portraitQuery": "Peter Sands",
+      "logoQuery": "Standard Chartered",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 39,
+      "name": "Adair Turner",
+      "organization": "UK Financial Services Authority",
+      "portraitQuery": "Adair Turner",
+      "logoQuery": "Financial Services Authority",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 40,
+      "name": "Peter Wuffli",
+      "organization": "UBS",
+      "portraitQuery": "Peter Wuffli",
+      "logoQuery": "UBS",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 41,
+      "name": "Tidjane Thiam",
+      "organization": "Credit Suisse",
+      "portraitQuery": "Tidjane Thiam",
+      "logoQuery": "Credit Suisse",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 42,
+      "name": "Mario Greco",
+      "organization": "Zurich Insurance",
+      "portraitQuery": "Mario Greco",
+      "logoQuery": "Zurich Insurance",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 43,
+      "name": "Stephen Green",
+      "organization": "HSBC",
+      "portraitQuery": "Stephen Green",
+      "logoQuery": "HSBC",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 44,
+      "name": "Howard Davies",
+      "organization": "NatWest",
+      "portraitQuery": "Howard Davies",
+      "logoQuery": "NatWest",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 45,
+      "name": "Roelof Botha",
+      "organization": "Sequoia Capital",
+      "portraitQuery": "Roelof Botha",
+      "logoQuery": "Sequoia Capital",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 46,
+      "name": "Tony Xu",
+      "organization": "DoorDash",
+      "portraitQuery": "Tony Xu",
+      "logoQuery": "DoorDash",
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 47,
+      "name": "Tan Hooi Ling",
+      "organization": "Grab",
+      "portraitQuery": "Tan Hooi Ling",
+      "logoQuery": "Grab Holdings",
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 48,
+      "name": "Naveen Tewari",
+      "organization": "InMobi and Glance",
+      "portraitQuery": "Naveen Tewari",
+      "logoQuery": "InMobi",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 49,
+      "name": "David Sacks",
+      "organization": "Yammer",
+      "portraitQuery": "David Sacks",
+      "logoQuery": "Yammer",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 50,
+      "name": "Robert Reffkin",
+      "organization": "Compass",
+      "portraitQuery": "Robert Reffkin",
+      "logoQuery": "Compass, Inc.",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 51,
+      "name": "Mudassir Sheikha",
+      "organization": "Careem",
+      "portraitQuery": "Mudassir Sheikha",
+      "logoQuery": "Careem",
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 52,
+      "name": "Magnus Olsson",
+      "organization": "Careem",
+      "portraitQuery": "Magnus Olsson",
+      "logoQuery": "Careem",
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed"
+    },
+    {
+      "id": 53,
+      "name": "Imran Amed",
+      "organization": "The Business of Fashion",
+      "portraitQuery": "Imran Amed",
+      "logoQuery": "The Business of Fashion",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 54,
+      "name": "Tomoko Namba",
+      "organization": "DeNA",
+      "portraitQuery": "Tomoko Namba",
+      "logoQuery": "DeNA",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 55,
+      "name": "Tom Peters",
+      "organization": "In Search of Excellence",
+      "portraitQuery": "Tom Peters",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 56,
+      "name": "Kenichi Ohmae",
+      "organization": "The Mind of the Strategist",
+      "portraitQuery": "Kenichi Ohmae",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 57,
+      "name": "Bill Drayton",
+      "organization": "Ashoka",
+      "portraitQuery": "Bill Drayton",
+      "logoQuery": "Ashoka",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 58,
+      "name": "Tjada D'Oyen McKenna",
+      "organization": "Mercy Corps",
+      "portraitQuery": "Tjada D'Oyen McKenna",
+      "logoQuery": "Mercy Corps",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 59,
+      "name": "Chelsea Clinton",
+      "organization": "Clinton Foundation",
+      "portraitQuery": "Chelsea Clinton",
+      "logoQuery": "Clinton Foundation",
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 60,
+      "name": "Brett Wigdortz",
+      "organization": "Teach First",
+      "portraitQuery": "Brett Wigdortz",
+      "logoQuery": "Teach First",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 61,
+      "name": "Angela Duckworth",
+      "organization": "Grit",
+      "portraitQuery": "Angela Duckworth",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 62,
+      "name": "Anand Giridharadas",
+      "organization": "Winners Take All",
+      "portraitQuery": "Anand Giridharadas",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 63,
+      "name": "Mohsin Hamid",
+      "organization": "Novelist",
+      "portraitQuery": "Mohsin Hamid",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 64,
+      "name": "Lisa Joy",
+      "organization": "Westworld",
+      "portraitQuery": "Lisa Joy",
+      "logoQuery": null,
+      "portraitStatus": "pending",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 65,
+      "name": "Josh Singer",
+      "organization": "Spotlight",
+      "portraitQuery": "Josh Singer",
+      "logoQuery": null,
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "not-assigned"
+    },
+    {
+      "id": 66,
+      "name": "Jason Wright",
+      "organization": "Washington Commanders",
+      "portraitQuery": "Jason Wright",
+      "logoQuery": "Washington Commanders",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 67,
+      "name": "Roman Itskovich",
+      "organization": "At-Bay",
+      "portraitQuery": "Roman Itskovich",
+      "logoQuery": "At-Bay",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 68,
+      "name": "Sterling Anderson",
+      "organization": "Aurora",
+      "portraitQuery": "Sterling Anderson",
+      "logoQuery": "Aurora Innovation",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 69,
+      "name": "Neil Kumar",
+      "organization": "BridgeBio Pharma",
+      "portraitQuery": "Neil Kumar",
+      "logoQuery": "BridgeBio Pharma",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 70,
+      "name": "Conway Teng",
+      "organization": "CaptivateIQ",
+      "portraitQuery": "Conway Teng",
+      "logoQuery": "CaptivateIQ",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 71,
+      "name": "Saheb Sabharwal",
+      "organization": "Cart.com",
+      "portraitQuery": "Saheb Sabharwal",
+      "logoQuery": "Cart.com",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 72,
+      "name": "Florian Otto",
+      "organization": "Cedar",
+      "portraitQuery": "Florian Otto",
+      "logoQuery": "Cedar (company)",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 73,
+      "name": "Rizwan Koita",
+      "organization": "CitiusTech",
+      "portraitQuery": "Rizwan Koita",
+      "logoQuery": "CitiusTech",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 74,
+      "name": "Jean Drouin",
+      "organization": "Clarify Health",
+      "portraitQuery": "Jean Drouin",
+      "logoQuery": "Clarify Health",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 75,
+      "name": "Andrew D'Souza",
+      "organization": "Clearco",
+      "portraitQuery": "Andrew D'Souza",
+      "logoQuery": "Clearco",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 76,
+      "name": "Jeff Kolovson",
+      "organization": "Faire",
+      "portraitQuery": "Jeff Kolovson",
+      "logoQuery": "Faire",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 77,
+      "name": "Nigel Eccles",
+      "organization": "FanDuel",
+      "portraitQuery": "Nigel Eccles",
+      "logoQuery": "FanDuel",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 78,
+      "name": "Jai Shekhawat",
+      "organization": "Fieldglass",
+      "portraitQuery": "Jai Shekhawat",
+      "logoQuery": "Fieldglass",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 79,
+      "name": "Cesar Carvalho",
+      "organization": "Gympass",
+      "portraitQuery": "Cesar Carvalho",
+      "logoQuery": "Gympass",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 80,
+      "name": "Assaf Wand",
+      "organization": "Hippo",
+      "portraitQuery": "Assaf Wand",
+      "logoQuery": "Hippo (company)",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 81,
+      "name": "Allon Bloch",
+      "organization": "K Health and Vroom",
+      "portraitQuery": "Allon Bloch",
+      "logoQuery": "K Health",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 82,
+      "name": "Josh Goldman",
+      "organization": "KoBold Metals",
+      "portraitQuery": "Josh Goldman",
+      "logoQuery": "KoBold Metals",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 83,
+      "name": "Arif Nathoo",
+      "organization": "Komodo Health",
+      "portraitQuery": "Arif Nathoo",
+      "logoQuery": "Komodo Health",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 84,
+      "name": "Bob Kocher",
+      "organization": "Lyra Health",
+      "portraitQuery": "Bob Kocher",
+      "logoQuery": "Lyra Health",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 85,
+      "name": "Simon Glinsky",
+      "organization": "Match.com",
+      "portraitQuery": "Simon Glinsky",
+      "logoQuery": "Match.com",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 86,
+      "name": "Mario Schlosser",
+      "organization": "Oscar Health",
+      "portraitQuery": "Mario Schlosser",
+      "logoQuery": "Oscar Health",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 87,
+      "name": "Patrick Quigley",
+      "organization": "Sidecar Health",
+      "portraitQuery": "Patrick Quigley",
+      "logoQuery": "Sidecar Health",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 88,
+      "name": "Ikenna Okezie",
+      "organization": "Somatus",
+      "portraitQuery": "Ikenna Okezie",
+      "logoQuery": "Somatus",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 89,
+      "name": "Steve Abernethy",
+      "organization": "SquareTrade",
+      "portraitQuery": "Steve Abernethy",
+      "logoQuery": "SquareTrade",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 90,
+      "name": "Ahmed Khaishgi",
+      "organization": "SquareTrade",
+      "portraitQuery": "Ahmed Khaishgi",
+      "logoQuery": "SquareTrade",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 91,
+      "name": "Hans Robertson",
+      "organization": "Verkada",
+      "portraitQuery": "Hans Robertson",
+      "logoQuery": "Verkada",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 92,
+      "name": "Oren Shoval",
+      "organization": "Via",
+      "portraitQuery": "Oren Shoval",
+      "logoQuery": "Via Transportation",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 93,
+      "name": "Brett Huneycutt",
+      "organization": "Wealthsimple",
+      "portraitQuery": "Brett Huneycutt",
+      "logoQuery": "Wealthsimple",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 94,
+      "name": "Michael Katchen",
+      "organization": "Wealthsimple",
+      "portraitQuery": "Michael Katchen",
+      "logoQuery": "Wealthsimple",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 95,
+      "name": "Oliver Kharraz",
+      "organization": "Zocdoc",
+      "portraitQuery": "Oliver Kharraz",
+      "logoQuery": "Zocdoc",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 96,
+      "name": "Cyrus Massoumi",
+      "organization": "Zocdoc",
+      "portraitQuery": "Cyrus Massoumi",
+      "logoQuery": "Zocdoc",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 97,
+      "name": "Joshua Hoffman",
+      "organization": "Zymergen",
+      "portraitQuery": "Joshua Hoffman",
+      "logoQuery": "Zymergen",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 98,
+      "name": "Kelsey Szot",
+      "organization": "Adept AI",
+      "portraitQuery": "Kelsey Szot",
+      "logoQuery": "Adept AI",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 99,
+      "name": "Jeff Elton",
+      "organization": "ConcertAI",
+      "portraitQuery": "Jeff Elton",
+      "logoQuery": "ConcertAI",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 100,
+      "name": "Godard Abel",
+      "organization": "G2",
+      "portraitQuery": "Godard Abel",
+      "logoQuery": "G2 (company)",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 101,
+      "name": "Leigh Jasper",
+      "organization": "Aconex",
+      "portraitQuery": "Leigh Jasper",
+      "logoQuery": "Aconex",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 102,
+      "name": "Yada Piyajomkwan",
+      "organization": "Ajaib",
+      "portraitQuery": "Yada Piyajomkwan",
+      "logoQuery": "Ajaib",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 103,
+      "name": "Vikram Chopra",
+      "organization": "Cars24",
+      "portraitQuery": "Vikram Chopra",
+      "logoQuery": "Cars24",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 104,
+      "name": "Rohit Chennamaneni",
+      "organization": "Darwinbox",
+      "portraitQuery": "Rohit Chennamaneni",
+      "logoQuery": "Darwinbox",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 105,
+      "name": "Sophie Kim",
+      "organization": "Kurly",
+      "portraitQuery": "Sophie Kim",
+      "logoQuery": "Market Kurly",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 106,
+      "name": "Max Bittner",
+      "organization": "Lazada",
+      "portraitQuery": "Max Bittner",
+      "logoQuery": "Lazada",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 107,
+      "name": "Shan He",
+      "organization": "LinkDoc",
+      "portraitQuery": "Shan He",
+      "logoQuery": "LinkDoc",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 108,
+      "name": "Ananth Narayanan",
+      "organization": "Mensa Brands",
+      "portraitQuery": "Ananth Narayanan",
+      "logoQuery": "Mensa Brands",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 109,
+      "name": "Ruchi Kalra",
+      "organization": "OfBusiness and Oxyzo",
+      "portraitQuery": "Ruchi Kalra",
+      "logoQuery": "OfBusiness",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 110,
+      "name": "Asish Mohapatra",
+      "organization": "OfBusiness and Oxyzo",
+      "portraitQuery": "Asish Mohapatra",
+      "logoQuery": "OfBusiness",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 111,
+      "name": "Dhaval Shah",
+      "organization": "PharmEasy",
+      "portraitQuery": "Dhaval Shah",
+      "logoQuery": "PharmEasy",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 112,
+      "name": "Jaydeep Barman",
+      "organization": "Rebel Foods",
+      "portraitQuery": "Jaydeep Barman",
+      "logoQuery": "Rebel Foods",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 113,
+      "name": "Deepak Garg",
+      "organization": "Rivigo",
+      "portraitQuery": "Deepak Garg",
+      "logoQuery": "Rivigo",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 114,
+      "name": "Gazal Kalra",
+      "organization": "Rivigo",
+      "portraitQuery": "Gazal Kalra",
+      "logoQuery": "Rivigo",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 115,
+      "name": "Prashant Tandon",
+      "organization": "Tata 1mg",
+      "portraitQuery": "Prashant Tandon",
+      "logoQuery": "Tata 1mg",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 116,
+      "name": "Naiyya Saggi",
+      "organization": "Good Glamm Group",
+      "portraitQuery": "Naiyya Saggi",
+      "logoQuery": "Good Glamm Group",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 117,
+      "name": "Vaibhav Gupta",
+      "organization": "Udaan",
+      "portraitQuery": "Vaibhav Gupta",
+      "logoQuery": "Udaan",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 118,
+      "name": "Kavitha Subramanian",
+      "organization": "Upstox",
+      "portraitQuery": "Kavitha Subramanian",
+      "logoQuery": "Upstox",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 119,
+      "name": "Amrit Acharya",
+      "organization": "Zetwerk",
+      "portraitQuery": "Amrit Acharya",
+      "logoQuery": "Zetwerk",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 120,
+      "name": "Carlos García",
+      "organization": "Kavak",
+      "portraitQuery": "Carlos García",
+      "logoQuery": "Kavak",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 121,
+      "name": "Loreanne García",
+      "organization": "Kavak",
+      "portraitQuery": "Loreanne García",
+      "logoQuery": "Kavak",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 122,
+      "name": "Renato Andrade",
+      "organization": "Merama",
+      "portraitQuery": "Renato Andrade",
+      "logoQuery": "Merama",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 123,
+      "name": "Guilherme Nosralla",
+      "organization": "Merama",
+      "portraitQuery": "Guilherme Nosralla",
+      "logoQuery": "Merama",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 124,
+      "name": "Andrés Bilbao",
+      "organization": "Rappi",
+      "portraitQuery": "Andrés Bilbao",
+      "logoQuery": "Rappi",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 125,
+      "name": "Adeyemi Ajao",
+      "organization": "Cabify",
+      "portraitQuery": "Adeyemi Ajao",
+      "logoQuery": "Cabify",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 126,
+      "name": "Nikita Fahrenholz",
+      "organization": "Delivery Hero",
+      "portraitQuery": "Nikita Fahrenholz",
+      "logoQuery": "Delivery Hero",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 127,
+      "name": "Matt Robinson",
+      "organization": "GoCardless",
+      "portraitQuery": "Matt Robinson",
+      "logoQuery": "GoCardless",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 128,
+      "name": "Hiroki Takeuchi",
+      "organization": "GoCardless",
+      "portraitQuery": "Hiroki Takeuchi",
+      "logoQuery": "GoCardless",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 129,
+      "name": "Marco Pescarmona",
+      "organization": "Gruppo MutuiOnline",
+      "portraitQuery": "Marco Pescarmona",
+      "logoQuery": "Gruppo MutuiOnline",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 130,
+      "name": "Aude Guo",
+      "organization": "InnovaFeed",
+      "portraitQuery": "Aude Guo",
+      "logoQuery": "InnovaFeed",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 131,
+      "name": "Clément Ray",
+      "organization": "InnovaFeed",
+      "portraitQuery": "Clément Ray",
+      "logoQuery": "InnovaFeed",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 132,
+      "name": "Felipe Navío",
+      "organization": "Job&Talent",
+      "portraitQuery": "Felipe Navío",
+      "logoQuery": "Job&Talent",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 133,
+      "name": "Steven Mendel",
+      "organization": "ManyPets",
+      "portraitQuery": "Steven Mendel",
+      "logoQuery": "ManyPets",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 134,
+      "name": "Caspar Coppetti",
+      "organization": "On",
+      "portraitQuery": "Caspar Coppetti",
+      "logoQuery": "On (company)",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 135,
+      "name": "Jeppe Rindom",
+      "organization": "Pleo",
+      "portraitQuery": "Jeppe Rindom",
+      "logoQuery": "Pleo",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 136,
+      "name": "Alexandre Prot",
+      "organization": "Qonto",
+      "portraitQuery": "Alexandre Prot",
+      "logoQuery": "Qonto",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 137,
+      "name": "Frank Freund",
+      "organization": "Raisin",
+      "portraitQuery": "Frank Freund",
+      "logoQuery": "Raisin",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 138,
+      "name": "Tamaz Georgadze",
+      "organization": "Raisin",
+      "portraitQuery": "Tamaz Georgadze",
+      "logoQuery": "Raisin",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 139,
+      "name": "Michael Stephan",
+      "organization": "Raisin",
+      "portraitQuery": "Michael Stephan",
+      "logoQuery": "Raisin",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 140,
+      "name": "Oliver Dlugosch",
+      "organization": "Razor Group",
+      "portraitQuery": "Oliver Dlugosch",
+      "logoQuery": "Razor Group",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 141,
+      "name": "Mato Peric",
+      "organization": "Scalable Capital",
+      "portraitQuery": "Mato Peric",
+      "logoQuery": "Scalable Capital",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 142,
+      "name": "Ron Levin",
+      "organization": "TravelPerk",
+      "portraitQuery": "Ron Levin",
+      "logoQuery": "TravelPerk",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 143,
+      "name": "Akin Babayigit",
+      "organization": "Tripledot Studios",
+      "portraitQuery": "Akin Babayigit",
+      "logoQuery": "Tripledot Studios",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 144,
+      "name": "Geoffroy Guigou",
+      "organization": "Younited",
+      "portraitQuery": "Geoffroy Guigou",
+      "logoQuery": "Younited",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 145,
+      "name": "Luca Ferrari",
+      "organization": "Bending Spoons",
+      "portraitQuery": "Luca Ferrari",
+      "logoQuery": "Bending Spoons",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 146,
+      "name": "Sven Schütt",
+      "organization": "IU Group",
+      "portraitQuery": "Sven Schütt",
+      "logoQuery": "IU Group",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 147,
+      "name": "Amir Schlachet",
+      "organization": "Global-e",
+      "portraitQuery": "Amir Schlachet",
+      "logoQuery": "Global-e",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 148,
+      "name": "Jeremy Hodara",
+      "organization": "Jumia",
+      "portraitQuery": "Jeremy Hodara",
+      "logoQuery": "Jumia",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    },
+    {
+      "id": 149,
+      "name": "Sacha Poignonnec",
+      "organization": "Jumia",
+      "portraitQuery": "Sacha Poignonnec",
+      "logoQuery": "Jumia",
+      "portraitStatus": "pending",
+      "logoStatus": "pending"
+    }
+  ]
+}
