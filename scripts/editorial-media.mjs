@@ -8,7 +8,7 @@ const agent = process.env.WIKIMEDIA_USER_AGENT || "McKinseyDiasporaEditorial/1.0
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const params = (url, query) => url + "?" + new URLSearchParams({format:"json", ...query});
 async function request(url, binary = false) {
-  if (!["en.wikipedia.org", "www.wikidata.org", "commons.wikimedia.org", "upload.wikimedia.org"].includes(new URL(url).hostname)) throw Error("Unexpected host");
+  if (!["en.wikipedia.org", "www.wikidata.org", "commons.wikimedia.org", "upload.wikimedia.org", "thumb.wikimedia.org"].includes(new URL(url).hostname)) throw Error("Unexpected host");
   for (let i=0;i<4;i++) {
     const response = await fetch(url, {headers:{"User-Agent":agent}, signal:AbortSignal.timeout(30000),redirect:"error"});
     if (response.ok) return binary ? response : response.json();
@@ -72,7 +72,7 @@ async function download() {
     try {
       const info=await lookupFile(asset.file,asset.kind==="portrait"?500:250);
       if(!/^(CC BY(?:-SA)?\s|Public domain|PD|OGL|Open Government)/i.test(info.license))throw Error("License needs manual review: "+info.license);
-      if(new URL(info.url).hostname!=="upload.wikimedia.org")throw Error("Invalid image host");
+      if(!["upload.wikimedia.org","thumb.wikimedia.org"].includes(new URL(info.url).hostname))throw Error("Invalid image host");
       const response=await request(info.url,true);
       const mime=response.headers.get("content-type")?.split(";")[0];
       if(!["image/jpeg","image/png","image/webp","image/gif"].includes(mime))throw Error("Expected raster thumbnail, got "+mime);
