@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The McKinsey Diaspora</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* One visual world, by choice: a midnight-navy annual report with gilt type.
+   Layout idea: a wall of 76 name tiles that re-sorts itself chapter by chapter.
+   A tile's fill is how much of a career the firm was: hollow, tinted, solid. */
+:root{
+  --bg:#070d1f; --panel:#0f1934; --ink:#eef0f7; --muted:#97a2bf; --line:#22305a;
+  --gold:#e6b750; --alert:#ff6b5e;
+  --pol:#7da4ff; --corp:#45d0ba; --fin:#b79cff; --found:#ff9a62; --ideas:#ff7fb3; --cult:#c9dc6a;
+  --display:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --cond:"IBM Plex Sans Condensed","Arial Narrow","Roboto Condensed",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:26px 18px 60px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1;margin:0;text-wrap:balance}
+p{margin:0}
+button{font-family:inherit;color:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+
+/* hero */
+.hero{display:grid;gap:22px;grid-template-columns:minmax(0,1fr);padding-bottom:26px;border-bottom:1px solid var(--line)}
+@media (min-width:860px){.hero{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:end}}
+.hero .mono{color:var(--gold)}
+h1{font-size:clamp(46px,11.5vw,96px);letter-spacing:-.025em;margin-top:10px}
+h1 em{display:block;font-style:italic;font-weight:500;color:var(--gold)}
+.dek{max-width:54ch;color:var(--muted);font-size:clamp(16px,2.1vw,19px);margin-top:16px}
+.dek b{color:var(--ink);font-weight:600}
+.figure{border:1px solid var(--line);border-radius:6px;padding:18px 18px 16px;background:linear-gradient(160deg,var(--panel),transparent)}
+.figure .big{font-family:var(--display);font-weight:800;font-size:clamp(54px,14vw,92px);line-height:.9;letter-spacing:-.03em;color:var(--gold);font-variant-numeric:lining-nums}
+.figure .big small{font-size:.34em;font-weight:500;font-style:italic;color:var(--ink);letter-spacing:0;margin-left:.15em}
+.figure p{margin-top:12px;font-size:15px}
+.figure .src{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.figure .src b{color:var(--ink);font-weight:600}
+
+/* chapters */
+.rail{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;padding:18px 0 14px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail button{flex:none;scroll-snap-align:start;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 14px 8px 8px;font-size:13px;font-weight:500;color:var(--muted);cursor:pointer;white-space:nowrap}
+.rail button i{font-style:normal;font-family:var(--mono);font-size:11px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line)}
+.rail button[aria-current="true"]{color:var(--bg);background:var(--gold);border-color:var(--gold)}
+.rail button[aria-current="true"] i{border-color:var(--bg)}
+.rail button:hover{border-color:var(--gold)}
+.cap{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);align-items:end;min-height:150px}
+@media (min-width:860px){.cap{grid-template-columns:minmax(0,1fr) auto}}
+.cap .mono{color:var(--gold)}
+.cap h2{font-size:clamp(30px,6.4vw,58px);margin:6px 0 10px}
+.cap p{max-width:62ch;color:var(--muted);font-size:clamp(15px,2vw,17px)}
+.cap p b{color:var(--ink);font-weight:600}
+.step{display:flex;gap:8px}
+.step button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:11px 18px;font-size:14px;font-weight:600;cursor:pointer}
+.step button.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.step button:disabled{opacity:.35;cursor:default}
+
+/* explore controls */
+.tools{display:none;gap:10px;padding-top:14px}
+.tools.on{display:grid}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row .mono{color:var(--muted);min-width:58px}
+.chip{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;gap:7px;align-items:center}
+.chip .d{width:9px;height:9px;border-radius:50%;background:var(--c,var(--muted))}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{font:400 14px/1 var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:9px 14px;width:190px;max-width:100%}
+#q::placeholder{color:var(--muted)}
+
+/* legend */
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:18px 0 6px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.legend .k{display:inline-flex;align-items:center;gap:7px}
+.legend .tile{pointer-events:none;--c:var(--ink);min-height:0;padding:4px 7px;font-size:10.5px}
+.legend .fld{display:inline-flex;align-items:center;gap:5px}
+.legend .fld i{width:9px;height:9px;border-radius:2px;background:var(--c)}
+
+/* the wall */
+#wall{display:grid;gap:26px 34px;grid-template-columns:minmax(0,1fr);padding-top:20px}
+@media (min-width:860px){#wall.two{grid-template-columns:repeat(2,minmax(0,1fr))}#wall.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.grp{min-width:0}
+.grp header{display:flex;align-items:baseline;gap:12px;padding-bottom:10px}
+.grp .num{font-family:var(--display);font-weight:800;font-size:clamp(40px,8vw,64px);line-height:.85;color:var(--gc,var(--ink));font-variant-numeric:lining-nums}
+.grp .lab{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gc,var(--muted))}
+.grp .sub{font-size:12px;color:var(--muted);margin-left:auto;text-align:right}
+.tiles{display:flex;flex-wrap:wrap;gap:7px}
+.fl{margin-right:6px;font-size:13px;letter-spacing:0;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.tile{position:relative;font:600 12.5px/1 var(--cond);letter-spacing:.05em;text-transform:uppercase;padding:9px 10px;min-height:33px;border-radius:3px;border:1.5px solid var(--c);color:var(--c);background:transparent;cursor:pointer;white-space:nowrap;transition:opacity .35s}
+.tile.b1{border-style:dashed}
+.tile.b2{background:color-mix(in srgb,var(--c) 24%,transparent);color:var(--ink)}
+.tile.b3{background:var(--c);color:var(--bg)}
+.tile.led::after{content:"×";position:absolute;top:-7px;right:-7px;width:15px;height:15px;border-radius:50%;background:var(--alert);color:#1a0705;font:700 12px/15px var(--body);text-align:center}
+.tile.dim{opacity:.15}
+.tile.hide{display:none}
+.tile.sel{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--gold)}
+.tile:hover{filter:brightness(1.15)}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#wall.first .tile{animation:rise .6s cubic-bezier(.2,.8,.2,1) backwards;animation-delay:calc(var(--i)*11ms)}
+.empty{color:var(--muted);font-size:14px}
+
+/* inline detail */
+.detail{flex:0 0 100%;display:grid;gap:12px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:16px;margin:4px 0 8px;white-space:normal;animation:rise .35s ease backwards;scroll-margin:16px}
+.detail .who{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+.detail svg{width:76px;height:76px}
+.detail h3{font-size:clamp(24px,5vw,32px)}
+.detail .role{font-weight:600;font-size:15px;margin-top:6px}
+.detail .x{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:18px;line-height:1;cursor:pointer;align-self:start}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-family:var(--mono);font-size:11px;padding:4px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.tag.f{color:var(--c);border-color:color-mix(in srgb,var(--c) 50%,transparent)}
+.tag.l{color:var(--alert);border-color:color-mix(in srgb,var(--alert) 55%,transparent)}
+.detail dl{margin:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.detail dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.detail dd{margin:3px 0 0}
+@media (prefers-reduced-motion:reduce){#wall.first .tile,.detail{animation:none}.tile{transition:none}}
+
+/* closing sections */
+section.end{margin-top:54px;padding-top:26px;border-top:1px solid var(--line);display:grid;gap:18px}
+section.end h2{font-size:clamp(30px,6vw,52px)}
+.books{display:grid;border-top:1px solid var(--line)}
+.books div{display:grid;grid-template-columns:minmax(96px,170px) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.books .k{font-family:var(--display);font-weight:800;font-size:clamp(24px,5vw,36px);color:var(--alert);font-variant-numeric:lining-nums}
+.books .v{color:var(--muted)}
+footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);display:grid;gap:8px;max-width:80ch}
+footer a{color:var(--ink)}
+footer b{color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <span class="mono">Where the firm's people went</span>
+      <h1>The McKinsey <em>Diaspora</em></h1>
+      <p class="dek">One hundred and fifty people who passed through one consulting firm and went on to lead governments, banks and global companies, found billion-dollar start-ups on five continents, and win an Oscar. <b>Each chapter re-sorts the same wall of names. Tap any name.</b></p>
+    </div>
+    <div class="figure">
+      <div class="big">70,000+</div>
+      <p>alumni in more than 130 countries, by the firm's own count.</p>
+      <div class="src"><span><b>18</b> sitting Fortune 500 chiefs, more than any other employer (Fortune, 2025)</span><span><b>80</b> unicorns founded by 91 alumni, worth $335bn (McKinsey, 2023)</span></div>
+    </div>
+  </div>
+
+  <nav class="rail" id="rail" aria-label="Chapters"></nav>
+
+  <div class="cap">
+    <div aria-live="polite">
+      <span class="mono" id="cNum"></span>
+      <h2 id="cTitle"></h2>
+      <p id="cText"></p>
+    </div>
+    <div class="step"><button type="button" id="back">← Back</button><button type="button" class="go" id="next">Next →</button></div>
+  </div>
+
+  <div class="tools" id="tools">
+    <div class="row" id="groupby" role="group" aria-label="Group the wall by"><span class="mono">Sort by</span></div>
+    <div class="row" id="fields" role="group" aria-label="Highlight a field"><span class="mono">Light up</span></div>
+    <div class="row"><span class="mono">Find</span>
+      <input id="q" type="search" placeholder="Find a name" aria-label="Find a name" autocomplete="off">
+    </div>
+  </div>
+
+  <div class="legend" aria-label="How to read a tile">
+    <span id="fldkey" class="k" style="flex-wrap:wrap;gap:6px 12px"></span>
+  </div>
+
+  <div id="wall" class="first"></div>
+  <div class="step" style="padding-top:26px"><button type="button" id="back2">← Back</button><button type="button" class="go" id="next2">Next chapter →</button></div>
+
+  <footer>
+    <p><b>Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. Exits are grouped into decades because many dates are approximate. This is a showcase of where alumni went. It does not cover the firm's controversies or alumni whose careers ended in court.</p>
+    <p><b>Flags.</b> A flag marks the country where the person made their name or where the company is based. No photographs or company logos are used.</p>
+    <p><b>Emblems.</b> Each person's emblem is generated from their record: the colour is their field and the gold mark is the decade they left. They are not photographs.</p>
+    <p><b>Sources.</b> <a href="https://en.wikipedia.org/wiki/List_of_former_employees_of_McKinsey_%26_Company">Wikipedia's list of former McKinsey employees</a> and individual biographies; <a href="https://www.mckinsey.com/featured-insights/people-in-progress/alumni-relations-advancing-our-people-mission">McKinsey alumni relations</a>; <a href="https://fortune.com/2025/09/25/mckinsey-ceo-pipeline-fortune-500-global-500-consulting-ai">Fortune on the chief executive pipeline</a>; <a href="https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns">McKinsey's 2023 list of alumni-founded unicorns</a>. Independent of McKinsey &amp; Company.</p>
+  </footer>
+</div>
+
+<script>
+const SECT={
+  pol:{label:"Politics & diplomacy"},
+  corp:{label:"Corporate"},
+  fin:{label:"Finance"},
+  found:{label:"Founders"},
+  ideas:{label:"Ideas & impact"},
+  cult:{label:"Culture & sport"}
+};
+const SK=Object.keys(SECT);
+const REG={na:"North America",eu:"Europe",ap:"Asia-Pacific",la:"Latin America",mea:"Middle East & Africa"};
+const BAND={1:"3 years or less",2:"4 to 9 years",3:"10 years or more"};
+const BSHORT={1:"≤3 yrs",2:"4–9 yrs",3:"10+ yrs"};
+
+
+// Unicorn founders from McKinsey's own 2023 list of alumni-founded unicorns.
+// [name, company, office(s), years, band, year left, country, region, what it does, valuation as listed]
+const F=[
+ ["Roman Itskovich","At-Bay","Tel Aviv","2008–12",2,2012,"US","na","Cyber insurance","Valued at $1.4bn in 2021"],
+ ["Sterling Anderson","Aurora","Seattle","2013–14",1,2014,"US","na","Self-driving technology","$11bn at its 2021 listing"],
+ ["Neil Kumar","BridgeBio Pharma","New Jersey","2007–11",2,2011,"US","na","Therapies for genetic diseases","$2bn at its 2019 IPO"],
+ ["Conway Teng","CaptivateIQ","New Jersey and New York","2007–10",1,2010,"US","na","Sales commission software","Valued at $1.3bn in 2022"],
+ ["Saheb Sabharwal","Cart.com","Houston","2011–14",1,2014,"US","na","E-commerce logistics","Valued at $1.2bn in 2023"],
+ ["Florian Otto","Cedar","Munich, Rio de Janeiro and São Paulo","2007–10",1,2010,"US","na","Patient billing and payments","Valued at $3.2bn in 2022"],
+ ["Rizwan Koita","CitiusTech","Mumbai","1995–99",2,1999,"US","na","Healthcare technology","$1bn at its 2019 acquisition"],
+ ["Jean Drouin","Clarify Health","London, New York, San Francisco, Toronto and Zurich","1994–2015, with breaks",3,2015,"US","na","Healthcare analytics","Valued at $1.4bn in 2022"],
+ ["Andrew D'Souza","Clearco","Toronto","2008–10",1,2010,"CA","na","Funding for online merchants","Valued at $2bn in 2021"],
+ ["Jeff Kolovson","Faire","San Francisco","2010–11",1,2011,"US","na","Online wholesale marketplace","Valued at $12.6bn in 2022"],
+ ["Nigel Eccles","FanDuel","London","2003–06",1,2006,"US","na","Fantasy sports","$11.3bn at its 2020 acquisition"],
+ ["Jai Shekhawat","Fieldglass","Chicago","1995–99",2,1999,"US","na","Vendor management software","$1bn at its 2014 acquisition"],
+ ["Cesar Carvalho","Gympass","São Paulo","2008–13",2,2013,"BR","la","Corporate wellness, started in Brazil","Valued at $2.4bn in 2023"],
+ ["Assaf Wand","Hippo","New York","2004–06",1,2006,"US","na","Home insurance","$5bn at its 2021 listing"],
+ ["Allon Bloch","K Health and Vroom","London","1997–2000",1,2000,"US","na","AI primary care, and online used cars","K Health valued at $1.5bn in 2023"],
+ ["Josh Goldman","KoBold Metals","Houston","2011–15",2,2015,"US","na","AI-led mineral exploration","Valued at $1.2bn in 2023"],
+ ["Arif Nathoo","Komodo Health","New Jersey","2005–13",2,2013,"US","na","Healthcare data","Valued at $3.3bn in 2021"],
+ ["Bob Kocher","Lyra Health","Boston and Washington","2001–11, with breaks",2,2011,"US","na","Mental health care","Valued at $5.9bn in 2022"],
+ ["Simon Glinsky","Match.com","Atlanta","1984–89",2,1989,"US","na","Online dating, launched in 1995","Match Group listed at $2.9bn in 2015"],
+ ["Mario Schlosser","Oscar Health","Frankfurt","2002–07",2,2007,"US","na","Health insurance","$7.9bn at its 2021 IPO"],
+ ["Patrick Quigley","Sidecar Health","Atlanta","1997–2003, with a break",2,2003,"US","na","Health insurance","Valued at $1bn in 2021"],
+ ["Ikenna Okezie","Somatus","Boston and New York","1999–2003",2,2003,"US","na","Kidney disease care","Valued at $2.5bn in 2022"],
+ ["Steve Abernethy","SquareTrade","New York","1995–99",2,1999,"US","na","Device protection plans","$1.4bn at its 2016 acquisition"],
+ ["Ahmed Khaishgi","SquareTrade","New York","1996–99",1,1999,"US","na","Device protection plans","$1.4bn at its 2016 acquisition"],
+ ["Hans Robertson","Verkada","Chicago","1999–2000",1,2000,"US","na","Cloud security cameras","Valued at $3.2bn in 2022"],
+ ["Oren Shoval","Via","Tel Aviv","2006–07",1,2007,"US","na","Public transit software","Valued at $3.5bn in 2023"],
+ ["Brett Huneycutt","Wealthsimple","Mexico City and New York","2006–10",2,2010,"CA","na","Investing app","Valued at $3.7bn in 2021"],
+ ["Michael Katchen","Wealthsimple","Toronto","2009–11",1,2011,"CA","na","Investing app","Valued at $3.7bn in 2021"],
+ ["Oliver Kharraz","Zocdoc","Munich and New York","2001–07",2,2007,"US","na","Doctor appointment booking","Valued at $1.8bn in 2015"],
+ ["Cyrus Massoumi","Zocdoc","New York","2004–07",1,2007,"US","na","Doctor appointment booking","Valued at $1.8bn in 2015"],
+ ["Joshua Hoffman","Zymergen","San Francisco","1997–2003",2,2003,"US","na","Bio-manufacturing","$3.5bn at its 2021 IPO"],
+ ["Kelsey Szot","Adept AI","New York","2016–21",2,2021,"US","na","AI software agents","Named a unicorn on the firm's list"],
+ ["Jeff Elton","ConcertAI","Boston","2000–04",2,2004,"US","na","Oncology data and AI","Named a unicorn on the firm's list"],
+ ["Godard Abel","G2","Cleveland and Munich","1994–99",2,1999,"US","na","Software review marketplace","Named a unicorn on the firm's list"],
+ ["Leigh Jasper","Aconex","","1998–2000",1,2000,"AU","ap","Construction collaboration software","Bought by Oracle for $1.2bn in 2017"],
+ ["Yada Piyajomkwan","Ajaib","Bangkok","2014–17",1,2017,"ID","ap","Investing app for Indonesia","Valued at $1bn in 2021"],
+ ["Vikram Chopra","Cars24","Mumbai","2006–09",1,2009,"IN","ap","Used-car marketplace","Valued at $3.3bn in 2021"],
+ ["Rohit Chennamaneni","Darwinbox","Chennai and Mumbai","2012–16",2,2016,"IN","ap","HR software","Valued at $1bn in 2023"],
+ ["Sophie Kim","Kurly","Hong Kong","2010–11",1,2011,"KR","ap","Grocery delivery","Valued at $1.7bn in 2023"],
+ ["Max Bittner","Lazada","Munich","2007–12",2,2012,"SG","ap","South-East Asian e-commerce","Bought by Alibaba at $1.5bn in 2016"],
+ ["Shan He","LinkDoc","Beijing and Shanghai","2011–17",2,2017,"CN","ap","Healthcare data","Valued at $1bn in 2020"],
+ ["Ananth Narayanan","Mensa Brands","Chennai, Chicago and Shanghai among others","1999–2015",3,2015,"IN","ap","Online brand aggregator","Valued at $1bn in 2021"],
+ ["Ruchi Kalra","OfBusiness and Oxyzo","Delhi and Mumbai","2007–16",2,2016,"IN","ap","B2B commerce and lending","OfBusiness valued at $5bn in 2021"],
+ ["Asish Mohapatra","OfBusiness and Oxyzo","Delhi","2006–10",2,2010,"IN","ap","B2B commerce and lending","OfBusiness valued at $5bn in 2021"],
+ ["Dhaval Shah","PharmEasy","Mumbai","2014–15",1,2015,"IN","ap","Online pharmacy","Valued at $5.6bn in 2021"],
+ ["Jaydeep Barman","Rebel Foods","London","2006–10",2,2010,"IN","ap","Cloud kitchens","Valued at $1.4bn in 2021"],
+ ["Deepak Garg","Rivigo","Sydney and Delhi","2006–14",2,2014,"IN","ap","Relay trucking","Valued at $1.1bn before its 2022 sale"],
+ ["Gazal Kalra","Rivigo","Delhi","2007–09",1,2009,"IN","ap","Relay trucking","Valued at $1.1bn before its 2022 sale"],
+ ["Prashant Tandon","Tata 1mg","New Jersey and San Francisco","2006–10",2,2010,"IN","ap","Online healthcare","Valued at $1.3bn in 2022"],
+ ["Naiyya Saggi","Good Glamm Group","Mumbai","2007–09",1,2009,"IN","ap","Beauty and personal care brands","Valued at $1.2bn in 2021"],
+ ["Vaibhav Gupta","Udaan","Atlanta","2007–11",2,2011,"IN","ap","B2B commerce for small shops","Valued at $3.1bn in 2021"],
+ ["Kavitha Subramanian","Upstox","Mumbai","2004–07",1,2007,"IN","ap","Online brokerage","Valued at $3.5bn in 2021"],
+ ["Amrit Acharya","Zetwerk","Silicon Valley","2016–18",1,2018,"IN","ap","Manufacturing marketplace","Valued at $2.5bn in 2021"],
+ ["Carlos García","Kavak","Bogotá","2012–14",1,2014,"MX","la","Used-car marketplace, Mexico's first unicorn","Valued at $8.7bn in 2021"],
+ ["Loreanne García","Kavak","Caracas and San Francisco","2006–13, with a break",2,2013,"MX","la","Used-car marketplace, Mexico's first unicorn","Valued at $8.7bn in 2021"],
+ ["Renato Andrade","Merama","São Paulo","2016–21",2,2021,"MX","la","Online brand aggregator","Valued at $1.2bn in 2021"],
+ ["Guilherme Nosralla","Merama","São Paulo","2010–19",2,2019,"MX","la","Online brand aggregator","Valued at $1.2bn in 2021"],
+ ["Andrés Bilbao","Rappi","Chicago and Sydney","2013–16",1,2016,"CO","la","On-demand delivery","Valued at $5.2bn in 2021"],
+ ["Adeyemi Ajao","Cabify","Madrid","2006–08",1,2008,"ES","eu","Ride-hailing","Valued at $1.4bn in 2023"],
+ ["Nikita Fahrenholz","Delivery Hero","Berlin","2008–10",1,2010,"DE","eu","Food delivery","$5.1bn at its 2017 IPO"],
+ ["Matt Robinson","GoCardless","London","2008–10",1,2010,"GB","eu","Bank payments","Valued at $2.1bn in 2022"],
+ ["Hiroki Takeuchi","GoCardless","London","2008–10",1,2010,"GB","eu","Bank payments","Valued at $2.1bn in 2022"],
+ ["Marco Pescarmona","Gruppo MutuiOnline","Milan","1995–2000",2,2000,"IT","eu","Mortgage and insurance comparison","Listed since 2007, worth $1.3bn in 2023"],
+ ["Aude Guo","InnovaFeed","Paris","2010–16",2,2016,"FR","eu","Insect protein for animal feed","Estimated above $1bn in 2022"],
+ ["Clément Ray","InnovaFeed","Paris","2011–16",2,2016,"FR","eu","Insect protein for animal feed","Estimated above $1bn in 2022"],
+ ["Felipe Navío","Job&Talent","Madrid","2005–08",1,2008,"ES","eu","Staffing marketplace","Valued at $2.4bn in 2021"],
+ ["Steven Mendel","ManyPets","London","1998–2004",2,2004,"GB","eu","Pet insurance","Valued at $2.4bn in 2021"],
+ ["Caspar Coppetti","On","Zurich","2001–03",1,2003,"CH","eu","Running shoes","$7.3bn at its 2021 IPO"],
+ ["Jeppe Rindom","Pleo","Copenhagen","2004–05",1,2005,"DK","eu","Company spending cards","Valued at $4.7bn in 2021"],
+ ["Alexandre Prot","Qonto","Paris","2006–11",2,2011,"FR","eu","Business banking","Valued at $4.8bn in 2022"],
+ ["Frank Freund","Raisin","Berlin and Munich","2007–12",2,2012,"DE","eu","Savings marketplace","Valued at $1.1bn in 2023"],
+ ["Tamaz Georgadze","Raisin","Berlin and Frankfurt","2003–13",3,2013,"DE","eu","Savings marketplace","Valued at $1.1bn in 2023"],
+ ["Michael Stephan","Raisin","Munich","2007–12",2,2012,"DE","eu","Savings marketplace","Valued at $1.1bn in 2023"],
+ ["Oliver Dlugosch","Razor Group","Düsseldorf","2014–19",2,2019,"DE","eu","Online brand aggregator","Valued at $1.2bn in 2023"],
+ ["Mato Peric","Scalable Capital","Hamburg","2008–11",1,2011,"DE","eu","Digital investing","Valued at $1.4bn in 2021"],
+ ["Ron Levin","TravelPerk","Amsterdam","2008–11",1,2011,"ES","eu","Business travel booking","Valued at $1.2bn in 2023"],
+ ["Akin Babayigit","Tripledot Studios","","2004–06",1,2006,"GB","eu","Mobile games","Valued at $1.4bn in 2022"],
+ ["Geoffroy Guigou","Younited","Paris","2004–06",1,2006,"FR","eu","Consumer lending","Valued at $1.2bn in 2022"],
+ ["Luca Ferrari","Bending Spoons","Copenhagen","2010–12",1,2012,"IT","eu","Mobile apps","Named a unicorn on the firm's list"],
+ ["Sven Schütt","IU Group","Hamburg","2002–04",1,2004,"DE","eu","Online university","Named a unicorn on the firm's list"],
+ ["Amir Schlachet","Global-e","Tel Aviv","2006–08",1,2008,"IL","mea","Cross-border e-commerce","$3.6bn at its 2021 IPO"],
+ ["Jeremy Hodara","Jumia","Paris, Mumbai and New Jersey","2006–12",2,2012,"NG","mea","African e-commerce","$2.2bn at its 2019 IPO"],
+ ["Sacha Poignonnec","Jumia","Paris and New Jersey","2007–12",2,2012,"NG","mea","African e-commerce","$2.2bn at its 2019 IPO"]
+].map(a=>({n:a[0],s:"found",b:a[4],r:a[7],y:a[5],c:a[6],co:a[1],uni:1,role:"Co-founder of "+a[1],at:(a[2]?a[2]+", ":"")+a[3]+".",after:a[8]+". "+a[9]+"."}));
+const CC={"Kyriakos Mitsotakis":"GR","Naheed Nenshi":"CA","Greg Hunt":"AU","Parit Wacharasindhu":"TH","William Hague":"GB","Toshimitsu Motegi":"JP","Corrado Passera":"IT","Wopke Hoekstra":"NL","Jayant Sinha":"IN","Dominic Barton":"CA","Jørgen Vig Knudstorp":"DK","Joey Wat":"CN","Delphine Arnault":"FR","Frank Appel":"DE","Vas Narasimhan":"CH","Helmut Panke":"DE","Ian Davis":"GB","Vittorio Colao":"IT","Oliver Bäte":"DE","Peter Sands":"GB","Adair Turner":"GB","Peter Wuffli":"CH","Tidjane Thiam":"CI","Mario Greco":"CH","Stephen Green":"GB","Howard Davies":"GB","Tan Hooi Ling":"SG","Naveen Tewari":"IN","Mudassir Sheikha":"AE","Magnus Olsson":"AE","Imran Amed":"GB","Tomoko Namba":"JP","Kenichi Ohmae":"JP","Brett Wigdortz":"GB","Mohsin Hamid":"PK"};
+const UNI={"Tony Xu":["DoorDash","$39bn at its 2020 IPO"],"Tan Hooi Ling":["Grab","$40bn at its 2021 listing"],"Naveen Tewari":["InMobi and Glance","Two unicorns"],"Robert Reffkin":["Compass","$8bn at its 2021 IPO"],"Mudassir Sheikha":["Careem","Bought by Uber for $3.1bn"],"Magnus Olsson":["Careem","Bought by Uber for $3.1bn"],"David Sacks":["Yammer","Bought by Microsoft for $1.2bn"],"Tomoko Namba":["DeNA","Listed in Tokyo"]};
+// n name, s field, b tenure band, r region, y year left (approximate for some), led = left off the brochure
+const P=[
+ {n:"Kyriakos Mitsotakis",s:"pol",b:1,r:"eu",y:1997,role:"Prime Minister of Greece since 2019",at:"London office, 1995–97, working on telecoms and financial services.",after:"Banking and venture capital in Athens, then parliament. Prime Minister since 2019."},
+ {n:"Pete Buttigieg",s:"pol",b:1,r:"na",y:2010,role:"US Secretary of Transportation, 2021–25",at:"Consultant in Chicago, 2007–10.",after:"Mayor of South Bend at 29, a 2020 presidential run, then the cabinet."},
+ {n:"Bobby Jindal",s:"pol",b:1,r:"na",y:1995,role:"Governor of Louisiana, 2008–16",at:"A short spell as a consultant after Oxford.",after:"Ran Louisiana's health department at 24, then Congress and the governor's mansion."},
+ {n:"Tom Cotton",s:"pol",b:1,r:"na",y:2011,role:"US Senator for Arkansas since 2015",at:"Joined after leaving the Army in 2009 and stayed briefly.",after:"Elected to the House in 2012 and the Senate in 2014."},
+ {n:"Susan Rice",s:"pol",b:1,r:"na",y:1992,role:"US National Security Adviser, 2013–17",at:"Consultant in Toronto, 1990–92.",after:"US Ambassador to the UN, then National Security Adviser."},
+ {n:"Naheed Nenshi",s:"pol",b:1,r:"na",y:1998,role:"Mayor of Calgary, 2010–21",at:"Several years as a consultant early in his career.",after:"Three terms as mayor. Leader of Alberta's New Democratic Party since 2024."},
+ {n:"Sylvia Mathews Burwell",s:"pol",b:1,r:"na",y:1992,ini:"SB",role:"US Health Secretary, 2014–17",at:"Associate in New York from 1990.",after:"White House budget director, then Health and Human Services Secretary."},
+ {n:"Dave McCormick",s:"pol",b:1,r:"na",y:1999,role:"US Senator for Pennsylvania since 2025",at:"Consultant in Pittsburgh, 1996–99.",after:"US Treasury under secretary and chief executive of Bridgewater before the Senate."},
+ {n:"Greg Hunt",s:"pol",b:1,r:"ap",y:2001,role:"Australia's Health Minister, 2017–22",at:"Engagement manager, 1999–2001.",after:"Two decades in parliament. Health Minister through the pandemic."},
+ {n:"Parit Wacharasindhu",s:"pol",b:1,r:"ap",y:2018,role:"Thai MP and People's Party spokesperson",at:"Consultant until 2018.",after:"Member of Thailand's parliament since 2023."},
+ {n:"William Hague",s:"pol",b:2,r:"eu",y:1988,role:"UK Foreign Secretary, 2010–14",at:"Management consultant for about five years in the 1980s.",after:"MP at 27 and Conservative leader at 36. Chancellor of the University of Oxford since 2025."},
+ {n:"Toshimitsu Motegi",s:"pol",b:2,r:"ap",y:1992,role:"Foreign Minister of Japan",at:"Consultant, 1984–92.",after:"Entered the Diet in 1993. Foreign Minister 2019–21 and again since October 2025."},
+ {n:"Corrado Passera",s:"pol",b:2,r:"eu",y:1985,role:"Italy's Minister of Economic Development, 2011–13",at:"Five years from 1980, reorganising banks and insurers.",after:"Chief executive of Intesa Sanpaolo, 2002–11, then a minister in the Monti government."},
+ {n:"Wopke Hoekstra",s:"pol",b:3,r:"eu",y:2017,role:"EU Commissioner for Climate, Net Zero and Clean Growth",at:"2006–17, a partner from 2013.",after:"Dutch finance minister and foreign minister before Brussels."},
+ {n:"Jayant Sinha",s:"pol",b:3,r:"ap",y:2004,role:"India's Minister of State for Finance, then Civil Aviation, 2014–19",at:"About twelve years in Boston and Delhi, a partner from 1999.",after:"Omidyar Network, then parliament and government."},
+ {n:"Dominic Barton",s:"pol",b:3,r:"na",y:2018,role:"Canada's Ambassador to China, 2019–21",at:"Joined in Toronto in 1986. Global managing partner, 2009–18.",after:"Ambassador in Beijing, then chair of Rio Tinto since 2022."},
+ {n:"Isobel Coleman",s:"pol",b:3,r:"na",y:2002,role:"US Ambassador to the UN for Management and Reform, 2014–17",at:"About a decade in New York, a partner in the financial institutions group from 1998.",after:"Council on Foreign Relations, the UN post, then deputy administrator of USAID."},
+
+ {n:"Sundar Pichai",s:"corp",b:1,r:"na",y:2004,role:"Chief executive of Alphabet and Google",at:"A short spell as a consultant after Wharton.",after:"Joined Google in 2004. Chief executive of Google since 2015 and of Alphabet since 2019."},
+ {n:"Sheryl Sandberg",s:"corp",b:1,r:"na",y:1996,role:"Chief operating officer of Meta, 2008–22",at:"Management consultant, 1995–96.",after:"US Treasury chief of staff, then Google, then fourteen years at Meta."},
+ {n:"Jørgen Vig Knudstorp",s:"corp",b:1,r:"eu",y:2001,ini:"JK",role:"Chief executive of the LEGO Group, 2004–16",at:"About three years as a consultant.",after:"Joined LEGO in 2001 and led it back from near collapse."},
+ {n:"John Malone",s:"corp",b:1,r:"na",y:1970,role:"Cable billionaire behind TCI and Liberty Media",at:"Joined in 1968 after Bell Labs and left within about two years.",after:"Ran cable giant TCI from 1973 to 1996, then built Liberty Media."},
+ {n:"Kevin Sharer",s:"corp",b:1,r:"na",y:1984,role:"Chairman and chief executive of Amgen, 2000–12",at:"Consultant in Washington, 1982–84.",after:"General Electric and MCI, then two decades at Amgen."},
+ {n:"Sarah Friar",s:"corp",b:1,r:"na",y:1998,role:"Chief financial officer of OpenAI since 2024",at:"Analyst, starting in South Africa.",after:"Finance chief of Square, then chief executive of Nextdoor."},
+ {n:"Joey Wat",s:"corp",b:1,r:"ap",y:2003,role:"Chief executive of Yum China since 2018",at:"Consultant in Hong Kong, 2000–03.",after:"A. S. Watson Group, then Yum China, which runs KFC and Pizza Hut there."},
+ {n:"Delphine Arnault",s:"corp",b:1,r:"eu",y:2000,role:"Chair and chief executive of Christian Dior Couture since 2023",at:"Two years as a consultant.",after:"Rose through Dior and Louis Vuitton inside her family's LVMH group."},
+ {n:"James McNerney",s:"corp",b:2,r:"na",y:1982,role:"Chief executive of Boeing, 2005–15",at:"Senior project manager, 1978–82.",after:"Two decades at General Electric, then the top job at 3M and at Boeing."},
+ {n:"Frank Appel",s:"corp",b:2,r:"eu",y:2000,role:"Chief executive of Deutsche Post DHL, 2008–23",at:"Seven years as a consultant, leaving as a partner.",after:"Fifteen years running the world's largest logistics group."},
+ {n:"Vas Narasimhan",s:"corp",b:2,r:"eu",y:2005,role:"Chief executive of Novartis since 2018",at:"A physician who worked as a consultant and engagement manager.",after:"Joined Novartis in 2005 and rose through drug development."},
+ {n:"Helmut Panke",s:"corp",b:2,r:"eu",y:1982,role:"Chairman of BMW's management board, 2002–06",at:"Consultant, 1978–82.",after:"A nuclear physicist who joined BMW in 1982 and ended up running it."},
+ {n:"Thomas Kurian",s:"corp",b:2,r:"na",y:1996,role:"Chief executive of Google Cloud since 2019",at:"About six years in London and Brussels.",after:"Twenty-two years at Oracle before Google."},
+ {n:"Lou Gerstner",s:"corp",b:3,r:"na",y:1977,role:"Chairman and chief executive of IBM, 1993–2002",at:"Twelve years. A partner at 28 and a senior partner at 31.",after:"American Express and RJR Nabisco, then the first outsider to run IBM. Died in December 2025, aged 83."},
+ {n:"Hubert Joly",s:"corp",b:3,r:"na",y:1996,role:"Chief executive of Best Buy, 2012–19",at:"Thirteen years in Paris and the United States.",after:"Credited with Best Buy's turnaround. Now teaches at Harvard Business School."},
+ {n:"Ian Davis",s:"corp",b:3,r:"eu",y:2010,role:"Chairman of Rolls-Royce, 2013–21",at:"Three decades. Worldwide managing director, 2003–09.",after:"Chaired Rolls-Royce through its restructuring."},
+ {n:"Greg Case",s:"corp",b:3,r:"na",y:2005,role:"Chief executive of Aon since 2005",at:"Seventeen years. Led the insurance practice, then financial services.",after:"Hired straight from the firm to run Aon, then a client industry."},
+ {n:"Vittorio Colao",s:"corp",b:3,r:"eu",y:1996,role:"Chief executive of Vodafone, 2008–18",at:"About a decade from 1986, a partner in Milan.",after:"Ten years atop Vodafone. Italy's minister for technological innovation, 2021–22."},
+ {n:"Jeffrey Skilling",s:"corp",b:3,r:"na",y:1990,led:1,role:"Chief executive of Enron, 2001",at:"Joined in 1979, became a partner and advised Enron.",after:"Ran Enron for six months in 2001. Convicted of fraud and conspiracy in 2006. Released in 2019."},
+ {n:"Michael Pearson",s:"corp",b:3,r:"na",y:2008,led:1,role:"Chief executive of Valeant Pharmaceuticals, 2008–16",at:"Twenty-three years from 1985, rising to director.",after:"Forced out in 2016 after Valeant's drug-pricing and accounting scandal."},
+ {n:"Klaus Zumwinkel",s:"corp",b:3,r:"eu",y:1984,led:1,role:"Chief executive of Deutsche Post, 1990–2008",at:"Ten years, 1974–84.",after:"Resigned during a tax investigation and was convicted of tax evasion in 2009, with a suspended sentence."},
+
+ {n:"Jane Fraser",s:"fin",b:3,r:"na",y:2004,role:"Chief executive of Citigroup since 2021",at:"A decade to 2004, a partner in financial services.",after:"The first woman to lead a major Wall Street bank."},
+ {n:"James Gorman",s:"fin",b:3,r:"na",y:1999,role:"Chief executive of Morgan Stanley, 2010–23",at:"Twelve years from 1987, a senior partner in financial services.",after:"Merrill Lynch, then Morgan Stanley. Chairman of Disney since 2025."},
+ {n:"Oliver Bäte",s:"fin",b:3,r:"eu",y:2007,role:"Chief executive of Allianz since 2015",at:"Fourteen years. Led the German and then the European insurance practice.",after:"Joined a client industry's biggest name and now runs it."},
+ {n:"Peter Sands",s:"fin",b:3,r:"eu",y:2002,role:"Chief executive of Standard Chartered, 2006–15",at:"London, 1988–2002, a partner from 1996.",after:"Runs the Global Fund to Fight AIDS, Tuberculosis and Malaria."},
+ {n:"Adair Turner",s:"fin",b:3,r:"eu",y:1995,role:"Chairman of the UK Financial Services Authority, 2008–13",at:"Joined in 1982 and became a director in 1994.",after:"Led Britain's financial regulator through the banking crisis."},
+ {n:"Peter Wuffli",s:"fin",b:3,r:"eu",y:1994,role:"Chief executive of UBS, 2003–07",at:"Joined in 1984. A partner in Switzerland from 1990.",after:"Led UBS for four years. Later chaired Partners Group."},
+ {n:"Rajat Gupta",s:"fin",b:3,r:"na",y:2007,led:1,role:"Managing director of McKinsey, 1994–2003",at:"Joined in 1973 and served three terms at its head.",after:"Convicted in 2012 of passing Goldman Sachs boardroom secrets to the Galleon hedge fund. Served a two-year sentence."},
+ {n:"Anil Kumar",s:"fin",b:3,r:"na",y:2009,led:1,role:"Senior partner at McKinsey",at:"Joined in 1986.",after:"Pleaded guilty in 2010 to passing client secrets to Galleon, testified for the prosecution and was sentenced to probation."},
+ {n:"Tidjane Thiam",s:"fin",b:2,r:"mea",y:1994,role:"Chief executive of Credit Suisse, 2015–20",at:"Paris and New York, 1986–94.",after:"A minister in Ivory Coast, then Prudential and Credit Suisse. Leads the opposition PDCI. His 2025 presidential candidacy was rejected."},
+ {n:"Mario Greco",s:"fin",b:2,r:"eu",y:1994,role:"Chief executive of Zurich Insurance since 2016",at:"Milan, 1986–94, a partner from 1992.",after:"Ran Generali before Zurich."},
+ {n:"Stephen Green",s:"fin",b:2,r:"eu",y:1982,role:"Chief executive, then chairman of HSBC, 2003–10",at:"Joined in 1977.",after:"Twenty-eight years at HSBC, then UK trade minister, 2011–13."},
+ {n:"Howard Davies",s:"fin",b:2,r:"eu",y:1987,role:"Chairman of NatWest Group, 2015–24",at:"1982–87.",after:"First chairman of the UK Financial Services Authority, then director of the London School of Economics."},
+ {n:"Ian Narev",s:"fin",b:2,r:"ap",y:2007,led:1,role:"Chief executive of Commonwealth Bank of Australia, 2011–18",at:"1998–2007, in New York, Sydney and Auckland.",after:"Announced his exit amid allegations of mass anti-money-laundering breaches. Now runs SEEK."},
+ {n:"Roelof Botha",s:"fin",b:1,r:"na",y:1998,role:"Led Sequoia Capital, 2022–25",at:"Business analyst in Johannesburg, 1996–98.",after:"PayPal's finance chief at 28, then two decades at Sequoia."},
+
+ {n:"Tony Xu",s:"found",b:1,r:"na",y:2009,role:"Co-founder and chief executive of DoorDash",at:"Business analyst.",after:"Started DoorDash at Stanford in 2013 and still runs it."},
+ {n:"Nadiem Makarim",s:"found",b:1,r:"ap",y:2009,led:1,role:"Founder of Gojek",at:"Three years as a consultant in Jakarta.",after:"Indonesia's education minister, 2019–24. Convicted in June 2026 over school laptop procurement and sentenced to ten years, cut to nine on appeal. He denies wrongdoing."},
+ {n:"Tan Hooi Ling",s:"found",b:1,r:"ap",y:2009,ini:"TH",role:"Co-founder of Grab",at:"Business analyst in Kuala Lumpur. The firm sponsored her Harvard MBA.",after:"Grab began as a Harvard class project. She stepped back from operating roles in 2023."},
+ {n:"Naveen Tewari",s:"found",b:1,r:"ap",y:2003,role:"Founder and chief executive of InMobi",at:"Business analyst after IIT Kanpur.",after:"Founded InMobi in 2007, India's first tech unicorn."},
+ {n:"David Sacks",s:"found",b:1,r:"na",y:1999,role:"Founder of Yammer, White House AI and crypto adviser",at:"Management consultant until 1999.",after:"PayPal's first operating chief, then Yammer and Craft Ventures. White House adviser, 2025–26."},
+ {n:"Robert Reffkin",s:"found",b:1,r:"na",y:2002,role:"Co-founder and chief executive of Compass",at:"Analyst, 2000–02.",after:"Goldman Sachs, then co-founded the property brokerage Compass in 2012."},
+ {n:"Carlos Watson",s:"found",b:1,r:"na",y:1997,led:1,role:"Co-founder of Ozy Media",at:"Consultant from 1995.",after:"Convicted of fraud in 2024 and sentenced to nearly ten years. Granted clemency by President Trump in March 2025."},
+ {n:"Mudassir Sheikha",s:"found",b:2,r:"mea",y:2012,role:"Co-founder and chief executive of Careem",at:"Dubai office, 2008–12.",after:"Started Careem with a colleague in 2012. Uber bought the ride-hailing business for $3.1 billion."},
+ {n:"Magnus Olsson",s:"found",b:2,r:"mea",y:2012,role:"Co-founder of Careem",at:"Stockholm, Dubai and Abu Dhabi, 2006–12.",after:"Left after a brain aneurysm that nearly killed him and co-founded Careem."},
+ {n:"Imran Amed",s:"found",b:2,r:"eu",y:2006,role:"Founder of The Business of Fashion",at:"London office, 2002–06.",after:"Started The Business of Fashion as a blog in 2007 and still edits it."},
+ {n:"Tomoko Namba",s:"found",b:3,r:"ap",y:1999,role:"Founder of DeNA",at:"Rose to partner, among the first Japanese women to do so.",after:"Founded the mobile games company DeNA in 1999."},
+
+ {n:"Tom Peters",s:"ideas",b:2,r:"na",y:1981,role:"Co-author of In Search of Excellence",at:"San Francisco, 1974–81. Led the organisation practice.",after:"The 1982 book, written with Robert Waterman, turned management writing into a mass market."},
+ {n:"Kenichi Ohmae",s:"ideas",b:3,r:"ap",y:1995,role:"Author of The Mind of the Strategist",at:"1972–95. Senior partner who ran the Japan practice.",after:"Known as Mr. Strategy."},
+ {n:"Bill Drayton",s:"ideas",b:3,r:"na",y:1977,role:"Founder of Ashoka",at:"About ten years as a consultant.",after:"Founded Ashoka in 1981 and popularised the idea of the social entrepreneur."},
+ {n:"Tjada D'Oyen McKenna",s:"ideas",b:1,r:"na",y:1998,ini:"TM",role:"Chief executive of Mercy Corps since 2020",at:"Consultant early in her career.",after:"Gates Foundation, USAID's Feed the Future, CARE and Habitat for Humanity."},
+ {n:"Chelsea Clinton",s:"ideas",b:1,r:"na",y:2006,role:"Vice chair of the Clinton Foundation",at:"Consultant in New York from 2003.",after:"Author and public health academic alongside the foundation."},
+ {n:"Brett Wigdortz",s:"ideas",b:1,r:"eu",y:2002,role:"Founder of Teach First",at:"Junior consultant from 2000, in South-East Asia and then London.",after:"Founded Teach First in 2002 out of a project he worked on at the firm. Ran it until 2017."},
+ {n:"Angela Duckworth",s:"ideas",b:1,r:"na",y:1997,role:"Psychologist and author of Grit",at:"About a year as a consultant.",after:"Left to teach maths. Now a professor at the University of Pennsylvania."},
+ {n:"Anand Giridharadas",s:"ideas",b:1,r:"na",y:2005,role:"Author of Winners Take All",at:"Consultant in Mumbai from 2003.",after:"Became a journalist. His 2018 book attacks the elite problem-solving culture he came from."},
+
+ {n:"Mohsin Hamid",s:"cult",b:2,r:"ap",y:2001,role:"Novelist",at:"Consultant in New York for several years, writing on the side.",after:"The Reluctant Fundamentalist (2007) and Exit West (2017), both shortlisted for the Booker Prize."},
+ {n:"Lisa Joy",s:"cult",b:1,r:"na",y:2004,role:"Co-creator of Westworld",at:"Consultant in Los Angeles.",after:"Co-created Westworld (2016–22) and is an executive producer of Fallout."},
+ {n:"Josh Singer",s:"cult",b:1,r:"na",y:1996,role:"Oscar-winning screenwriter of Spotlight",at:"Business analyst.",after:"Wrote for The West Wing, then won the 2016 Academy Award for Spotlight."},
+ {n:"Jeff Luhnow",s:"cult",b:2,r:"na",y:1998,led:1,role:"General manager of the Houston Astros, 2011–20",at:"Five years as a consultant.",after:"Rebuilt the Astros with analytics. Suspended by Major League Baseball and fired in 2020 over the team's sign-stealing scheme."},
+ {n:"Jason Wright",s:"cult",b:2,r:"na",y:2020,role:"President of the Washington Commanders, 2020–24",at:"Joined in 2013 after seven seasons as an NFL running back. Became a partner.",after:"The first Black team president in NFL history."}
+].filter(p=>!p.led).concat(F);
+P.forEach((p,i)=>{p.id=i;const w=p.n.split(" ");p.last=w[w.length-1];p.ini=p.ini||(w[0][0]+p.last[0]);p.dec=Math.floor(p.y/10)*10+"s"});
+P.find(p=>p.n==="Tan Hooi Ling").last="Tan";
+const flag=c=>String.fromCodePoint(...[...c].map(ch=>127397+ch.charCodeAt(0)));
+let RN=null; try{RN=new Intl.DisplayNames(["en"],{type:"region"})}catch(e){}
+const cname=c=>{try{return RN?RN.of(c):c}catch(e){return c}};
+const lastN={}; P.forEach(p=>{lastN[p.last]=(lastN[p.last]||0)+1});
+P.forEach(p=>{p.c=p.c||CC[p.n]||"US"; if(UNI[p.n]){p.co=UNI[p.n][0];p.uni=1;p.val=UNI[p.n][1]} p.tile=lastN[p.last]>1?p.n[0]+". "+p.last:p.last});
+const CKEYS=[...new Set(P.map(p=>p.c))].sort((a,b)=>P.filter(p=>p.c===b).length-P.filter(p=>p.c===a).length||a.localeCompare(b));
+const DECS=["1970s","1980s","1990s","2000s","2010s","2020s"];
+const GROUPS={
+  field:{label:"Field",cols:"two",keys:SK,of:p=>p.s,name:k=>SECT[k].label,color:k=>"var(--"+k+")",sort:(a,b)=>a.last.localeCompare(b.last)},
+  tenure:{label:"Years at the firm",cols:"three",keys:[1,2,3],of:p=>p.b,name:k=>BAND[k],sort:(a,b)=>SK.indexOf(a.s)-SK.indexOf(b.s)||a.last.localeCompare(b.last),pct:true},
+  decade:{label:"Decade they left",cols:"three",keys:DECS,of:p=>p.dec,name:k=>"Left in the "+k,sort:(a,b)=>a.y-b.y},
+  region:{label:"Region",cols:"two",keys:Object.keys(REG),of:p=>p.r,name:k=>REG[k],sort:(a,b)=>SK.indexOf(a.s)-SK.indexOf(b.s)||b.b-a.b},
+  country:{label:"Country",cols:"three",keys:CKEYS,of:p=>p.c,name:k=>flag(k)+" "+cname(k),sort:(a,b)=>SK.indexOf(a.s)-SK.indexOf(b.s)||b.b-a.b},
+  ledger:{label:"Brochure",cols:"two",keys:[0,1],of:p=>p.led?1:0,name:k=>k?"Left off the brochure":"On the brochure",color:k=>k?"var(--alert)":null,sort:(a,b)=>b.b-a.b||SK.indexOf(a.s)-SK.indexOf(b.s)}
+};
+const cnt=f=>P.filter(f).length;
+const CH=[
+ {short:"The wall",group:"field",t:"One hundred and fifty names, one former employer",x:()=>"Every tile is someone who once worked at McKinsey, grouped by where they went next. <b>The colour is the field. The flag is where they made their name.</b>"},
+ {short:"Unicorn makers",group:"field",hl:p=>p.uni,t:"The unicorn makers",x:()=>"<b>"+cnt(p=>p.uni)+" founders of billion-dollar companies.</b> DoorDash, Grab, Kavak, Faire, FanDuel, Delivery Hero, On, Qonto, Careem and Jumia all had a former consultant among their founders. The firm counts 80 alumni-founded unicorns worth $335 billion."},
+ {short:"By country",group:"country",hl:p=>p.uni,t:"Founders in "+new Set(P.filter(p=>p.uni).map(p=>p.c)).size+" countries",x:()=>"The same founders, sorted by where they built. The United States has "+cnt(p=>p.uni&&p.c==="US")+", <b>India "+cnt(p=>p.uni&&p.c==="IN")+" and Germany "+cnt(p=>p.uni&&p.c==="DE")+"</b>. Mexico's first unicorn and Africa's first are both here."},
+ {short:"Governments",group:"field",hl:p=>p.s==="pol",t:"From the firm to the cabinet table",x:()=>"<b>Greece's prime minister, Japan's foreign minister and an EU commissioner</b> all started here. So did two sitting US senators, two US cabinet secretaries, a national security adviser, and ministers in Britain, Italy, India and Australia."},
+ {short:"Corner offices",group:"field",hl:p=>p.s==="corp"||p.s==="fin",t:"The corner offices",x:()=>"<b>Alphabet, Citigroup, Allianz, Novartis, Aon, Zurich and Yum China</b> are led by alumni today. IBM, Boeing, LEGO, Vodafone, HSBC and Morgan Stanley have been. Fortune counts more Fortune 500 chiefs from this firm than from any other employer."},
+ {short:"Unexpected",group:"field",hl:p=>p.s==="ideas"||p.s==="cult",t:"The careers nobody predicted",x:()=>"<b>An Oscar-winning screenwriter, the co-creator of Westworld, a twice Booker-shortlisted novelist and the first Black president of an NFL team.</b> Also the founders of Ashoka and Teach First, and the psychologist who wrote Grit."},
+ {short:"Gulf & Africa",group:"region",hl:p=>p.r==="mea",t:"The Gulf and Africa",x:()=>"<b>Careem's two founders left the Dubai office together in 2012</b> and built the Gulf's first tech unicorn. Two Paris colleagues founded Jumia, Africa's first. Tidjane Thiam went from the firm to an Ivorian ministry and on to lead Prudential and Credit Suisse."},
+ {short:"Five decades",group:"decade",t:"Five decades of departures",x:()=>"Sorted by the decade each person left, from John Malone in 1970 to the founders who walked out in 2021. <b>The 2000s and 2010s are the fullest rows</b>, the years most of the start-up founders left."},
+ {short:"Explore",group:null,t:"Now sort it yourself",x:()=>"Group the wall four ways, light up a field, or search for someone."}
+];
+const state={ch:0,group:"field",sector:"all",ledger:true,q:"",sel:null};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const RM=()=>window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+const wall=$("#wall"), explore=()=>state.ch===CH.length-1;
+
+/* tiles are created once and moved between groups */
+const tiles=new Map();
+P.forEach((p,i)=>{
+  const b=document.createElement("button");
+  b.type="button"; b.className="tile b2"; b.innerHTML='<span class="fl" aria-hidden="true">'+flag(p.c)+'</span>'+esc(p.tile);
+  b.style.setProperty("--c","var(--"+p.s+")"); b.style.setProperty("--i",i);
+  b.setAttribute("aria-label",p.n+", "+p.role);
+  b.title=p.n;
+  b.addEventListener("click",()=>{state.sel=state.sel===p.id?null:p.id;render(true)});
+  tiles.set(p.id,b);
+});
+
+function isShown(p){return !explore()||state.ledger||!p.led}
+function isLit(p){
+  const c=CH[state.ch];
+  if(!explore())return c.hl?c.hl(p):true;
+  return (state.sector==="all"||p.s===state.sector)&&(!state.q||p.n.toLowerCase().includes(state.q));
+}
+
+function emblem(p){
+  const c="var(--"+p.s+")", r=30, circ=2*Math.PI*r, frac=1;
+  const di=DECS.indexOf(p.dec), a=(-90+di/6*360+30)*Math.PI/180, mx=38+Math.cos(a)*r, my=38+Math.sin(a)*r;
+  let ticks="";
+  for(let i=0;i<6;i++){const t=(-90+i/6*360)*Math.PI/180;ticks+='<line x1="'+(38+Math.cos(t)*34)+'" y1="'+(38+Math.sin(t)*34)+'" x2="'+(38+Math.cos(t)*37)+'" y2="'+(38+Math.sin(t)*37)+'" stroke="var(--muted)" stroke-width="1"/>'}
+  return '<svg viewBox="0 0 76 76" role="img" aria-label="Emblem for '+esc(p.n)+'">'+ticks+
+    '<circle cx="38" cy="38" r="'+r+'" fill="none" stroke="var(--line)" stroke-width="3"/>'+
+    '<circle cx="38" cy="38" r="'+r+'" fill="none" stroke="'+c+'" stroke-width="3" stroke-linecap="round" stroke-dasharray="'+(circ*frac-(frac<1?2:0))+' '+circ+'" transform="rotate(-90 38 38)"/>'+
+    '<circle cx="38" cy="38" r="22" fill="color-mix(in srgb,'+c+' 26%,transparent)" stroke="'+c+'" stroke-width="1.5"/>'+
+    '<text x="38" y="39" text-anchor="middle" dominant-baseline="central" font-family="var(--display)" font-weight="800" font-size="18" fill="var(--ink)">'+esc(p.ini)+'</text>'+
+    '<circle cx="'+mx+'" cy="'+my+'" r="4" fill="var(--gold)" stroke="var(--panel)" stroke-width="1.5"/>'+
+    (p.led?'<circle cx="62" cy="14" r="8" fill="var(--alert)"/><path d="M58.5 10.5l7 7M65.5 10.5l-7 7" stroke="#1a0705" stroke-width="2" stroke-linecap="round"/>':'')+'</svg>';
+}
+function detail(p){
+  const d=document.createElement("div"); d.className="detail"; d.style.setProperty("--c","var(--"+p.s+")");
+  d.innerHTML='<div class="who">'+emblem(p)+'<div><h3>'+esc(p.n)+'</h3><p class="role">'+esc(p.role)+'</p></div><button type="button" class="x" aria-label="Close">×</button></div>'+
+    '<div class="tags"><span class="tag f">'+esc(SECT[p.s].label)+'</span><span class="tag">Left in the '+p.dec+'</span><span class="tag">'+flag(p.c)+' '+esc(cname(p.c))+'</span>'+(p.led?'<span class="tag l">Left off the brochure</span>':'')+'</div>'+
+    '<dl>'+(p.co?'<div><dt>Built</dt><dd>'+esc(p.co)+(p.val?'. '+esc(p.val)+'.':'')+'</dd></div>':'')+'<div><dt>At the firm</dt><dd>'+esc(p.at)+'</dd></div><div><dt>Afterwards</dt><dd>'+esc(p.after)+'</dd></div></dl>';
+  d.querySelector(".x").addEventListener("click",()=>{state.sel=null;render(true);tiles.get(p.id).focus()});
+  return d;
+}
+
+function render(keepScroll){
+  const c=CH[state.ch], gk=explore()?state.group:c.group, G=GROUPS[gk];
+  // caption and chrome
+  $("#cNum").textContent="Chapter "+(state.ch+1)+" of "+CH.length;
+  $("#cTitle").textContent=c.t; $("#cText").innerHTML=c.x();
+  $("#back").disabled=$("#back2").disabled=state.ch===0; $("#next").disabled=$("#next2").disabled=explore();
+  document.querySelectorAll("#rail button").forEach((b,i)=>{b.setAttribute("aria-current",String(i===state.ch))});
+  $("#tools").classList.toggle("on",explore());
+  document.querySelectorAll("#groupby .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===state.group)));
+  document.querySelectorAll("#fields .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k===state.sector)));
+  document.querySelectorAll("[data-led]").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.led==="1")===state.ledger)));
+
+  // FLIP: remember where every tile is
+  const before=new Map(); tiles.forEach((b,id)=>{if(b.isConnected)before.set(id,b.getBoundingClientRect())});
+  const shown=P.filter(isShown);
+  if(state.sel!==null&&!shown.some(p=>p.id===state.sel&&isLit(p)))state.sel=null;
+  wall.className=(wall.classList.contains("first")?"first ":"")+G.cols;
+  const frag=document.createDocumentFragment(); let det=null;
+  for(const k of G.keys){
+    const g=shown.filter(p=>G.of(p)===k).sort(G.sort); if(!g.length)continue;
+    const sec=document.createElement("section"); sec.className="grp";
+    const col=G.color&&G.color(k); if(col)sec.style.setProperty("--gc",col);
+    const lit=g.filter(isLit).length;
+    sec.innerHTML='<header><span class="num">'+g.length+'</span><span class="lab">'+esc(G.name(k))+'</span><span class="sub">'+(G.pct?Math.round(g.length/shown.length*100)+"% of the wall":(lit<g.length&&lit?lit+" lit":""))+'</span></header>';
+    const box=document.createElement("div"); box.className="tiles";
+    g.forEach(p=>{
+      const b=tiles.get(p.id), on=isLit(p);
+      b.classList.toggle("dim",!on); b.classList.toggle("sel",p.id===state.sel); b.classList.remove("hide");
+      b.setAttribute("aria-expanded",String(p.id===state.sel));
+      box.append(b);
+      if(p.id===state.sel){det=detail(p);box.append(det)}
+    });
+    sec.append(box); frag.append(sec);
+  }
+  wall.replaceChildren(frag);
+  if(!shown.length)wall.innerHTML='<p class="empty">No one matches.</p>';
+
+  if(!RM()&&!wall.classList.contains("first")){
+    tiles.forEach((b,id)=>{
+      if(!b.isConnected)return; const o=before.get(id); if(!o)return;
+      const n=b.getBoundingClientRect(), dx=o.left-n.left, dy=o.top-n.top;
+      if(Math.abs(dx)<1&&Math.abs(dy)<1)return;
+      b.animate([{transform:"translate("+dx+"px,"+dy+"px)"},{transform:"none"}],{duration:650+Math.min(350,Math.hypot(dx,dy)*0.5),easing:"cubic-bezier(.2,.8,.2,1)",delay:(id%19)*9});
+    });
+  }
+  if(det&&keepScroll)det.scrollIntoView({behavior:RM()?"auto":"smooth",block:"nearest"});
+}
+
+function go(i){
+  if(i<0||i>=CH.length)return;
+  state.ch=i; state.sel=null;
+  if(explore()){state.group="field";state.sector="all";state.q="";$("#q").value="";state.ledger=true}
+  render(false);
+  const b=document.querySelectorAll("#rail button")[i]; if(b&&b.scrollIntoView)b.scrollIntoView({behavior:RM()?"auto":"smooth",block:"nearest",inline:"center"});
+}
+
+/* chrome */
+CH.forEach((c,i)=>{const b=document.createElement("button");b.type="button";b.innerHTML="<i>"+(i+1)+"</i>"+esc(c.short);b.addEventListener("click",()=>go(i));$("#rail").append(b)});
+$("#back").addEventListener("click",()=>go(state.ch-1));
+$("#next").addEventListener("click",()=>go(state.ch+1));
+const up=()=>$("#rail").scrollIntoView({behavior:RM()?"auto":"smooth",block:"start"});
+$("#back2").addEventListener("click",()=>{go(state.ch-1);up()});
+$("#next2").addEventListener("click",()=>{go(state.ch+1);up()});
+document.addEventListener("keydown",e=>{
+  if(e.target.closest("input"))return;
+  if(e.key==="ArrowRight")go(state.ch+1); else if(e.key==="ArrowLeft")go(state.ch-1);
+  else if(e.key==="Escape"&&state.sel!==null){state.sel=null;render(true)}
+});
+function chip(box,k,label,color,fn){const b=document.createElement("button");b.type="button";b.className="chip";b.dataset.k=k;b.innerHTML=(color?'<span class="d" style="--c:var(--'+color+')"></span>':"")+esc(label);b.addEventListener("click",fn);box.append(b)}
+["field","country","region","decade"].forEach(k=>chip($("#groupby"),k,GROUPS[k].label,null,()=>{state.group=k;render(false)}));
+chip($("#fields"),"all","Everyone",null,()=>{state.sector="all";render(false)});
+SK.forEach(k=>chip($("#fields"),k,SECT[k].label,k,()=>{state.sector=k;render(false)}));
+document.querySelectorAll("[data-led]").forEach(b=>b.addEventListener("click",()=>{state.ledger=b.dataset.led==="1";render(false)}));
+$("#q").addEventListener("input",e=>{state.q=e.target.value.trim().toLowerCase();render(false)});
+$("#fldkey").innerHTML=SK.map(k=>'<span class="fld" style="--c:var(--'+k+')"><i></i>'+esc(SECT[k].label)+'</span>').join("");
+
+render(false);
+setTimeout(()=>wall.classList.remove("first"),1700);
+</script>
+</body>
+</html>

@@ -12,6 +12,10 @@ pnpm build      # production build in dist/
 
 `docs/index.html` is a prebuilt single-file version of the page. Open it directly in a browser, or point GitHub Pages at the `docs/` folder.
 
+## Earlier versions
+
+`versions/` holds two earlier standalone builds of the page. See `versions/README.md`.
+
 ## Stack
 
 React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion. The arc carousel is written for this project in `src/App.tsx`.
