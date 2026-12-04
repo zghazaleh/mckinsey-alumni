@@ -8,7 +8,10 @@
       "reviewed": "2026-12-04",
       "identity": "Kyriakos Mitsotakis",
       "reuseBasis": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Kyriakos_Mitsotakis_2026.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Kyriakos Mitsotakis."
     },
     "1": {
       "file": "Pete Buttigieg official photo.jpg",
@@ -17,7 +20,10 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04",
       "identity": "Pete Buttigieg",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Pete_Buttigieg_official_photo.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Pete Buttigieg."
     },
     "2": {
       "file": "Bobby Jindal's official congressional portrait.jpg",
@@ -26,7 +32,10 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04",
       "identity": "Bobby Jindal",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bobby_Jindal%27s_official_congressional_portrait.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Bobby Jindal."
     },
     "3": {
       "file": "Tom Cotton official Senate photo.jpg",
@@ -36,7 +45,10 @@
       "reviewed": "2026-12-04",
       "identity": "Tom Cotton",
       "reuseBasis": "Public domain",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Tom_Cotton_official_Senate_photo.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Tom Cotton."
     },
     "4": {
       "file": "Susan Rice official photo.jpg",
@@ -45,7 +57,10 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04",
       "identity": "Susan Rice",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Susan_Rice_official_photo.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Susan Rice."
     },
     "5": {
       "file": "Naheed Nenshi cropped.jpg",
@@ -55,7 +70,10 @@
       "reviewed": "2026-12-04",
       "identity": "Naheed Nenshi",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Naheed_Nenshi_cropped.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Naheed Nenshi."
     },
     "6": {
       "file": "Sylvia Mathews Burwell official portrait.jpg",
@@ -64,7 +82,10 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04",
       "identity": "Sylvia Mathews Burwell",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sylvia_Mathews_Burwell_official_portrait.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Sylvia Mathews Burwell."
     },
     "7": {
       "file": "Senator Dave McCormick, 119th Congress portrait.jpg",
@@ -73,7 +94,10 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04",
       "identity": "Dave McCormick",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Senator_Dave_McCormick,_119th_Congress_portrait.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Dave McCormick."
     },
     "8": {
       "file": "Greg Hunt.jpg",
@@ -83,7 +107,10 @@
       "reviewed": "2026-12-04",
       "identity": "Greg Hunt",
       "reuseBasis": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Greg_Hunt.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Greg Hunt."
     },
     "9": {
       "file": "Parit Wacharasindhu-2023-12-10.png",
@@ -94,7 +121,10 @@
       "identity": "Parit Wacharasindhu",
       "reuseBasis": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Parit_Wacharasindhu-2023-12-10.png",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Parit Wacharasindhu."
     },
     "10": {
       "file": "William Hague (2010).jpg",
@@ -105,7 +135,10 @@
       "identity": "William Hague",
       "reuseBasis": "OGL 3",
       "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:William_Hague_(2010).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies William Hague."
     },
     "11": {
       "file": "Official portrait of Toshimitsu Motegi 2024.jpg",
@@ -115,7 +148,10 @@
       "reviewed": "2026-12-04",
       "identity": "Toshimitsu Motegi",
       "reuseBasis": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Toshimitsu_Motegi_2024.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Toshimitsu Motegi."
     },
     "12": {
       "file": "Corrado Passera - Festival dell'Economia 2012.JPG",
@@ -125,7 +161,10 @@
       "reviewed": "2026-12-04",
       "identity": "Corrado Passera",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Corrado_Passera_-_Festival_dell%27Economia_2012.JPG",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Corrado Passera."
     },
     "13": {
       "file": "Hoekstra EC Portrait 2024.jpg",
@@ -135,7 +174,10 @@
       "reviewed": "2026-12-04",
       "identity": "Wopke Hoekstra",
       "reuseBasis": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Hoekstra_EC_Portrait_2024.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Wopke Hoekstra."
     },
     "14": {
       "file": "JayantSinha.JPG",
@@ -145,7 +187,10 @@
       "reviewed": "2026-12-04",
       "identity": "Jayant Sinha",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:JayantSinha.JPG",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Jayant Sinha."
     },
     "15": {
       "file": "Dominic Barton.jpg",
@@ -155,7 +200,10 @@
       "reviewed": "2026-12-04",
       "identity": "Dominic Barton",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Dominic_Barton.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Dominic Barton."
     },
     "16": {
       "file": "IsobelColeman.jpg",
@@ -165,7 +213,10 @@
       "reviewed": "2026-12-04",
       "identity": "Isobel Coleman",
       "reuseBasis": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:IsobelColeman.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Isobel Coleman."
     },
     "17": {
       "file": "Sundar Pichai (2023) cropped 2.jpg",
@@ -175,7 +226,10 @@
       "reviewed": "2026-12-04",
       "identity": "Sundar Pichai",
       "reuseBasis": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sundar_Pichai_(2023)_cropped_2.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Sundar Pichai."
     },
     "18": {
       "file": "Sheryl Sandberg.jpg",
@@ -185,7 +239,10 @@
       "reviewed": "2026-12-04",
       "identity": "Sheryl Sandberg",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sheryl_Sandberg.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Sheryl Sandberg."
     },
     "19": {
       "file": "Jorgen Knudstorp.JPG",
@@ -195,7 +252,10 @@
       "reviewed": "2026-12-04",
       "identity": "Jørgen Vig Knudstorp",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Jorgen_Knudstorp.JPG",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Jørgen Vig Knudstorp."
     },
     "22": {
       "file": "Sarah Friar MoneyConf 2018.jpg",
@@ -205,7 +265,10 @@
       "reviewed": "2026-12-04",
       "identity": "Sarah Friar",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sarah_Friar_MoneyConf_2018.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Sarah Friar."
     },
     "23": {
       "file": "Joey Wat profile 2019.png",
@@ -215,7 +278,10 @@
       "reviewed": "2026-12-04",
       "identity": "Joey Wat",
       "reuseBasis": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Joey_Wat_profile_2019.png",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Joey Wat."
     },
     "25": {
       "file": "W. James McNerney, Jr State Department Global Business Conference 2012 cropped.jpg",
@@ -226,7 +292,10 @@
       "identity": "James McNerney",
       "reuseBasis": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:W._James_McNerney,_Jr_State_Department_Global_Business_Conference_2012_cropped.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies James McNerney."
     },
     "26": {
       "file": "2017-03-08 DHL Vorstand Frank Appel by Olaf Kosinsky-9.jpg",
@@ -236,7 +305,10 @@
       "reviewed": "2026-12-04",
       "identity": "Frank Appel",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:2017-03-08_DHL_Vorstand_Frank_Appel_by_Olaf_Kosinsky-9.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Frank Appel."
     },
     "27": {
       "file": "Global Investment Game Changers Summit I 2018 (44788377434).jpg",
@@ -246,7 +318,10 @@
       "reviewed": "2026-12-04",
       "identity": "Vas Narasimhan",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Global_Investment_Game_Changers_Summit_I_2018_(44788377434).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Vas Narasimhan."
     },
     "28": {
       "file": "Helmut Panke.jpg",
@@ -256,7 +331,10 @@
       "reviewed": "2026-12-04",
       "identity": "Helmut Panke",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Helmut_Panke.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Helmut Panke."
     },
     "29": {
       "file": "Thomas Kurian Google Cloud CEO 2022.jpg",
@@ -265,7 +343,10 @@
       "license": "Public domain",
       "reviewed": "2026-12-04",
       "identity": "Thomas Kurian",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Thomas_Kurian_Google_Cloud_CEO_2022.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Thomas Kurian."
     },
     "30": {
       "file": "Lou Gerstner IBM CEO 1995.jpg",
@@ -275,7 +356,10 @@
       "reviewed": "2026-12-04",
       "identity": "Lou Gerstner",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Lou_Gerstner_IBM_CEO_1995.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Lou Gerstner."
     },
     "31": {
       "file": "Hubert Joly headshot.jpg",
@@ -285,7 +369,10 @@
       "reviewed": "2026-12-04",
       "identity": "Hubert Joly",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Hubert_Joly_headshot.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Hubert Joly."
     },
     "33": {
       "file": "Greg Case Headshot July 2023 v1.jpg",
@@ -295,7 +382,10 @@
       "reviewed": "2026-12-04",
       "identity": "Greg Case",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Greg_Case_Headshot_July_2023_v1.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Greg Case."
     },
     "34": {
       "file": "Vittorio Colao.jpg",
@@ -306,7 +396,10 @@
       "identity": "Vittorio Colao",
       "reuseBasis": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Vittorio_Colao.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Vittorio Colao."
     },
     "35": {
       "file": "Jane Fraser SFF 2020.jpg",
@@ -317,7 +410,10 @@
       "identity": "Jane Fraser",
       "reuseBasis": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Jane_Fraser_SFF_2020.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Jane Fraser."
     },
     "36": {
       "file": "JamesPGorman2016.jpg",
@@ -327,7 +423,10 @@
       "reviewed": "2026-12-04",
       "identity": "James Gorman",
       "reuseBasis": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:JamesPGorman2016.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies James Gorman."
     },
     "37": {
       "file": "Oliver Bäte speaking at the 2025 Allianz AGM.jpg",
@@ -337,7 +436,10 @@
       "reviewed": "2026-12-04",
       "identity": "Oliver Bäte",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Oliver_B%C3%A4te_speaking_at_the_2025_Allianz_AGM.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Oliver Bäte."
     },
     "38": {
       "file": "Peter Sands - World Economic Forum on East Asia 2009.jpg",
@@ -347,7 +449,10 @@
       "reviewed": "2026-12-04",
       "identity": "Peter Sands",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Peter_Sands_-_World_Economic_Forum_on_East_Asia_2009.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Peter Sands."
     },
     "39": {
       "file": "Official portrait of Lord Turner of Ecchinswell crop 2.jpg",
@@ -358,7 +463,10 @@
       "identity": "Adair Turner",
       "reuseBasis": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Lord_Turner_of_Ecchinswell_crop_2.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Adair Turner."
     },
     "40": {
       "file": "Wuffli III.JPG",
@@ -368,7 +476,10 @@
       "reviewed": "2026-12-04",
       "identity": "Peter Wuffli",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Wuffli_III.JPG",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Peter Wuffli."
     },
     "41": {
       "file": "Tidjane Thiam, 2015, London (cropped).jpg",
@@ -378,7 +489,10 @@
       "reviewed": "2026-12-04",
       "identity": "Tidjane Thiam",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Tidjane_Thiam,_2015,_London_(cropped).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Tidjane Thiam."
     },
     "42": {
       "file": "Mario Greco (born 1959) at World Economic Forum Davos 2021.png",
@@ -388,7 +502,10 @@
       "reviewed": "2026-12-04",
       "identity": "Mario Greco",
       "reuseBasis": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Mario_Greco_(born_1959)_at_World_Economic_Forum_Davos_2021.png",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Mario Greco."
     },
     "43": {
       "file": "Official portrait of Lord Green of Hurstpierpoint crop 2.jpg",
@@ -399,7 +516,10 @@
       "identity": "Stephen Green",
       "reuseBasis": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Lord_Green_of_Hurstpierpoint_crop_2.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Stephen Green."
     },
     "44": {
       "file": "Howard Davies at the World Economic Forum Summit on the Global Agenda 2008.jpg",
@@ -410,7 +530,10 @@
       "identity": "Howard Davies",
       "reuseBasis": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Howard_Davies_at_the_World_Economic_Forum_Summit_on_the_Global_Agenda_2008.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Howard Davies."
     },
     "45": {
       "file": "Roelof Botha.jpg",
@@ -420,7 +543,10 @@
       "reviewed": "2026-12-04",
       "identity": "Roelof Botha",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Roelof_Botha.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Roelof Botha."
     },
     "46": {
       "file": "TechCrunch Disrupt NY 2016 - Day 3 (26348657713).jpg",
@@ -430,7 +556,10 @@
       "reviewed": "2026-12-04",
       "identity": "Tony Xu",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_NY_2016_-_Day_3_(26348657713).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Tony Xu."
     },
     "49": {
       "file": "David O. Sacks.jpg",
@@ -440,7 +569,10 @@
       "reviewed": "2026-12-04",
       "identity": "David Sacks",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:David_O._Sacks.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies David Sacks."
     },
     "53": {
       "file": "Imransimon (cropped).jpg",
@@ -450,7 +582,10 @@
       "reviewed": "2026-12-04",
       "identity": "Imran Amed",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Imransimon_(cropped).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Imran Amed."
     },
     "54": {
       "file": "TomokoNambaJI1.jpg",
@@ -460,7 +595,10 @@
       "reviewed": "2026-12-04",
       "identity": "Tomoko Namba",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:TomokoNambaJI1.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Tomoko Namba."
     },
     "57": {
       "file": "Bill Drayton (cropped).jpg",
@@ -470,7 +608,10 @@
       "reviewed": "2026-12-04",
       "identity": "Bill Drayton",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bill_Drayton_(cropped).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Bill Drayton."
     },
     "58": {
       "file": "Tjada McKenna at Sustainable Development Impact Summit 2021.png",
@@ -480,7 +621,10 @@
       "reviewed": "2026-12-04",
       "identity": "Tjada D'Oyen McKenna",
       "reuseBasis": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Tjada_McKenna_at_Sustainable_Development_Impact_Summit_2021.png",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Tjada D'Oyen McKenna."
     },
     "59": {
       "file": "Chelsea Clinton.jpg",
@@ -490,7 +634,10 @@
       "reviewed": "2026-12-04",
       "identity": "Chelsea Clinton",
       "reuseBasis": "CC BY 2.5",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Chelsea_Clinton.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Chelsea Clinton."
     },
     "60": {
       "file": "Brett Wigdortz.jpg",
@@ -500,7 +647,10 @@
       "reviewed": "2026-12-04",
       "identity": "Brett Wigdortz",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Brett_Wigdortz.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Brett Wigdortz."
     },
     "61": {
       "file": "Angela Duckworth, 2017 (cropped).jpg",
@@ -510,7 +660,10 @@
       "reviewed": "2026-12-04",
       "identity": "Angela Duckworth",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Angela_Duckworth,_2017_(cropped).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Angela Duckworth."
     },
     "62": {
       "file": "Anand Giridharadas - PopTech 2011 - Camden Maine USA.jpg",
@@ -520,7 +673,10 @@
       "reviewed": "2026-12-04",
       "identity": "Anand Giridharadas",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Anand_Giridharadas_-_PopTech_2011_-_Camden_Maine_USA.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Anand Giridharadas."
     },
     "63": {
       "file": "Mohsin Hamid reading, Brooklyn.jpg",
@@ -530,7 +686,10 @@
       "reviewed": "2026-12-04",
       "identity": "Mohsin Hamid",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Mohsin_Hamid_reading,_Brooklyn.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Mohsin Hamid."
     },
     "64": {
       "file": "Lisa Joy by Gage Skidmore.jpg",
@@ -540,7 +699,10 @@
       "reviewed": "2026-12-04",
       "identity": "Lisa Joy",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Lisa_Joy_by_Gage_Skidmore.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Lisa Joy."
     },
     "65": {
       "file": "Josh Singer in 2018.jpg",
@@ -549,7 +711,10 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04",
       "identity": "Josh Singer",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Josh_Singer_in_2018.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Josh Singer."
     },
     "66": {
       "file": "Jason Wright Washington Commanders Reveal (51857915672) (cropped).jpg",
@@ -559,7 +724,10 @@
       "reviewed": "2026-12-04",
       "identity": "Jason Wright",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Jason_Wright_Washington_Commanders_Reveal_(51857915672)_(cropped).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Jason Wright."
     },
     "72": {
       "file": "2021 - Startup University SM7 6872 (51654694323).jpg",
@@ -569,17 +737,10 @@
       "reviewed": "2026-12-04",
       "identity": "Florian Otto",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
-    },
-    "73": {
-      "file": "RizwanKoita.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:RizwanKoita.jpg",
-      "credit": "CitiusTech",
-      "license": "CC BY-SA 4.0",
-      "reviewed": "2026-12-04",
-      "identity": "Rizwan Koita",
-      "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:2021_-_Startup_University_SM7_6872_(51654694323).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Florian Otto."
     },
     "84": {
       "file": "TechCrunch Disrupt San Francisco 2018 - day 1 (43786006294).jpg",
@@ -589,7 +750,10 @@
       "reviewed": "2026-12-04",
       "identity": "Bob Kocher",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_1_(43786006294).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Bob Kocher."
     },
     "96": {
       "file": "Cyrus Massoumi.jpg",
@@ -599,7 +763,10 @@
       "reviewed": "2026-12-04",
       "identity": "Cyrus Massoumi",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Cyrus_Massoumi.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Cyrus Massoumi."
     },
     "108": {
       "file": "Ananth-Narayanan.jpg",
@@ -609,7 +776,10 @@
       "reviewed": "2026-12-04",
       "identity": "Ananth Narayanan",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Ananth-Narayanan.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Ananth Narayanan."
     },
     "128": {
       "file": "2021 - MoneyConf HM1 3296 (51654176703).jpg",
@@ -619,7 +789,10 @@
       "reviewed": "2026-12-04",
       "identity": "Hiroki Takeuchi",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:2021_-_MoneyConf_HM1_3296_(51654176703).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Hiroki Takeuchi."
     },
     "148": {
       "file": "Web Summit 2017 - Growth Summit SM0 9707 (24398052128).jpg",
@@ -629,7 +802,10 @@
       "reviewed": "2026-12-04",
       "identity": "Jeremy Hodara",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Growth_Summit_SM0_9707_(24398052128).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Jeremy Hodara."
     },
     "105": {
       "file": "김상희 국회부의장, 마켓컬리 김슬아 대표이사 면담 01 (cropped).jpg",
@@ -639,7 +815,10 @@
       "reviewed": "2026-12-04",
       "identity": "Sophie Kim",
       "reuseBasis": "KOGL Type 1",
-      "licenseUrl": "https://www.kogl.or.kr/info/license.do?lCode=1"
+      "licenseUrl": "https://www.kogl.or.kr/info/license.do?lCode=1",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:%EA%B9%80%EC%83%81%ED%9D%AC_%EA%B5%AD%ED%9A%8C%EB%B6%80%EC%9D%98%EC%9E%A5,_%EB%A7%88%EC%BC%93%EC%BB%AC%EB%A6%AC_%EA%B9%80%EC%8A%AC%EC%95%84_%EB%8C%80%ED%91%9C%EC%9D%B4%EC%82%AC_%EB%A9%B4%EB%8B%B4_01_(cropped).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Sophie Kim."
     },
     "151": {
       "file": "Nadiem Makarim.jpg",
@@ -649,7 +828,10 @@
       "reviewed": "2026-12-04",
       "identity": "Nadiem Makarim",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Nadiem_Makarim.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Nadiem Makarim."
     },
     "170": {
       "file": "Karien van Gennip, January 2024.jpg",
@@ -659,7 +841,10 @@
       "reviewed": "2026-12-04",
       "identity": "Karien van Gennip",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Karien_van_Gennip,_January_2024.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Karien van Gennip."
     },
     "212": {
       "file": "Wiebe Draijer.jpg",
@@ -669,7 +854,10 @@
       "reviewed": "2026-12-04",
       "identity": "Wiebe Draijer",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Wiebe_Draijer.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Wiebe Draijer."
     },
     "214": {
       "file": "Vivian Hunt public headshot.jpg",
@@ -679,7 +867,10 @@
       "reviewed": "2026-12-04",
       "identity": "Vivian Hunt",
       "reuseBasis": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Vivian_Hunt_public_headshot.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Vivian Hunt."
     },
     "229": {
       "file": "Official portrait of David Pinto-Duschinsky MP crop 2.jpg",
@@ -690,7 +881,10 @@
       "identity": "David Pinto-Duschinsky",
       "reuseBasis": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_David_Pinto-Duschinsky_MP_crop_2.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies David Pinto-Duschinsky."
     },
     "232": {
       "file": "Official portrait of Helen Whately MP crop 2, 2024.jpg",
@@ -701,7 +895,10 @@
       "identity": "Helen Whately",
       "reuseBasis": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "restrictions": "personality"
+      "restrictions": "personality",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Helen_Whately_MP_crop_2,_2024.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Helen Whately."
     },
     "279": {
       "file": "Fred Swaniker - PopTech 2015 - Camden, Maine.jpg",
@@ -711,7 +908,10 @@
       "reviewed": "2026-12-04",
       "identity": "Fred Swaniker",
       "reuseBasis": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Fred_Swaniker_-_PopTech_2015_-_Camden,_Maine.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Fred Swaniker."
     },
     "291": {
       "file": "Charles Roxburgh.jpg",
@@ -721,7 +921,10 @@
       "reviewed": "2026-12-04",
       "identity": "Charles Roxburgh",
       "reuseBasis": "OGL 3",
-      "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3"
+      "licenseUrl": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Charles_Roxburgh.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Charles Roxburgh."
     },
     "293": {
       "file": "Pankaj Ghemawat - 2014.jpg",
@@ -731,7 +934,10 @@
       "reviewed": "2026-12-04",
       "identity": "Pankaj Ghemawat",
       "reuseBasis": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Pankaj_Ghemawat_-_2014.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Pankaj Ghemawat."
     },
     "83": {
       "file": "2021 - Startup University DG4 6674 (51653682152).jpg",
@@ -741,7 +947,10 @@
       "reviewed": "2026-12-04",
       "identity": "Arif Nathoo",
       "reuseBasis": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:2021_-_Startup_University_DG4_6674_(51653682152).jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Arif Nathoo."
     },
     "48": {
       "file": "Naveen getting award.jpg",
@@ -751,7 +960,334 @@
       "reviewed": "2026-12-04",
       "identity": "Naveen Tewari",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Naveen_getting_award.jpg",
+      "identityEvidence": "The Commons description, file title, or subject category identifies Naveen Tewari."
+    },
+    "254": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Achleitner.png",
+      "identity": "Ann-Kristin Achleitner",
+      "identityEvidence": "The symposium description identifies Technical University of Munich scholar Ann-Kristin Achleitner.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Achleitner.png",
+      "license": "CC BY-SA 3.0",
+      "reuseBasis": "CC BY-SA 3.0",
+      "credit": "International Students’ Committee",
+      "reviewed": "2026-12-04",
+      "file": "Achleitner.png",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "295": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Tallinn_Digital_Summit._Fireside_chat_with_James_Manyika_(36682380574).jpg",
+      "identity": "James Manyika",
+      "identityEvidence": "The Estonian Presidency’s event account and the file category identify James Manyika.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Tallinn_Digital_Summit._Fireside_chat_with_James_Manyika_(36682380574).jpg",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "credit": "EU2017EE Estonian Presidency",
+      "reviewed": "2026-12-04",
+      "file": "Tallinn Digital Summit. Fireside chat with James Manyika (36682380574).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "296": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:%C3%89ric_Labaye_(44700370434).jpg",
+      "identity": "Eric Labaye",
+      "identityEvidence": "École Polytechnique names its president Éric Labaye in the caption.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:%C3%89ric_Labaye_(44700370434).jpg",
+      "license": "CC BY-SA 2.0",
+      "reuseBasis": "CC BY-SA 2.0",
+      "credit": "Jérémy Barande",
+      "reviewed": "2026-12-04",
+      "file": "Éric Labaye (44700370434).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "308": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Global_Food_Security_Summit,_London,_20_November_2023_(53347164791).jpg",
+      "identity": "Susan Lund",
+      "identityEvidence": "The Foreign Office’s original source identifies Susan Lund on the climate-smart food security financing panel.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Global_Food_Security_Summit,_London,_20_November_2023_(53347164791).jpg",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "credit": "Foreign, Commonwealth & Development Office",
+      "reviewed": "2026-12-04",
+      "file": "Global Food Security Summit, London, 20 November 2023 (53347164791).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "croppedFromSource": true
+    },
+    "306": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Diana_Farrell,_CEO_and_President,_JP_Morgan_Chase_Foundation.jpg",
+      "identity": "Diana Farrell",
+      "identityEvidence": "The event publisher identifies Diana Farrell at the World Economic Forum session.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Diana_Farrell,_CEO_and_President,_JP_Morgan_Chase_Foundation.jpg",
+      "license": "CC BY-SA 2.0",
+      "reuseBasis": "CC BY-SA 2.0",
+      "credit": "Crossroads Foundation Photos",
+      "reviewed": "2026-12-04",
+      "file": "Diana Farrell, CEO and President, JP Morgan Chase Foundation.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "32": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Managing_Director,_McKinsey,_Mr._Ian_Davis_shaking_hands_with_the_Prime_Minister,_Dr._Manmohan_Singh_at_McKinsey_Company%E2%80%99s_Directors_Conference,_in_New_Delhi_on_October_23,_2007.jpg",
+      "identity": "Ian Davis",
+      "identityEvidence": "The prime minister’s press office caption names McKinsey managing director Ian Davis. He is at right.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:The_Managing_Director,_McKinsey,_Mr._Ian_Davis_shaking_hands_with_the_Prime_Minister,_Dr._Manmohan_Singh_at_McKinsey_Company%E2%80%99s_Directors_Conference,_in_New_Delhi_on_October_23,_2007.jpg",
+      "license": "GODL-India",
+      "reuseBasis": "GODL-India",
+      "credit": "Prime Minister's Office",
+      "reviewed": "2026-12-04",
+      "file": "The Managing Director, McKinsey, Mr. Ian Davis shaking hands with the Prime Minister, Dr. Manmohan Singh at McKinsey Company’s Directors Conference, in New Delhi on October 23, 2007.jpg",
+      "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+      "croppedFromSource": true
+    },
+    "297": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:FrankPearl_en_el_despacho.JPG",
+      "identity": "Frank Pearl González",
+      "identityEvidence": "The source identifies Colombian minister Frank Pearl and records an original photographer release.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:FrankPearl_en_el_despacho.JPG",
+      "license": "CC BY-SA 3.0",
+      "reuseBasis": "CC BY-SA 3.0",
+      "credit": "State 0f mind",
+      "reviewed": "2026-12-04",
+      "file": "FrankPearl en el despacho.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "47": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/134927260@N02/43262238152",
+      "identity": "Tan Hooi Ling",
+      "identityEvidence": "The event caption names Tan Hooi Ling and identifies her as Grab co-founder.",
+      "rightsSource": "https://www.flickr.com/photos/134927260@N02/43262238152",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Stephen McCarthy / RISE via Sportsfile",
+      "reviewed": "2026-12-04",
+      "file": "flickr-43262238152.jpg"
+    },
+    "56": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/40092099@N04/10034870475",
+      "identity": "Kenichi Ohmae",
+      "identityEvidence": "The official caption identifies Japanese management author Kenichi Ohmae with President Ma Ying-jeou. The author stands at right.",
+      "rightsSource": "https://www.flickr.com/photos/40092099@N04/10034870475",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Office of the President, Taiwan",
+      "reviewed": "2026-12-04",
+      "file": "flickr-10034870475.jpg",
+      "croppedFromSource": true
+    },
+    "68": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/52522100@N07/52086937063",
+      "identity": "Sterling Anderson",
+      "identityEvidence": "The TechCrunch caption identifies Aurora co-founder Sterling Anderson on the right of the panel.",
+      "rightsSource": "https://www.flickr.com/photos/52522100@N07/52086937063",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "TechCrunch / Getty Images",
+      "reviewed": "2026-12-04",
+      "file": "flickr-52086937063.jpg",
+      "croppedFromSource": true
+    },
+    "77": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/126482574@N02/34455008135",
+      "identity": "Nigel Eccles",
+      "identityEvidence": "The conference caption identifies FanDuel co-founder Nigel Eccles.",
+      "rightsSource": "https://www.flickr.com/photos/126482574@N02/34455008135",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Stephen McCarthy / Collision via Sportsfile",
+      "reviewed": "2026-12-04",
+      "file": "flickr-34455008135.jpg"
+    },
+    "86": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/52522100@N07/34549855781",
+      "identity": "Mario Schlosser",
+      "identityEvidence": "The event caption identifies sole subject Mario Schlosser as Oscar Health co-founder.",
+      "rightsSource": "https://www.flickr.com/photos/52522100@N07/34549855781",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Noam Galai / Getty Images for TechCrunch",
+      "reviewed": "2026-12-04",
+      "file": "flickr-34549855781.jpg"
+    },
+    "137": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/44112235@N04/30967987186",
+      "identity": "Frank Freund",
+      "identityEvidence": "The event publisher names the subject as Raisin founder and CFO Frank Freund.",
+      "rightsSource": "https://www.flickr.com/photos/44112235@N04/30967987186",
+      "license": "CC BY-SA 2.0",
+      "reuseBasis": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/deed.en",
+      "credit": "Stephan Röhl / Heinrich Böll Stiftung",
+      "reviewed": "2026-12-04",
+      "file": "flickr-30967987186.jpg"
+    },
+    "138": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/134151638@N08/40964618530",
+      "identity": "Tamaz Georgadze",
+      "identityEvidence": "The listed speaker is Tamaz Georgadze, the Raisin co-founder.",
+      "rightsSource": "https://www.flickr.com/photos/134151638@N08/40964618530",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Eóin Noonan / MoneyConf via Sportsfile",
+      "reviewed": "2026-12-04",
+      "file": "flickr-40964618530.jpg"
+    },
+    "143": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/46982319@N06/14904538553",
+      "identity": "Akin Babayigit",
+      "identityEvidence": "The organizer names Akin Babayigit as a speaker. The presenter was matched against his later company headshots.",
+      "rightsSource": "https://www.flickr.com/photos/46982319@N06/14904538553",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Official Game Developers Conference",
+      "reviewed": "2026-12-04",
+      "file": "flickr-14904538553.jpg"
+    },
+    "172": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/74711243@N06/51654780569",
+      "identity": "Jen Wong",
+      "identityEvidence": "The conference names Reddit COO Jen Wong, the same executive identified in the Capital One board biography.",
+      "rightsSource": "https://www.flickr.com/photos/74711243@N06/51654780569",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "Diarmuid Greene / Web Summit via Sportsfile",
+      "reviewed": "2026-12-04",
+      "file": "flickr-51654780569.jpg"
+    },
+    "194": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/53950384@N02/53120556094",
+      "identity": "Vanessa Chan",
+      "identityEvidence": "The lab’s original caption names DOE commercialization officer Vanessa Chan on the left.",
+      "rightsSource": "https://www.flickr.com/photos/53950384@N02/53120556094",
+      "license": "Public Domain Mark",
+      "reuseBasis": "Public Domain Mark",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/deed.en",
+      "credit": "Jefferson Lab",
+      "reviewed": "2026-12-04",
+      "file": "flickr-53120556094.jpg",
+      "croppedFromSource": true
+    },
+    "290": {
+      "provider": "Flickr",
+      "source": "https://www.flickr.com/photos/29155497@N06/25905291984",
+      "identity": "Anu Madgavkar",
+      "identityEvidence": "The organizer labels Anu Madgavkar as McKinsey Global Institute partner. The subject was matched to her official biography.",
+      "rightsSource": "https://www.flickr.com/photos/29155497@N06/25905291984",
+      "license": "CC BY 2.0",
+      "reuseBasis": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+      "credit": "New America",
+      "reviewed": "2026-12-04",
+      "file": "flickr-25905291984.jpg",
+      "croppedFromSource": true
+    },
+    "50": {
+      "provider": "Official media kit",
+      "source": "https://www.compass.com/newsroom/media-kit/",
+      "identity": "Robert Reffkin",
+      "identityEvidence": "Compass names and provides this individual portrait in its media kit.",
+      "rightsSource": "https://www.compass.com/newsroom/media-kit/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.compass.com/newsroom/media-kit/",
+      "credit": "Compass press photo",
+      "reviewed": "2026-12-04",
+      "file": "press-compass-reffkin-Robert-Reffkin.jpg",
+      "uncropped": true
+    },
+    "76": {
+      "provider": "Official media kit",
+      "source": "https://www.faire.com/news/media",
+      "identity": "Jeff Kolovson",
+      "identityEvidence": "Faire labels the portrait Jeff Kolovson, co-founder and chief operations officer, and grants editorial use.",
+      "rightsSource": "https://www.faire.com/news/media",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.faire.com/news/media",
+      "credit": "Faire press photo",
+      "reviewed": "2026-12-04",
+      "file": "press-faire-jeff-Jeff-Kolovson.jpg",
+      "uncropped": true
+    },
+    "67": {
+      "provider": "Official media kit",
+      "source": "https://www.at-bay.com/about/newsroom/",
+      "identity": "Roman Itskovich",
+      "identityEvidence": "The company media kit labels Roman Itskovich as its co-founder and chief risk officer.",
+      "rightsSource": "https://www.at-bay.com/about/newsroom/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.at-bay.com/about/newsroom/",
+      "credit": "At-Bay press photo",
+      "reviewed": "2026-12-04",
+      "file": "press-atbay-exec-Roman-Itskovich.jpg",
+      "uncropped": true
+    },
+    "79": {
+      "provider": "Official media kit",
+      "source": "https://wellhub.com/en-us/news/",
+      "identity": "Cesar Carvalho",
+      "identityEvidence": "Wellhub’s press kit identifies the subject as its founder and CEO, Cesar Carvalho.",
+      "rightsSource": "https://wellhub.com/en-us/news/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://wellhub.com/en-us/news/",
+      "credit": "Wellhub press photo",
+      "reviewed": "2026-12-04",
+      "file": "press-wellhub-cesar-Cesar-Carvalho.jpg",
+      "uncropped": true
+    },
+    "281": {
+      "provider": "Official media kit",
+      "source": "https://group.jumia.com/press/media-kit",
+      "identity": "Francis Dufay",
+      "identityEvidence": "The publisher identifies the named Jumia CEO Francis Dufay in its media kit.",
+      "rightsSource": "https://group.jumia.com/press/media-kit",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://group.jumia.com/press/media-kit",
+      "credit": "Jumia Group press photo",
+      "reviewed": "2026-12-04",
+      "file": "press-jumia-dufay-Francis-Dufay.jpg",
+      "uncropped": true
+    },
+    "135": {
+      "provider": "Official media kit",
+      "source": "https://www.pleo.io/da/press",
+      "identity": "Jeppe Rindom",
+      "identityEvidence": "Pleo’s official press kit labels the headshot as founder Jeppe Rindom.",
+      "rightsSource": "https://www.pleo.io/da/press",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.pleo.io/da/press",
+      "credit": "Pleo press photo",
+      "reviewed": "2026-12-04",
+      "file": "press-pleo-jeppe-Jeppe-Rindom.jpg",
+      "uncropped": true
     }
   },
   "logos": {
@@ -763,7 +1299,10 @@
       "reviewed": "2026-12-04",
       "identity": "DoorDash",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:DoorDash_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with DoorDash."
     },
     "Grab": {
       "file": "Grab Logo.svg",
@@ -773,7 +1312,10 @@
       "reviewed": "2026-12-04",
       "identity": "Grab",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Grab_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Grab."
     },
     "Citigroup": {
       "file": "Citi logo March 2023.svg",
@@ -783,7 +1325,10 @@
       "reviewed": "2026-12-04",
       "identity": "Citigroup",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Citi_logo_March_2023.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Citigroup."
     },
     "Careem": {
       "file": "Careem Logo.svg",
@@ -793,7 +1338,10 @@
       "reviewed": "2026-12-04",
       "identity": "Careem",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Careem_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Careem."
     },
     "Allianz": {
       "file": "Allianz.svg",
@@ -803,7 +1351,10 @@
       "reviewed": "2026-12-04",
       "identity": "Allianz",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Allianz.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Allianz."
     },
     "Meta": {
       "file": "Meta Platforms logo.svg",
@@ -813,7 +1364,10 @@
       "reviewed": "2026-12-04",
       "identity": "Meta",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Meta."
     },
     "Boeing": {
       "file": "Boeing full logo.svg",
@@ -823,7 +1377,10 @@
       "reviewed": "2026-12-04",
       "identity": "Boeing",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Boeing_full_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Boeing."
     },
     "Vodafone": {
       "file": "Vodafone Logo.svg",
@@ -833,7 +1390,10 @@
       "reviewed": "2026-12-04",
       "identity": "Vodafone",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Vodafone_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Vodafone."
     },
     "Novartis": {
       "file": "Novartis-Logo-2023.svg",
@@ -842,7 +1402,10 @@
       "license": "Public domain text logo (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
       "identity": "Novartis",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Novartis-Logo-2023.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Novartis."
     },
     "Morgan Stanley": {
       "file": "Morgan Stanley Logo.png",
@@ -852,7 +1415,10 @@
       "reviewed": "2026-12-04",
       "identity": "Morgan Stanley",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Morgan_Stanley_Logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Morgan Stanley."
     },
     "Wealthsimple": {
       "file": "Wealthsimple 2026 logo.svg",
@@ -862,7 +1428,10 @@
       "reviewed": "2026-12-04",
       "identity": "Wealthsimple",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Wealthsimple_2026_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Wealthsimple."
     },
     "Rappi": {
       "file": "Rappi logo.svg",
@@ -872,7 +1441,10 @@
       "reviewed": "2026-12-04",
       "identity": "Rappi",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Rappi_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Rappi."
     },
     "On": {
       "file": "On-cloud-logo-white-background.svg",
@@ -882,17 +1454,25 @@
       "reviewed": "2026-12-04",
       "identity": "On",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:On-cloud-logo-white-background.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with On."
     },
     "Jumia": {
-      "file": "JumiaLogo (14).png",
-      "source": "https://commons.wikimedia.org/wiki/File:JumiaLogo_(14).png",
-      "credit": "JumiaGroup",
-      "license": "CC BY-SA 4.0",
-      "reviewed": "2026-12-04",
+      "provider": "Official media kit",
+      "source": "https://group.jumia.com/press/media-kit",
       "identity": "Jumia",
-      "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "identityEvidence": "Jumia Group labels this high-resolution corporate logo as its press asset.",
+      "rightsSource": "https://group.jumia.com/press/media-kit",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://group.jumia.com/press/media-kit",
+      "credit": "Jumia Group press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-jumia-official-logo-Jumia.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
     },
     "Alphabet": {
       "file": "Alphabet Inc Logo 2015.svg",
@@ -902,7 +1482,10 @@
       "reviewed": "2026-12-04",
       "identity": "Alphabet",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Alphabet_Inc_Logo_2015.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Alphabet."
     },
     "LEGO": {
       "file": "LEGO logo.svg",
@@ -912,7 +1495,10 @@
       "reviewed": "2026-12-04",
       "identity": "LEGO",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:LEGO_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with LEGO."
     },
     "Amgen": {
       "file": "Amgen.svg",
@@ -922,7 +1508,10 @@
       "reviewed": "2026-12-04",
       "identity": "Amgen",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Amgen.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Amgen."
     },
     "Deutsche Post DHL": {
       "file": "DHL Group 06.2023.svg",
@@ -932,7 +1521,10 @@
       "reviewed": "2026-12-04",
       "identity": "Deutsche Post DHL",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:DHL_Group_06.2023.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Deutsche Post DHL."
     },
     "BMW": {
       "file": "Logo BMW Group 2021.svg",
@@ -942,7 +1534,10 @@
       "reviewed": "2026-12-04",
       "identity": "BMW",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_BMW_Group_2021.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with BMW."
     },
     "Google Cloud": {
       "file": "Google Cloud logo.svg",
@@ -952,7 +1547,10 @@
       "reviewed": "2026-12-04",
       "identity": "Google Cloud",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Google_Cloud_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Google Cloud."
     },
     "IBM": {
       "file": "IBM logo.svg",
@@ -962,7 +1560,10 @@
       "reviewed": "2026-12-04",
       "identity": "IBM",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:IBM_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with IBM."
     },
     "Best Buy": {
       "file": "Best Buy logo 2018.svg",
@@ -972,7 +1573,10 @@
       "reviewed": "2026-12-04",
       "identity": "Best Buy",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Best_Buy_logo_2018.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Best Buy."
     },
     "Rolls-Royce": {
       "file": "Rolls royce holdings logo.svg",
@@ -982,7 +1586,10 @@
       "reviewed": "2026-12-04",
       "identity": "Rolls-Royce",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Rolls_royce_holdings_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Rolls-Royce."
     },
     "Standard Chartered": {
       "file": "Standard Chartered (2021).svg",
@@ -992,7 +1599,10 @@
       "reviewed": "2026-12-04",
       "identity": "Standard Chartered",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Standard_Chartered_(2021).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Standard Chartered."
     },
     "Credit Suisse": {
       "file": "Credit Suisse Logo 2022.svg",
@@ -1002,7 +1612,10 @@
       "reviewed": "2026-12-04",
       "identity": "Credit Suisse",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Credit_Suisse_Logo_2022.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Credit Suisse."
     },
     "Zurich Insurance": {
       "file": "Zurich Insurance Group logo.svg",
@@ -1012,7 +1625,10 @@
       "reviewed": "2026-12-04",
       "identity": "Zurich Insurance",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Zurich_Insurance_Group_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Zurich Insurance."
     },
     "HSBC": {
       "file": "HSBC logo (2018).svg",
@@ -1022,7 +1638,10 @@
       "reviewed": "2026-12-04",
       "identity": "HSBC",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:HSBC_logo_(2018).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with HSBC."
     },
     "NatWest": {
       "file": "Natwest 2014 logo.svg",
@@ -1032,7 +1651,10 @@
       "reviewed": "2026-12-04",
       "identity": "NatWest",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Natwest_2014_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with NatWest."
     },
     "Sequoia Capital": {
       "file": "Sequoia Capital logo.svg",
@@ -1042,7 +1664,10 @@
       "reviewed": "2026-12-04",
       "identity": "Sequoia Capital",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sequoia_Capital_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Sequoia Capital."
     },
     "DeNA": {
       "file": "DeNA Co logo.svg",
@@ -1052,7 +1677,10 @@
       "reviewed": "2026-12-04",
       "identity": "DeNA",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:DeNA_Co_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with DeNA."
     },
     "Washington Commanders": {
       "file": "Washington Commanders logo.svg",
@@ -1062,7 +1690,10 @@
       "reviewed": "2026-12-04",
       "identity": "Washington Commanders",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Washington_Commanders_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Washington Commanders."
     },
     "FanDuel": {
       "file": "Fanduel logo.svg",
@@ -1072,7 +1703,10 @@
       "reviewed": "2026-12-04",
       "identity": "FanDuel",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Fanduel_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with FanDuel."
     },
     "Oscar Health": {
       "file": "Oscar Health logo.svg",
@@ -1082,7 +1716,10 @@
       "reviewed": "2026-12-04",
       "identity": "Oscar Health",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Oscar_Health_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Oscar Health."
     },
     "Lazada": {
       "file": "Lazada (2019).svg",
@@ -1092,7 +1729,10 @@
       "reviewed": "2026-12-04",
       "identity": "Lazada",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Lazada_(2019).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Lazada."
     },
     "Cabify": {
       "file": "Cabify logo.svg",
@@ -1102,7 +1742,10 @@
       "reviewed": "2026-12-04",
       "identity": "Cabify",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Cabify_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Cabify."
     },
     "Delivery Hero": {
       "file": "Delivery Hero Logo.svg",
@@ -1112,7 +1755,10 @@
       "reviewed": "2026-12-04",
       "identity": "Delivery Hero",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Delivery_Hero_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Delivery Hero."
     },
     "Scalable Capital": {
       "file": "Scalable Capital Logo 2024.svg",
@@ -1122,7 +1768,10 @@
       "reviewed": "2026-12-04",
       "identity": "Scalable Capital",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Scalable_Capital_Logo_2024.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Scalable Capital."
     },
     "Bending Spoons": {
       "file": "Bending Spoons Logo Icon.png",
@@ -1132,7 +1781,10 @@
       "reviewed": "2026-12-04",
       "identity": "Bending Spoons",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bending_Spoons_Logo_Icon.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Bending Spoons."
     },
     "UBS": {
       "file": "UBS Logo.png",
@@ -1142,7 +1794,10 @@
       "reviewed": "2026-12-04",
       "identity": "UBS",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:UBS_Logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with UBS."
     },
     "Dior": {
       "file": "Dior Logo 2022.svg",
@@ -1152,7 +1807,10 @@
       "reviewed": "2026-12-04",
       "identity": "Dior",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Dior_Logo_2022.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Dior."
     },
     "Aon": {
       "file": "Aon Corporation logo.svg",
@@ -1162,7 +1820,10 @@
       "reviewed": "2026-12-04",
       "identity": "Aon",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Aon_Corporation_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Aon."
     },
     "InMobi and Glance": {
       "file": "InMobi logo.svg",
@@ -1172,7 +1833,10 @@
       "reviewed": "2026-12-04",
       "identity": "InMobi and Glance",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:InMobi_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with InMobi and Glance."
     },
     "Yammer": {
       "file": "Yammer logo.svg",
@@ -1182,7 +1846,10 @@
       "reviewed": "2026-12-04",
       "identity": "Yammer",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Yammer_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Yammer."
     },
     "The Business of Fashion": {
       "file": "Business of Fashion logo.svg",
@@ -1192,7 +1859,10 @@
       "reviewed": "2026-12-04",
       "identity": "The Business of Fashion",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Business_of_Fashion_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with The Business of Fashion."
     },
     "Fieldglass": {
       "file": "Fieldglass Logo.jpg",
@@ -1202,7 +1872,10 @@
       "reviewed": "2026-12-04",
       "identity": "Fieldglass",
       "reuseBasis": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Fieldglass_Logo.jpg",
+      "identityEvidence": "The Commons file identifies the mark associated with Fieldglass."
     },
     "K Health and Vroom": {
       "file": "K Health logo.svg",
@@ -1212,7 +1885,10 @@
       "reviewed": "2026-12-04",
       "identity": "K Health and Vroom",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:K_Health_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with K Health and Vroom."
     },
     "Match.com": {
       "file": "Match logo.png",
@@ -1221,7 +1897,10 @@
       "license": "Public domain (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
       "identity": "Match.com",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Match_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Match.com."
     },
     "SquareTrade": {
       "file": "SquareTrade logo with whitespace 2021.png",
@@ -1231,7 +1910,10 @@
       "reviewed": "2026-12-04",
       "identity": "SquareTrade",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:SquareTrade_logo_with_whitespace_2021.png",
+      "identityEvidence": "The Commons file identifies the mark associated with SquareTrade."
     },
     "Zocdoc": {
       "file": "ZocDoc logo.png",
@@ -1241,7 +1923,10 @@
       "reviewed": "2026-12-04",
       "identity": "Zocdoc",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:ZocDoc_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Zocdoc."
     },
     "Zymergen": {
       "file": "Zymergen logo.png",
@@ -1250,7 +1935,10 @@
       "license": "Public domain (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
       "identity": "Zymergen",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Zymergen_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Zymergen."
     },
     "PharmEasy": {
       "file": "PharmEasy logo.png",
@@ -1259,7 +1947,10 @@
       "license": "Public domain (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
       "identity": "PharmEasy",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:PharmEasy_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with PharmEasy."
     },
     "Rebel Foods": {
       "file": "Rebel logo.svg",
@@ -1269,7 +1960,10 @@
       "reviewed": "2026-12-04",
       "identity": "Rebel Foods",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Rebel_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Rebel Foods."
     },
     "Tata 1mg": {
       "file": "TATA 1mg Logo.svg",
@@ -1279,7 +1973,10 @@
       "reviewed": "2026-12-04",
       "identity": "Tata 1mg",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:TATA_1mg_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Tata 1mg."
     },
     "Kavak": {
       "file": "Logo de Kavak.svg",
@@ -1289,7 +1986,10 @@
       "reviewed": "2026-12-04",
       "identity": "Kavak",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_de_Kavak.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Kavak."
     },
     "Merama": {
       "file": "Logo de Merama.svg",
@@ -1299,7 +1999,10 @@
       "reviewed": "2026-12-04",
       "identity": "Merama",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_de_Merama.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Merama."
     },
     "GoCardless": {
       "file": "GoCardless-Logo.svg",
@@ -1309,7 +2012,10 @@
       "reviewed": "2026-12-04",
       "identity": "GoCardless",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:GoCardless-Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with GoCardless."
     },
     "InnovaFeed": {
       "file": "Innovafeed logo.png",
@@ -1319,7 +2025,10 @@
       "reviewed": "2026-12-04",
       "identity": "InnovaFeed",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Innovafeed_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with InnovaFeed."
     },
     "Qonto": {
       "file": "Logo Qonto 2022.jpg",
@@ -1328,7 +2037,10 @@
       "license": "Public domain (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
       "identity": "Qonto",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_Qonto_2022.jpg",
+      "identityEvidence": "The Commons file identifies the mark associated with Qonto."
     },
     "Younited": {
       "file": "Younited logo.svg",
@@ -1338,7 +2050,10 @@
       "reviewed": "2026-12-04",
       "identity": "Younited",
       "reuseBasis": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Younited_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Younited."
     },
     "Westworld": {
       "file": "HBO logo.svg",
@@ -1348,7 +2063,10 @@
       "reviewed": "2026-12-04",
       "identity": "Westworld",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:HBO_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Westworld."
     },
     "Gojek": {
       "file": "Gojek logo 2022.svg",
@@ -1358,7 +2076,10 @@
       "reviewed": "2026-12-04",
       "identity": "Gojek",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Gojek_logo_2022.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Gojek."
     },
     "Admiral Group": {
       "file": "Logo Admiral Group.svg",
@@ -1368,7 +2089,10 @@
       "reviewed": "2026-12-04",
       "identity": "Admiral Group",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_Admiral_Group.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Admiral Group."
     },
     "Deutsche Bank": {
       "file": "Deutsche Bank logo without wordmark.svg",
@@ -1378,7 +2102,10 @@
       "reviewed": "2026-12-04",
       "identity": "Deutsche Bank",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Deutsche_Bank_logo_without_wordmark.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Deutsche Bank."
     },
     "Axiata": {
       "file": "Axiata logo.svg",
@@ -1388,7 +2115,10 @@
       "reviewed": "2026-12-04",
       "identity": "Axiata",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Axiata_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Axiata."
     },
     "Acerinox": {
       "file": "Acerinox-Logo.svg",
@@ -1398,7 +2128,10 @@
       "reviewed": "2026-12-04",
       "identity": "Acerinox",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Acerinox-Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Acerinox."
     },
     "Lufthansa Technik": {
       "file": "Lufthansa Technik Logo.svg",
@@ -1408,7 +2141,10 @@
       "reviewed": "2026-12-04",
       "identity": "Lufthansa Technik",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Lufthansa_Technik_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Lufthansa Technik."
     },
     "BT Group": {
       "file": "BT logo 2019.svg",
@@ -1418,7 +2154,10 @@
       "reviewed": "2026-12-04",
       "identity": "BT Group",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:BT_logo_2019.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with BT Group."
     },
     "Texas Christian University": {
       "file": "Texas Christian University wordmark.svg",
@@ -1428,7 +2167,10 @@
       "reviewed": "2026-12-04",
       "identity": "Texas Christian University",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Texas_Christian_University_wordmark.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Texas Christian University."
     },
     "Mattel": {
       "file": "Mattel (2019).svg",
@@ -1438,7 +2180,10 @@
       "reviewed": "2026-12-04",
       "identity": "Mattel",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Mattel_(2019).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Mattel."
     },
     "Capital One": {
       "file": "Capital One logo.svg",
@@ -1448,7 +2193,10 @@
       "reviewed": "2026-12-04",
       "identity": "Capital One",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Capital_One_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Capital One."
     },
     "Otto Group": {
       "file": "Logo otto group.svg",
@@ -1458,7 +2206,10 @@
       "reviewed": "2026-12-04",
       "identity": "Otto Group",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_otto_group.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Otto Group."
     },
     "Revolut": {
       "file": "Revolut logo.svg",
@@ -1468,7 +2219,10 @@
       "reviewed": "2026-12-04",
       "identity": "Revolut",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Revolut_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Revolut."
     },
     "Cencosud": {
       "file": "Cencosud-2014.svg",
@@ -1478,7 +2232,10 @@
       "reviewed": "2026-12-04",
       "identity": "Cencosud",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Cencosud-2014.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Cencosud."
     },
     "Warby Parker": {
       "file": "Warby Parker logo.svg",
@@ -1488,7 +2245,10 @@
       "reviewed": "2026-12-04",
       "identity": "Warby Parker",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Warby_Parker_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Warby Parker."
     },
     "Wright State University": {
       "file": "Wright State University green two-line wordmark.svg",
@@ -1498,7 +2258,10 @@
       "reviewed": "2026-12-04",
       "identity": "Wright State University",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Wright_State_University_green_two-line_wordmark.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Wright State University."
     },
     "Barclays": {
       "file": "Barclays logo.jpeg",
@@ -1508,7 +2271,10 @@
       "reviewed": "2026-12-04",
       "identity": "Barclays",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Barclays_logo.jpeg",
+      "identityEvidence": "The Commons file identifies the mark associated with Barclays."
     },
     "International Rescue Committee": {
       "file": "International Rescue Committee Logo.svg",
@@ -1517,7 +2283,10 @@
       "license": "Public domain",
       "reviewed": "2026-12-04",
       "identity": "International Rescue Committee",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:International_Rescue_Committee_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with International Rescue Committee."
     },
     "CVS Health": {
       "file": "CVS Health Logo.svg",
@@ -1527,7 +2296,10 @@
       "reviewed": "2026-12-04",
       "identity": "CVS Health",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:CVS_Health_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with CVS Health."
     },
     "Grupo Silvio Santos": {
       "file": "Grupo Silvio Santos logo.svg",
@@ -1537,7 +2309,10 @@
       "reviewed": "2026-12-04",
       "identity": "Grupo Silvio Santos",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Grupo_Silvio_Santos_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Grupo Silvio Santos."
     },
     "Marubeni": {
       "file": "Marubeni Logo.svg",
@@ -1547,7 +2322,10 @@
       "reviewed": "2026-12-04",
       "identity": "Marubeni",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Marubeni_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Marubeni."
     },
     "Five Below": {
       "file": "Five below logo.png",
@@ -1556,7 +2334,10 @@
       "license": "Public domain",
       "reviewed": "2026-12-04",
       "identity": "Five Below",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Five_below_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Five Below."
     },
     "Bumble": {
       "file": "Bumble Logo 2025.svg",
@@ -1566,7 +2347,10 @@
       "reviewed": "2026-12-04",
       "identity": "Bumble",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bumble_Logo_2025.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Bumble."
     },
     "Deutsche Börse": {
       "file": "Mds-logo-data.png",
@@ -1576,7 +2360,10 @@
       "reviewed": "2026-12-04",
       "identity": "Deutsche Börse",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Mds-logo-data.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Deutsche Börse."
     },
     "Singtel": {
       "file": "Singtel logo.svg",
@@ -1586,7 +2373,10 @@
       "reviewed": "2026-12-04",
       "identity": "Singtel",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Singtel_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Singtel."
     },
     "KLM": {
       "file": "KLM logo.svg",
@@ -1596,7 +2386,10 @@
       "reviewed": "2026-12-04",
       "identity": "KLM",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:KLM_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with KLM."
     },
     "Ferragamo": {
       "file": "Fergamo - logo (Italy, 2022).svg",
@@ -1606,7 +2399,10 @@
       "reviewed": "2026-12-04",
       "identity": "Ferragamo",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Fergamo_-_logo_(Italy,_2022).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Ferragamo."
     },
     "Evotec": {
       "file": "Evotec.svg",
@@ -1616,7 +2412,10 @@
       "reviewed": "2026-12-04",
       "identity": "Evotec",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Evotec.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Evotec."
     },
     "Bertelsmann": {
       "file": "Bertelsmann 2011 logo.svg",
@@ -1626,7 +2425,10 @@
       "reviewed": "2026-12-04",
       "identity": "Bertelsmann",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bertelsmann_2011_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Bertelsmann."
     },
     "Novo Banco": {
       "file": "Novobanco logo.svg",
@@ -1636,7 +2438,10 @@
       "reviewed": "2026-12-04",
       "identity": "Novo Banco",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Novobanco_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Novo Banco."
     },
     "Sony Pictures Entertainment": {
       "file": "Sony Pictures logo.svg",
@@ -1646,7 +2451,10 @@
       "reviewed": "2026-12-04",
       "identity": "Sony Pictures Entertainment",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sony_Pictures_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Sony Pictures Entertainment."
     },
     "Mahindra Group": {
       "file": "Mahindra Rise New Logo.svg",
@@ -1656,7 +2464,10 @@
       "reviewed": "2026-12-04",
       "identity": "Mahindra Group",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Mahindra_Rise_New_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Mahindra Group."
     },
     "ZEISS": {
       "file": "Zeiss logo.svg",
@@ -1666,7 +2477,10 @@
       "reviewed": "2026-12-04",
       "identity": "ZEISS",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Zeiss_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with ZEISS."
     },
     "IndiGo": {
       "file": "IndiGo Airlines logo.svg",
@@ -1676,7 +2490,10 @@
       "reviewed": "2026-12-04",
       "identity": "IndiGo",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:IndiGo_Airlines_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with IndiGo."
     },
     "BNG Bank": {
       "file": "BNG Bank logo 2024.svg",
@@ -1686,7 +2503,10 @@
       "reviewed": "2026-12-04",
       "identity": "BNG Bank",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:BNG_Bank_logo_2024.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with BNG Bank."
     },
     "LPL Financial": {
       "file": "LPL Financial logo.svg",
@@ -1696,7 +2516,10 @@
       "reviewed": "2026-12-04",
       "identity": "LPL Financial",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:LPL_Financial_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with LPL Financial."
     },
     "Huhtamaki": {
       "file": "Huhtamäki logo.svg",
@@ -1706,7 +2529,10 @@
       "reviewed": "2026-12-04",
       "identity": "Huhtamaki",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Huhtam%C3%A4ki_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Huhtamaki."
     },
     "TX Group": {
       "file": "Logo tx group.png",
@@ -1716,7 +2542,10 @@
       "reviewed": "2026-12-04",
       "identity": "TX Group",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_tx_group.png",
+      "identityEvidence": "The Commons file identifies the mark associated with TX Group."
     },
     "NTT DATA": {
       "file": "NTT-Data-Logo.svg",
@@ -1726,7 +2555,10 @@
       "reviewed": "2026-12-04",
       "identity": "NTT DATA",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:NTT-Data-Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with NTT DATA."
     },
     "UniCredit": {
       "file": "Unicredit logo.svg",
@@ -1736,7 +2568,10 @@
       "reviewed": "2026-12-04",
       "identity": "UniCredit",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Unicredit_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with UniCredit."
     },
     "Coca-Cola HBC": {
       "file": "Logo Coca-Cola Hbc.svg",
@@ -1745,7 +2580,10 @@
       "license": "Public domain",
       "reviewed": "2026-12-04",
       "identity": "Coca-Cola HBC",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_Coca-Cola_Hbc.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Coca-Cola HBC."
     },
     "Technical University of Munich": {
       "file": "TU Muenchen Logo.svg",
@@ -1755,7 +2593,10 @@
       "reviewed": "2026-12-04",
       "identity": "Technical University of Munich",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:TU_Muenchen_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Technical University of Munich."
     },
     "U.S. Bancorp": {
       "file": "U.S. Bancorp logo.svg",
@@ -1765,7 +2606,10 @@
       "reviewed": "2026-12-04",
       "identity": "U.S. Bancorp",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:U.S._Bancorp_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with U.S. Bancorp."
     },
     "European Olympic Committees": {
       "file": "European Olympic Committees (wordmark).svg",
@@ -1775,7 +2619,10 @@
       "reviewed": "2026-12-04",
       "identity": "European Olympic Committees",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:European_Olympic_Committees_(wordmark).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with European Olympic Committees."
     },
     "Neste": {
       "file": "Neste logo.png",
@@ -1784,7 +2631,10 @@
       "license": "Public domain",
       "reviewed": "2026-12-04",
       "identity": "Neste",
-      "reuseBasis": "Public domain"
+      "reuseBasis": "Public domain",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Neste_logo.png",
+      "identityEvidence": "The Commons file identifies the mark associated with Neste."
     },
     "Mastercard": {
       "file": "Mastercard 2019 logo.svg",
@@ -1794,7 +2644,10 @@
       "reviewed": "2026-12-04",
       "identity": "Mastercard",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Mastercard_2019_logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Mastercard."
     },
     "Disney": {
       "file": "The Walt Disney Company Logo.svg",
@@ -1804,7 +2657,10 @@
       "reviewed": "2026-12-04",
       "identity": "Disney",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:The_Walt_Disney_Company_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Disney."
     },
     "Garanti BBVA": {
       "file": "Garanti Bankası Logo.svg",
@@ -1814,7 +2670,10 @@
       "reviewed": "2026-12-04",
       "identity": "Garanti BBVA",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Garanti_Bankas%C4%B1_Logo.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Garanti BBVA."
     },
     "El Corte Inglés": {
       "file": "Logo Corte Inglés.svg",
@@ -1824,7 +2683,10 @@
       "reviewed": "2026-12-04",
       "identity": "El Corte Inglés",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_Corte_Ingl%C3%A9s.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with El Corte Inglés."
     },
     "BBC Studios": {
       "file": "BBC Studios 2021 (Vertical).svg",
@@ -1834,7 +2696,10 @@
       "reviewed": "2026-12-04",
       "identity": "BBC Studios",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:BBC_Studios_2021_(Vertical).svg",
+      "identityEvidence": "The Commons file identifies the mark associated with BBC Studios."
     },
     "Hilti": {
       "file": "Hilti 2.svg",
@@ -1844,7 +2709,10 @@
       "reviewed": "2026-12-04",
       "identity": "Hilti",
       "reuseBasis": "Public domain",
-      "restrictions": "trademarked"
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Hilti_2.svg",
+      "identityEvidence": "The Commons file identifies the mark associated with Hilti."
     },
     "IESE Business School": {
       "file": "IESE LOGO UPDATED 2023.png",
@@ -1854,7 +2722,494 @@
       "reviewed": "2026-12-04",
       "identity": "IESE Business School",
       "reuseBasis": "Public domain",
+      "restrictions": "trademarked",
+      "provider": "Wikimedia Commons",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:IESE_LOGO_UPDATED_2023.png",
+      "identityEvidence": "The Commons file identifies the mark associated with IESE Business School."
+    },
+    "Raisin": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Raisin_SE_Logo.svg",
+      "identity": "Raisin",
+      "identityEvidence": "Commons identifies the Raisin SE wordmark. The corporate press page confirms the named brand.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Raisin_SE_Logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Kommunikation Raisin SE",
+      "reviewed": "2026-12-04",
+      "file": "Raisin SE Logo.svg",
       "restrictions": "trademarked"
+    },
+    "Lenzing AG": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Lenzing_logo_(2015).svg",
+      "identity": "Lenzing AG",
+      "identityEvidence": "Commons identifies the historical Lenzing wordmark from the company's public branding.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Lenzing_logo_(2015).svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Lenzing AG",
+      "reviewed": "2026-12-04",
+      "file": "Lenzing logo (2015).svg",
+      "restrictions": "trademarked"
+    },
+    "Natural History Museum": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_logo.svg",
+      "identity": "Natural History Museum, London",
+      "identityEvidence": "Commons identifies the London museum's logo. It matches the Trustee institution on this profile.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Unknown author Unknown author",
+      "reviewed": "2026-12-04",
+      "file": "Natural History Museum London logo.svg",
+      "restrictions": "trademarked"
+    },
+    "1-800-Flowers.com": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:1-800-FLOWERS.com,_Inc._Logo.jpg",
+      "identity": "1-800-FLOWERS.COM",
+      "identityEvidence": "The Commons file identifies the listed corporation's logo.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:1-800-FLOWERS.com,_Inc._Logo.jpg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "SkyBlue406010",
+      "reviewed": "2026-12-04",
+      "file": "1-800-FLOWERS.com, Inc. Logo.jpg",
+      "restrictions": "trademarked"
+    },
+    "Legrand": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_Legrand_SA.svg",
+      "identity": "Legrand",
+      "identityEvidence": "The source identifies the Legrand S.A. corporate mark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_Legrand_SA.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Legrand S.A.",
+      "reviewed": "2026-12-04",
+      "file": "Logo Legrand SA.svg",
+      "restrictions": "trademarked"
+    },
+    "RIMOWA": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:RIMOWA_Logo.svg",
+      "identity": "RIMOWA",
+      "identityEvidence": "The source identifies RIMOWA's corporate wordmark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:RIMOWA_Logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "AmbreCamps",
+      "reviewed": "2026-12-04",
+      "file": "RIMOWA Logo.svg",
+      "restrictions": "trademarked"
+    },
+    "TELUS": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Telus-Logo.svg",
+      "identity": "TELUS",
+      "identityEvidence": "The source identifies the Canadian telecommunications company TELUS.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Telus-Logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Telus",
+      "reviewed": "2026-12-04",
+      "file": "Telus-Logo.svg",
+      "restrictions": "trademarked"
+    },
+    "Broadridge": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_for_Broadridge_2024.svg",
+      "identity": "Broadridge Financial Solutions",
+      "identityEvidence": "The source identifies Broadridge Financial Solutions and the current wordmark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logo_for_Broadridge_2024.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Broadridge Financial Solutions",
+      "reviewed": "2026-12-04",
+      "file": "Logo for Broadridge 2024.svg",
+      "restrictions": "trademarked"
+    },
+    "JioStar": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:JioStar_2025.svg",
+      "identity": "JioStar",
+      "identityEvidence": "Commons identifies the parent company JioStar's mark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:JioStar_2025.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "JioStar",
+      "reviewed": "2026-12-04",
+      "file": "JioStar 2025.svg",
+      "restrictions": "trademarked"
+    },
+    "Brambles": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Brambles_Logo.svg",
+      "identity": "Brambles",
+      "identityEvidence": "Commons identifies the parent company Brambles rather than the CHEP subsidiary.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Brambles_Logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Brambles",
+      "reviewed": "2026-12-04",
+      "file": "Brambles Logo.svg",
+      "restrictions": "trademarked"
+    },
+    "RD Saúde": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Logotipo_da_RD_Sa%C3%BAde.svg",
+      "identity": "RD Saúde",
+      "identityEvidence": "Commons identifies the Brazilian pharmacy group's wordmark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Logotipo_da_RD_Sa%C3%BAde.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "RD Saúde",
+      "reviewed": "2026-12-04",
+      "file": "Logotipo da RD Saúde.svg",
+      "restrictions": "trademarked"
+    },
+    "Heidrick & Struggles": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Heidrick_%26_Struggles_Corporate_Logo.svg",
+      "identity": "Heidrick & Struggles",
+      "identityEvidence": "The source identifies the executive-search company's corporate logo.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Heidrick_%26_Struggles_Corporate_Logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Heidrick & Struggles",
+      "reviewed": "2026-12-04",
+      "file": "Heidrick & Struggles Corporate Logo.svg",
+      "restrictions": "trademarked"
+    },
+    "Sunweb Group": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Sunweb_Group_Logo.png",
+      "identity": "Sunweb Group",
+      "identityEvidence": "Commons identifies the group’s corporate mark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Sunweb_Group_Logo.png",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Sunweb Group",
+      "reviewed": "2026-12-04",
+      "file": "Sunweb Group Logo.png",
+      "restrictions": "trademarked"
+    },
+    "DZ BANK": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:DZ_Bank.svg",
+      "identity": "DZ BANK",
+      "identityEvidence": "Commons identifies the bank's wordmark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:DZ_Bank.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "DZ Bank AG",
+      "reviewed": "2026-12-04",
+      "file": "DZ Bank.svg",
+      "restrictions": "trademarked"
+    },
+    "Austrian Post": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Post_Horn_RGB.svg",
+      "identity": "Austrian Post",
+      "identityEvidence": "Commons identifies the postal operator's commercial post-horn mark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Post_Horn_RGB.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Österreichische Post AG",
+      "reviewed": "2026-12-04",
+      "file": "Post Horn RGB.svg",
+      "restrictions": "trademarked"
+    },
+    "Charles Schwab": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Charles_Schwab_Corporation_logo.svg",
+      "identity": "Charles Schwab Corporation",
+      "identityEvidence": "Commons identifies the financial services company's wordmark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Charles_Schwab_Corporation_logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Charles Schwab & Co., Inc",
+      "reviewed": "2026-12-04",
+      "file": "Charles Schwab Corporation logo.svg",
+      "restrictions": "trademarked"
+    },
+    "Visa": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Visa_Inc._logo_(2021%E2%80%93present).svg",
+      "identity": "Visa",
+      "identityEvidence": "The source identifies the 2021 version of the Visa Inc. mark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Visa_Inc._logo_(2021%E2%80%93present).svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Visa Inc., Nikon1803 , Gameposo , and Tokyoship",
+      "reviewed": "2026-12-04",
+      "file": "Visa Inc. logo (2021–present).svg",
+      "restrictions": "trademarked"
+    },
+    "J.P. Morgan": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:JPMorgan_logo.svg",
+      "identity": "J.P. Morgan",
+      "identityEvidence": "Commons identifies the J.P. Morgan brand used for the payments business.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:JPMorgan_logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "J.P. Morgan",
+      "reviewed": "2026-12-04",
+      "file": "JPMorgan logo.svg",
+      "restrictions": "trademarked"
+    },
+    "EY": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:EY_logo_2019.svg",
+      "identity": "EY",
+      "identityEvidence": "Commons identifies the mark used by the issuer of the featured award.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:EY_logo_2019.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Ernst & Young",
+      "reviewed": "2026-12-04",
+      "file": "EY logo 2019.svg",
+      "restrictions": "trademarked"
+    },
+    "Andela": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Andela_logo.png",
+      "identity": "Andela",
+      "identityEvidence": "Commons identifies the engineering talent company's wordmark.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Andela_logo.png",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Andela",
+      "reviewed": "2026-12-04",
+      "file": "Andela logo.png",
+      "restrictions": "trademarked"
+    },
+    "SAS": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:SAS_Group_logo.svg",
+      "identity": "SAS Group",
+      "identityEvidence": "Commons identifies the Scandinavian Airlines group rather than the unrelated software company.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:SAS_Group_logo.svg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "Unknown author Unknown author",
+      "reviewed": "2026-12-04",
+      "file": "SAS Group logo.svg",
+      "restrictions": "trademarked"
+    },
+    "Compass": {
+      "provider": "Official media kit",
+      "source": "https://www.compass.com/newsroom/media-kit/",
+      "identity": "Compass",
+      "identityEvidence": "Compass provides its official black wordmark and specifies black or white reproduction.",
+      "rightsSource": "https://www.compass.com/newsroom/media-kit/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.compass.com/newsroom/media-kit/",
+      "credit": "Compass press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-compass-logo-Compass.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Faire": {
+      "provider": "Official media kit",
+      "source": "https://www.faire.com/news/media",
+      "identity": "Faire",
+      "identityEvidence": "Faire offers its own logo to download for editorial use.",
+      "rightsSource": "https://www.faire.com/news/media",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.faire.com/news/media",
+      "credit": "Faire press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-faire-logo-Faire.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "At-Bay": {
+      "provider": "Official media kit",
+      "source": "https://www.at-bay.com/about/newsroom/",
+      "identity": "At-Bay",
+      "identityEvidence": "The official media kit provides this dark At-Bay wordmark.",
+      "rightsSource": "https://www.at-bay.com/about/newsroom/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.at-bay.com/about/newsroom/",
+      "credit": "At-Bay press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-atbay-logo-At-Bay.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Aurora": {
+      "provider": "Official media kit",
+      "source": "https://aurora.tech/aurora-media-kit",
+      "identity": "Aurora Innovation",
+      "identityEvidence": "The Aurora Innovation newsroom provides the company logo.",
+      "rightsSource": "https://aurora.tech/aurora-media-kit",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://aurora.tech/aurora-media-kit",
+      "credit": "Aurora Innovation press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-aurora-logo-Aurora-Innovation.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Hippo": {
+      "provider": "Official media kit",
+      "source": "https://www.hippo.com/newsroom",
+      "identity": "Hippo Insurance",
+      "identityEvidence": "The Hippo Insurance newsroom provides the current monochrome wordmark.",
+      "rightsSource": "https://www.hippo.com/newsroom",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.hippo.com/newsroom",
+      "credit": "Hippo press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-hippo-kit-Hippo-Insurance.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "TravelPerk": {
+      "provider": "Official media kit",
+      "source": "https://www.perk.com/media/",
+      "identity": "Perk",
+      "identityEvidence": "The renamed TravelPerk supplies this Perk wordmark for articles and reports.",
+      "rightsSource": "https://www.perk.com/media/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.perk.com/media/",
+      "credit": "Perk press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-perk-kit-Perk.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Prosper Global": {
+      "provider": "Official media kit",
+      "source": "https://www.prosperglobal.org/press-room/media-resources",
+      "identity": "Prosper Global",
+      "identityEvidence": "The renamed nonprofit provides this primary light-background logo in its media resources.",
+      "rightsSource": "https://www.prosperglobal.org/press-room/media-resources",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.prosperglobal.org/press-room/media-resources",
+      "credit": "Prosper Global press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-prosper-logo-Prosper-Global.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "CaptivateIQ": {
+      "provider": "Official media kit",
+      "source": "https://www.captivateiq.com/brand",
+      "identity": "CaptivateIQ",
+      "identityEvidence": "The brand owner supplies the full positive wordmark for digital use.",
+      "rightsSource": "https://www.captivateiq.com/brand",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.captivateiq.com/brand",
+      "credit": "CaptivateIQ wordmark kit",
+      "reviewed": "2026-12-04",
+      "file": "press-captivate-logo-CaptivateIQ.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "CitiusTech": {
+      "provider": "Official media kit",
+      "source": "https://www.citiustech.com/news-events/media-kit",
+      "identity": "CitiusTech",
+      "identityEvidence": "The official media kit provides the ultramarine CitiusTech logo as a PNG download.",
+      "rightsSource": "https://www.citiustech.com/news-events/media-kit",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.citiustech.com/news-events/media-kit",
+      "credit": "CitiusTech press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-citius-logo-CitiusTech.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Job&Talent": {
+      "provider": "Official media kit",
+      "source": "https://newsroom.notified.com/jobandtalent/media/231773/jobtalent-horizontal-positive",
+      "identity": "Job&Talent",
+      "identityEvidence": "The publisher labels this exact horizontal logo for media use.",
+      "rightsSource": "https://newsroom.notified.com/jobandtalent/media/231773/jobtalent-horizontal-positive",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://newsroom.notified.com/jobandtalent/media/231773/jobtalent-horizontal-positive",
+      "credit": "Job&Talent press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-job-logo-binary-Job-Talent.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Wellhub": {
+      "provider": "Official media kit",
+      "source": "https://wellhub.com/en-us/news/",
+      "identity": "Wellhub",
+      "identityEvidence": "Wellhub provides the refreshed logo in its official media kit.",
+      "rightsSource": "https://wellhub.com/en-us/news/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://wellhub.com/en-us/news/",
+      "credit": "Wellhub press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-wellhub-logo-Wellhub.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Pleo": {
+      "provider": "Official media kit",
+      "source": "https://www.pleo.io/da/press",
+      "identity": "Pleo",
+      "identityEvidence": "Pleo’s public press kit supplies the pure black wordmark in its Logos folder.",
+      "rightsSource": "https://www.pleo.io/da/press",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.pleo.io/da/press",
+      "credit": "Pleo press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-pleo-official-logo-Pleo.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "Cars24": {
+      "provider": "Official media kit",
+      "source": "https://www.cars24.com/press-kit/",
+      "identity": "Cars24",
+      "identityEvidence": "The press page links this official CARS24 wordmark collection and labels it for publication.",
+      "rightsSource": "https://www.cars24.com/press-kit/",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.cars24.com/press-kit/",
+      "credit": "CARS24 press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-cars24-logo-bundle-Cars24.png",
+      "uncropped": true,
+      "restrictions": "trademarked"
+    },
+    "HackerOne": {
+      "provider": "Official media kit",
+      "source": "https://www.hackerone.com/company/logo",
+      "identity": "HackerOne",
+      "identityEvidence": "The brand guidelines provide this black wordmark and require a minimum displayed width of 75 pixels with clear space.",
+      "rightsSource": "https://www.hackerone.com/company/logo",
+      "license": "Editorial media use",
+      "reuseBasis": "Publisher-provided press asset for editorial coverage",
+      "licenseUrl": "https://www.hackerone.com/company/logo",
+      "credit": "HackerOne press asset",
+      "reviewed": "2026-12-04",
+      "file": "press-hackerone-HackerOne.png",
+      "uncropped": true,
+      "restrictions": "trademarked",
+      "detailOnly": true
     }
   },
   "roster": [
@@ -1892,7 +3247,8 @@
       "portraitQuery": "Tom Cotton",
       "logoQuery": "United States Senate",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "The Senate seal carries insignia restrictions."
     },
     {
       "id": 4,
@@ -1928,7 +3284,8 @@
       "portraitQuery": "Dave McCormick",
       "logoQuery": "United States Senate",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "The Senate seal carries insignia restrictions."
     },
     {
       "id": 8,
@@ -1982,7 +3339,8 @@
       "portraitQuery": "Wopke Hoekstra",
       "logoQuery": "European Commission",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "The European Commission requires advance permission to use its logo."
     },
     {
       "id": 14,
@@ -2063,7 +3421,8 @@
       "portraitQuery": "Sarah Friar",
       "logoQuery": "OpenAI",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "OpenAI’s brand guidelines require permission unless the use falls under the specified terms."
     },
     {
       "id": 23,
@@ -2152,7 +3511,7 @@
       "organization": "Rolls-Royce",
       "portraitQuery": "Ian Davis",
       "logoQuery": "Rolls-Royce Holdings",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -2287,7 +3646,7 @@
       "organization": "Grab",
       "portraitQuery": "Tan Hooi Ling",
       "logoQuery": "Grab",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -2314,8 +3673,8 @@
       "organization": "Compass",
       "portraitQuery": "Robert Reffkin",
       "logoQuery": "Compass",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 51,
@@ -2324,7 +3683,8 @@
       "portraitQuery": "Mudassir Sheikha",
       "logoQuery": "Careem",
       "portraitStatus": "pending",
-      "logoStatus": "source-reviewed"
+      "logoStatus": "source-reviewed",
+      "portraitReviewNote": "The previously indexed image has been removed from Commons. An alternate licensed portrait is still needed."
     },
     {
       "id": 52,
@@ -2333,7 +3693,8 @@
       "portraitQuery": "Magnus Olsson",
       "logoQuery": "Careem",
       "portraitStatus": "pending",
-      "logoStatus": "source-reviewed"
+      "logoStatus": "source-reviewed",
+      "portraitReviewNote": "The image shows the Swedish sailor Magnus Olsson, rather than the Careem co-founder."
     },
     {
       "id": 53,
@@ -2368,7 +3729,7 @@
       "organization": "The Mind of the Strategist",
       "portraitQuery": "Kenichi Ohmae",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -2387,7 +3748,7 @@
       "portraitQuery": "Tjada D'Oyen McKenna",
       "logoQuery": "Prosper Global (formerly Mercy Corps)",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 59,
@@ -2467,8 +3828,8 @@
       "organization": "At-Bay",
       "portraitQuery": "Roman Itskovich",
       "logoQuery": "At-Bay",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 68,
@@ -2476,8 +3837,8 @@
       "organization": "Aurora",
       "portraitQuery": "Sterling Anderson",
       "logoQuery": "Aurora",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 69,
@@ -2495,7 +3856,7 @@
       "portraitQuery": "Conway Teng",
       "logoQuery": "CaptivateIQ",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 71,
@@ -2521,8 +3882,9 @@
       "organization": "CitiusTech",
       "portraitQuery": "Rizwan Koita",
       "logoQuery": "CitiusTech",
-      "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "portraitStatus": "pending",
+      "logoStatus": "source-reviewed",
+      "portraitReviewNote": "The source describes the person, but the cached wide stage photo does not isolate a recognizable, reliably identifiable portrait of Rizwan Koita."
     },
     {
       "id": 74,
@@ -2548,8 +3910,8 @@
       "organization": "Faire",
       "portraitQuery": "Jeff Kolovson",
       "logoQuery": "Faire",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 77,
@@ -2557,7 +3919,7 @@
       "organization": "FanDuel",
       "portraitQuery": "Nigel Eccles",
       "logoQuery": "FanDuel",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -2575,8 +3937,8 @@
       "organization": "Wellhub",
       "portraitQuery": "Cesar Carvalho",
       "logoQuery": "Gympass (now Wellhub)",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 80,
@@ -2585,7 +3947,7 @@
       "portraitQuery": "Assaf Wand",
       "logoQuery": "Hippo",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 81,
@@ -2603,7 +3965,8 @@
       "portraitQuery": "Josh Goldman",
       "logoQuery": "KoBold Metals",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "portraitReviewNote": "The original caption identifies the Akimbo executive, rather than the KoBold Metals co-founder."
     },
     {
       "id": 83,
@@ -2638,7 +4001,7 @@
       "organization": "Oscar Health",
       "portraitQuery": "Mario Schlosser",
       "logoQuery": "Oscar Health",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -2792,7 +4155,7 @@
       "portraitQuery": "Vikram Chopra",
       "logoQuery": "Cars24",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 104,
@@ -2990,7 +4353,8 @@
       "portraitQuery": "Adeyemi Ajao",
       "logoQuery": "Cabify",
       "portraitStatus": "pending",
-      "logoStatus": "source-reviewed"
+      "logoStatus": "source-reviewed",
+      "portraitReviewNote": "The portrait indexed by Openverse has been removed from Commons."
     },
     {
       "id": 126,
@@ -3026,7 +4390,8 @@
       "portraitQuery": "Marco Pescarmona",
       "logoQuery": "Gruppo MutuiOnline",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "portraitReviewNote": "The Commons page names no identifiable rights holder or photographer."
     },
     {
       "id": 130,
@@ -3053,7 +4418,7 @@
       "portraitQuery": "Felipe Navío",
       "logoQuery": "Job&Talent",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 133,
@@ -3079,8 +4444,8 @@
       "organization": "Pleo",
       "portraitQuery": "Jeppe Rindom",
       "logoQuery": "Pleo",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 136,
@@ -3097,8 +4462,8 @@
       "organization": "Raisin",
       "portraitQuery": "Frank Freund",
       "logoQuery": "Raisin",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 138,
@@ -3106,8 +4471,8 @@
       "organization": "Raisin",
       "portraitQuery": "Tamaz Georgadze",
       "logoQuery": "Raisin",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 139,
@@ -3116,7 +4481,7 @@
       "portraitQuery": "Michael Stephan",
       "logoQuery": "Raisin",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 140,
@@ -3143,7 +4508,7 @@
       "portraitQuery": "Ron Levin",
       "logoQuery": "TravelPerk",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 143,
@@ -3151,7 +4516,7 @@
       "organization": "Tripledot Studios",
       "portraitQuery": "Akin Babayigit",
       "logoQuery": "Tripledot Studios",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -3305,7 +4670,7 @@
       "portraitQuery": "Georg Kasperkovitz",
       "logoQuery": "Lenzing AG",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 161,
@@ -3359,7 +4724,7 @@
       "portraitQuery": "Tanuja Randery",
       "logoQuery": "Natural History Museum",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 167,
@@ -3404,7 +4769,7 @@
       "portraitQuery": "Adolfo Villagomez",
       "logoQuery": "1-800-Flowers.com",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 172,
@@ -3412,7 +4777,7 @@
       "organization": "Capital One",
       "portraitQuery": "Jen Wong",
       "logoQuery": "Capital One",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -3431,7 +4796,7 @@
       "portraitQuery": "Blandine Antoine",
       "logoQuery": "Legrand",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 175,
@@ -3440,7 +4805,7 @@
       "portraitQuery": "Isabel Blum",
       "logoQuery": "RIMOWA",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 176,
@@ -3449,7 +4814,7 @@
       "portraitQuery": "Victor Dodig",
       "logoQuery": "TELUS",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 177,
@@ -3503,7 +4868,8 @@
       "portraitQuery": "Jennifer LaClair",
       "logoQuery": "Spire",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "The candidate belongs to the natural gas utility. The executive leads Pay With Spire, a separate payments company."
     },
     {
       "id": 183,
@@ -3530,7 +4896,7 @@
       "portraitQuery": "Trish Mosconi",
       "logoQuery": "Broadridge",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 186,
@@ -3539,7 +4905,7 @@
       "portraitQuery": "Neda Navab-Boshehri",
       "logoQuery": "Compass",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 187,
@@ -3548,7 +4914,7 @@
       "portraitQuery": "Naveen Prashanth",
       "logoQuery": "JioStar",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 188,
@@ -3610,7 +4976,7 @@
       "organization": "U.S. Department of Energy",
       "portraitQuery": "Vanessa Chan",
       "logoQuery": "U.S. Department of Energy",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -3638,7 +5004,7 @@
       "portraitQuery": "Louise Herring",
       "logoQuery": "Brambles",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 198,
@@ -3656,7 +5022,7 @@
       "portraitQuery": "Juliana Lopes",
       "logoQuery": "RD Saúde",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 200,
@@ -3701,7 +5067,8 @@
       "portraitQuery": "Neil Shah",
       "logoQuery": "Bumble",
       "portraitStatus": "pending",
-      "logoStatus": "source-reviewed"
+      "logoStatus": "source-reviewed",
+      "portraitReviewNote": "The original event caption identifies the Concrn executive, a different person from the Bumble executive."
     },
     {
       "id": 205,
@@ -3710,7 +5077,7 @@
       "portraitQuery": "Nirupam Sinha",
       "logoQuery": "Heidrick & Struggles",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 206,
@@ -3764,7 +5131,7 @@
       "portraitQuery": "Mieke De Schepper",
       "logoQuery": "Sunweb Group",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 212,
@@ -3791,7 +5158,8 @@
       "portraitQuery": "Vivian Hunt",
       "logoQuery": "Harvard University",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "Harvard’s identity policy requires express permission from the university for third-party logo use."
     },
     {
       "id": 215,
@@ -3899,7 +5267,8 @@
       "portraitQuery": "Heyjeon Jeong",
       "logoQuery": "Office of the President of South Korea",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "The available presidential marks carry insignia restrictions."
     },
     {
       "id": 227,
@@ -3980,7 +5349,7 @@
       "portraitQuery": "Imke Jacob",
       "logoQuery": "DZ BANK",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 236,
@@ -3998,7 +5367,7 @@
       "portraitQuery": "Walter Oblin",
       "logoQuery": "Austrian Post",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 238,
@@ -4061,7 +5430,7 @@
       "portraitQuery": "Rick Wurster",
       "logoQuery": "Charles Schwab",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 245,
@@ -4070,7 +5439,7 @@
       "portraitQuery": "Carlos Zavala",
       "logoQuery": "Visa",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 246,
@@ -4106,7 +5475,7 @@
       "portraitQuery": "Umar Farooq",
       "logoQuery": "J.P. Morgan",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 250,
@@ -4133,7 +5502,7 @@
       "portraitQuery": "Vellayan Subbiah",
       "logoQuery": "EY",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 253,
@@ -4150,7 +5519,7 @@
       "organization": "Technical University of Munich",
       "portraitQuery": "Ann-Kristin Achleitner",
       "logoQuery": "Technical University of Munich",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -4187,7 +5556,8 @@
       "portraitQuery": "Jan Lehmann",
       "logoQuery": "European Olympic Committees",
       "portraitStatus": "pending",
-      "logoStatus": "source-reviewed"
+      "logoStatus": "source-reviewed",
+      "portraitReviewNote": "This portrait depicts the Berlin SPD politician, rather than the European Olympic Committees executive."
     },
     {
       "id": 259,
@@ -4205,7 +5575,8 @@
       "portraitQuery": "Liz McNally",
       "logoQuery": "Defense Innovation Unit",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "logoReviewNote": "This Defense Department component emblem is withheld pending an applicable permission for independent use."
     },
     {
       "id": 261,
@@ -4295,7 +5666,7 @@
       "portraitQuery": "Carrol Chang",
       "logoQuery": "Andela",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 271,
@@ -4322,7 +5693,7 @@
       "portraitQuery": "Kaare Schultz",
       "logoQuery": "SAS",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 274,
@@ -4340,7 +5711,7 @@
       "portraitQuery": "Kara Sprague",
       "logoQuery": "HackerOne",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 276,
@@ -4367,7 +5738,8 @@
       "portraitQuery": "Nigel Wilson",
       "logoQuery": "Canary Wharf Group",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "portraitReviewNote": "The indexed portraits refer to a New Zealand researcher and a classics scholar, rather than the Canary Wharf chair."
     },
     {
       "id": 279,
@@ -4393,7 +5765,7 @@
       "organization": "Jumia",
       "portraitQuery": "Francis Dufay",
       "logoQuery": "Jumia",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -4474,7 +5846,7 @@
       "organization": "Google",
       "portraitQuery": "Anu Madgavkar",
       "logoQuery": "Google",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -4519,7 +5891,7 @@
       "organization": "Google",
       "portraitQuery": "James Manyika",
       "logoQuery": "Google",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -4528,7 +5900,7 @@
       "organization": "École Polytechnique",
       "portraitQuery": "Eric Labaye",
       "logoQuery": "École Polytechnique",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -4537,7 +5909,7 @@
       "organization": "Colombia",
       "portraitQuery": "Frank Pearl González",
       "logoQuery": "Colombia",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -4547,7 +5919,8 @@
       "portraitQuery": "Stefan Heck",
       "logoQuery": "Nauto",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "pending",
+      "portraitReviewNote": "The Commons portrait depicts the German politician, rather than the Nauto co-founder."
     },
     {
       "id": 299,
@@ -4618,7 +5991,7 @@
       "organization": "United States",
       "portraitQuery": "Diana Farrell",
       "logoQuery": "United States",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -4636,8 +6009,9 @@
       "organization": "International Finance Corporation",
       "portraitQuery": "Susan Lund",
       "logoQuery": "International Finance Corporation",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "pending",
+      "logoReviewNote": "World Bank Group terms require written permission for use of the IFC logo."
     },
     {
       "id": 309,
@@ -4815,6 +6189,112 @@
       "key": "Mudassir Sheikha",
       "source": "https://www.flickr.com/photos/fortuneglobalforum/53361421726/",
       "reason": "The event image carries noncommercial and no-derivatives terms and was held from the cropped gallery."
+    },
+    {
+      "kind": "portraits",
+      "key": "73",
+      "reason": "The source describes the person, but the cached wide stage photo does not isolate a recognizable, reliably identifiable portrait of Rizwan Koita.",
+      "file": "RizwanKoita.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:RizwanKoita.jpg"
+    },
+    {
+      "kind": "logos",
+      "key": "Harvard University",
+      "reason": "Harvard’s identity policy requires express permission from the university for third-party logo use.",
+      "source": "https://commshub.fas.harvard.edu/use-name"
+    },
+    {
+      "kind": "logos",
+      "key": "Defense Innovation Unit",
+      "reason": "This Defense Department component emblem is withheld pending an applicable permission for independent use.",
+      "source": "https://dodcio.defense.gov/PublicUseNotice/"
+    },
+    {
+      "kind": "logos",
+      "key": "EU Commissioner",
+      "reason": "The European Commission requires advance permission to use its logo.",
+      "source": "https://commission.europa.eu/resources/european-commission-visual-identity_en"
+    },
+    {
+      "kind": "logos",
+      "key": "OpenAI",
+      "reason": "OpenAI’s brand guidelines require permission unless the use falls under the specified terms.",
+      "source": "https://openai.com/brand/"
+    },
+    {
+      "kind": "portraits",
+      "key": "51",
+      "reason": "The previously indexed image has been removed from Commons. An alternate licensed portrait is still needed.",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=129850375"
+    },
+    {
+      "kind": "portraits",
+      "key": "52",
+      "reason": "The image shows the Swedish sailor Magnus Olsson, rather than the Careem co-founder.",
+      "source": "https://commons.wikimedia.org/wiki/File:Magnus_Olsson_Profile.jpg"
+    },
+    {
+      "kind": "portraits",
+      "key": "82",
+      "reason": "The original caption identifies the Akimbo executive, rather than the KoBold Metals co-founder.",
+      "source": "https://www.flickr.com/photos/36521958135@N01/427846288"
+    },
+    {
+      "kind": "portraits",
+      "key": "125",
+      "reason": "The portrait indexed by Openverse has been removed from Commons.",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=135519612"
+    },
+    {
+      "kind": "portraits",
+      "key": "129",
+      "reason": "The Commons page names no identifiable rights holder or photographer.",
+      "source": "https://commons.wikimedia.org/wiki/File:Marco-pescarmona.jpg"
+    },
+    {
+      "kind": "portraits",
+      "key": "204",
+      "reason": "The original event caption identifies the Concrn executive, a different person from the Bumble executive.",
+      "source": "https://www.flickr.com/photos/52522100@N07/42707433660"
+    },
+    {
+      "kind": "portraits",
+      "key": "258",
+      "reason": "This portrait depicts the Berlin SPD politician, rather than the European Olympic Committees executive.",
+      "source": "https://commons.wikimedia.org/wiki/File:Jan_Lehmann_(Politiker).webp"
+    },
+    {
+      "kind": "portraits",
+      "key": "278",
+      "reason": "The indexed portraits refer to a New Zealand researcher and a classics scholar, rather than the Canary Wharf chair."
+    },
+    {
+      "kind": "portraits",
+      "key": "298",
+      "reason": "The Commons portrait depicts the German politician, rather than the Nauto co-founder.",
+      "source": "https://commons.wikimedia.org/wiki/File:Stefan_Heck_2013.jpg"
+    },
+    {
+      "kind": "logos",
+      "key": "US Senator",
+      "reason": "The Senate seal carries insignia restrictions."
+    },
+    {
+      "kind": "logos",
+      "key": "Office of the President of South Korea",
+      "reason": "The available presidential marks carry insignia restrictions."
+    },
+    {
+      "kind": "logos",
+      "key": "Spire",
+      "reason": "The candidate belongs to the natural gas utility. The executive leads Pay With Spire, a separate payments company.",
+      "source": "https://paywithspire.com/spire-appoints-jennifer-laclair-to-ceo-as-the-company-transforms-pay-by-bankfor-merchants-and-consumers/"
+    },
+    {
+      "kind": "logos",
+      "key": "International Finance Corporation",
+      "reason": "World Bank Group terms require written permission for use of the IFC logo.",
+      "source": "https://www.worldbank.org/ext/en/legal/terms-conditions"
     }
   ]
 }

@@ -20,7 +20,7 @@ const PEOPLE = raw as Person[];
 
 /* Only assets with reviewed reuse terms and a local copy can reach the gallery. */
 import manifest from "./editorial-media.json";
-type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; source: string; restrictions?: string };
+type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; source: string; identity: string; restrictions?: string; uncropped?: boolean; croppedFromSource?: boolean; detailOnly?: boolean };
 const portraits = manifest.portraits as Record<string, MediaAsset | undefined>;
 const logos = manifest.logos as Record<string, MediaAsset | undefined>;
 const cached = import.meta.glob("./media-cache/*.json", { eager: true, import: "default" }) as Record<string, { data: string }>;
@@ -52,7 +52,7 @@ function EditorialImage({ asset, alt, className }: { asset: MediaAsset; alt: str
   const [failed, setFailed] = useState(false);
   const src = assetUrl(asset);
   if (failed || !src) return null;
-  return <img src={src} alt={alt} className={className} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
+  return <img src={src} alt={alt} className={className} style={asset.detailOnly ? { objectFit: "contain", width: 124, height: "auto" } : asset.uncropped ? { objectFit: "contain" } : undefined} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
 }
 
 function MediaCredits({ p }: { p: Person }) {
@@ -60,7 +60,7 @@ function MediaCredits({ p }: { p: Person }) {
   if (!items.length) return null;
   return <div className="mt-6 border-t pt-3 text-xs leading-relaxed text-muted-foreground">
     <p className="mb-1 font-medium text-foreground">Image credits</p>
-    {items.map(([label, a]) => <p key={label}>{label}: <a href={a.source} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · resized and may be cropped in cards." : "."}{a.restrictions === "trademarked" && " Used to identify the organization."}</p>)}
+    {items.map(([label, a]) => <p key={label}>{label}: <a href={a.source} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? (a.uncropped ? " · shown without cropping." : a.croppedFromSource ? " · cropped from the source photograph." : " · resized and may be cropped in cards.") : "."}{a.restrictions?.includes("trademarked") && " Used to identify the organization."}</p>)}
   </div>;
 }
 
@@ -124,7 +124,7 @@ function CardFace({ p }: { p: Person }) {
           <p className="alumni-field truncate font-mono uppercase tracking-wider text-white/85">{FIELDS[p.s]}</p>
           <p className="alumni-name font-display font-medium leading-[1.05] text-white">{p.n}</p>
           <div className="alumni-organization flex min-w-0 items-center">
-            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" className="alumni-logo shrink-0 rounded bg-white object-contain" />}
+            {logo(p) && !logo(p)!.detailOnly && <EditorialImage key={p.n} asset={logo(p)!} alt="" className="alumni-logo shrink-0 rounded bg-white object-contain" />}
             <span className="truncate font-medium text-white/90">{p.org}</span>
           </div>
         </div>
@@ -337,7 +337,7 @@ export default function App() {
               ))}
             </div>
           </div>
-          <p className="rise mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground" style={{ animationDelay: "0.1s" }}>The McKinsey Diaspora · {profileCount} alumni · {countryCount} countries and territories · {portraitCount} portraits</p>
+          <p className="rise mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground" style={{ animationDelay: "0.1s" }}>Alumni · {profileCount} profiles · {countryCount} countries and territories · {portraitCount} portraits</p>
           <nav aria-label="Choose a deck" className="rise no-bar -mx-5 mt-4 flex gap-1.5 overflow-x-auto px-5 md:mx-0 md:px-0" style={{ animationDelay: "0.2s" }}>
             {LENSES.map((l) => {
               const on = !q.trim() && l.key === lensKey;
@@ -389,7 +389,7 @@ export default function App() {
                       {person.geography && <p className="flag text-2xl leading-none" aria-hidden>{flag(person.geography.code)}</p>}
                       <ProfileDialog.Title className="font-display text-[clamp(26px,4vw,38px)] font-medium leading-[1.05]">{person.n}</ProfileDialog.Title>
                       <ProfileDialog.Description className="text-[15px] leading-relaxed text-foreground/90">{person.role.title}{person.role.organization ? ` · ${person.role.organization}` : ""}</ProfileDialog.Description>
-                      {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
+                      {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={logo(person)!.identity + " logo"} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
                     </header>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal" style={{ color: `var(--${person.s})`, borderColor: `var(--${person.s})` }}>{FIELDS[person.s]}</Badge>

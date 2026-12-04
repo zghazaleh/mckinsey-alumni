@@ -5,7 +5,7 @@ import { createHash } from "node:crypto";
 const manifest = JSON.parse(await readFile("src/editorial-media.json", "utf8"));
 const out = resolve("artifacts");
 const cache = resolve("src/media-cache");
-const agent = process.env.WIKIMEDIA_USER_AGENT || "McKinseyDiasporaEditorial/1.0 (https://github.com/zghazaleh/mckinsey-alumni)";
+const agent = process.env.WIKIMEDIA_USER_AGENT || "AlumniEditorial/1.0 (https://github.com/zghazaleh/mckinsey-alumni)";
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const params = (url, query) => url + "?" + new URLSearchParams({format:"json", ...query});
 async function request(url, binary = false) {
@@ -76,8 +76,9 @@ async function download() {
       const filename=asset.file.replaceAll(" ","_")+".json";
       if(filename.includes("/")||filename.includes("\\"))throw Error("Unsafe filename");
       if(known.has(asset.file)) { try { const saved=JSON.parse(await readFile(resolve(cache,filename),"utf8")); if(/^data:image\/(jpeg|png|webp|gif);base64,/.test(saved.data)) { results.push(known.get(asset.file)); continue; } } catch {} }
+      if(asset.provider!=="Wikimedia Commons")throw Error("Restore the checked-in copy or re-review the original source: "+asset.source);
       const info=await lookupFile(asset.file,asset.kind==="portrait"?500:250);
-      if(!/^(CC BY(?:-SA)?\s|CC0|Public domain|PD|OGL|Open Government)/i.test(info.license))throw Error("License needs manual review: "+info.license);
+      if(info.license!==asset.reuseBasis || info.restrictions.includes("insignia"))throw Error("Reuse terms need manual review: "+info.license);
       if(!["upload.wikimedia.org","thumb.wikimedia.org"].includes(new URL(info.url).hostname))throw Error("Invalid image host");
       const response=await request(info.url,true);
       const mime=response.headers.get("content-type")?.split(";")[0];

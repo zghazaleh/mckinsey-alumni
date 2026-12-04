@@ -8,7 +8,7 @@ async function search(query){
   u.search=new URLSearchParams({action:"query",generator:"search",gsrsearch:query,gsrnamespace:"6",gsrlimit:"4",prop:"imageinfo",iiprop:"url|mime|extmetadata",iiurlwidth:"360",format:"json",maxlag:"5"});
   for(let i=0;i<3;i++){
     try{
-      const r=await fetch(u,{headers:{"User-Agent":"McKinseyDiasporaEditorial/2.0 (https://github.com/zghazaleh/mckinsey-alumni)"},signal:AbortSignal.timeout(15000)});
+      const r=await fetch(u,{headers:{"User-Agent":"AlumniEditorial/2.0 (https://github.com/zghazaleh/mckinsey-alumni)"},signal:AbortSignal.timeout(15000)});
       if(!r.ok)throw Error("HTTP "+r.status);
       const j=await r.json();
       if(j.error)throw Error(j.error.code);

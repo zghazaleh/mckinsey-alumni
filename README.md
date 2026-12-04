@@ -1,4 +1,4 @@
-# The McKinsey Diaspora
+# Alumni
 
 An independent directory of former McKinsey employees working across entrepreneurship, business, government, academia, culture and social impact. Browse the arc or grid, search the full roster, and open a profile to see evidence and image credits.
 
@@ -28,4 +28,6 @@ To run the browser checks against the standalone file, serve `app/artifacts` on 
 - The unicorn deck includes founding roles with a documented historical billion-dollar milestone or inclusion in a named historical cohort. The source determines whether a figure is an estimate, acquisition price, stake purchase, or public-listing value. Values belong to the dated event and are not updated market prices.
 - [Image registry](app/src/editorial-media.json) links to each approved file, credits its creator, and records the reuse terms and identity or organization. The acquisition report records cache checksums. Cards use initials or text until approved artwork is available. Logos identify organizations. No endorsement is implied.
 
-Run `pnpm media:discover` from `app/` to collect new Wikimedia leads for manual review. `pnpm media:download` downloads only entries already in the approved registry. Record and review the source page, rights and local cache before publishing.
+The gallery includes images from Wikimedia Commons, original Creative Commons photo pages, and official press kits. Press-kit assets carry their original editorial-use conditions and are displayed without cropping. The registry records the source of those permissions.
+
+Run `pnpm media:discover` from `app/` to collect new Wikimedia leads for manual review. `pnpm media:download` checks the local cache and can retrieve approved Commons entries. For event photos and press assets, use the exact original item and its documented terms when refreshing the local copy.

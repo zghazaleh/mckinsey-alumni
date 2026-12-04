@@ -12,6 +12,7 @@ const ctx=await browser.newContext({viewport:{width:1440,height:900},reducedMoti
 const desktop=await ctx.newPage();
 desktop.on("pageerror",e=>errors.push(String(e)));
 await desktop.goto(url);
+assert.equal(await desktop.title(),"Alumni");
 const card=(page,name)=>page.getByRole("button",{name:"View profile: "+name,exact:true});
 const close=async page=>{await page.keyboard.press("Escape");await page.getByRole("dialog").waitFor({state:"hidden"});};
 const expectOpen=async(page,name)=>{
@@ -46,7 +47,13 @@ const expectOpen=async(page,name)=>{
 await card(desktop,"Tony Xu").click();
 await expectOpen(desktop,"Tony Xu");await desktop.screenshot({path:"artifacts/desktop-profile.png"});await desktop.getByRole("button",{name:"Close profile"}).click();await desktop.getByRole("dialog").waitFor({state:"hidden"});
 await card(desktop,"Tan Hooi Ling").click();
-await expectOpen(desktop,"Tan Hooi Ling");await close(desktop);
+await expectOpen(desktop,"Tan Hooi Ling");
+const tanPortrait=desktop.getByRole("dialog").getByAltText("Tan Hooi Ling");
+await tanPortrait.waitFor();
+await desktop.waitForFunction(() => document.querySelector('img[alt="Tan Hooi Ling"]')?.naturalWidth > 0);
+assert.match(await tanPortrait.getAttribute("src"),/^data:image\/jpeg;base64,/);
+assert.ok(await desktop.getByRole("dialog").getByRole("link",{name:"Stephen McCarthy / RISE via Sportsfile"}).isVisible());
+await close(desktop);
 const centered=card(desktop,"Tan Hooi Ling");
 const bounds=await centered.boundingBox();assert.ok(bounds);
 await desktop.mouse.move(bounds.x+bounds.width*.65,bounds.y+bounds.height*.5);
@@ -68,7 +75,7 @@ await desktop.getByRole("button",{name:"Grid view"}).click();
 const gridCard=desktop.getByRole("button",{name:/Tony Xu,/}).first();
 await gridCard.click();await expectOpen(desktop,"Tony Xu");await close(desktop);
 await desktop.screenshot({path:"artifacts/desktop-grid.png"});
-assert.ok(await desktop.getByText(new RegExp(`The McKinsey Diaspora · ${roster.length} alumni`)).isVisible());
+assert.ok(await desktop.getByText(new RegExp(`Alumni · ${roster.length} profiles`)).isVisible());
 const search=desktop.getByRole("searchbox");
 await search.fill("Fred Swaniker");
 await desktop.getByRole("button",{name:/Fred Swaniker, Co-founder/}).click();
@@ -88,6 +95,21 @@ await search.fill("Hiroki Takeuchi");
 await desktop.getByRole("button",{name:/Hiroki Takeuchi, Co-founder/}).click();
 await expectOpen(desktop,"Hiroki Takeuchi");
 assert.ok(await desktop.getByRole("dialog").getByText("Reported historical valuation").isVisible());
+await close(desktop);
+
+await search.fill("Felipe Navío");
+await desktop.getByRole("button",{name:/Felipe Navío,/}).click();
+await expectOpen(desktop,"Felipe Navío");
+const jobLogo=details.getByAltText("Job&Talent logo");
+await jobLogo.waitFor();
+assert.match(await jobLogo.getAttribute("src"),/^data:image\/png;base64,/);
+await close(desktop);
+await search.fill("Kara Sprague");
+await desktop.getByRole("button",{name:/Kara Sprague,/}).click();
+await expectOpen(desktop,"Kara Sprague");
+const hackerOneLogo=details.getByAltText("HackerOne logo");
+await hackerOneLogo.waitFor();
+assert.ok(await hackerOneLogo.evaluate(image=>image.clientWidth-parseFloat(getComputedStyle(image).paddingLeft)-parseFloat(getComputedStyle(image).paddingRight)>=75));
 await close(desktop);
 
 const mobileCtx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2,reducedMotion:"reduce"});

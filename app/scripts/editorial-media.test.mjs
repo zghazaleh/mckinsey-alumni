@@ -23,8 +23,15 @@ test("approved assets have source filenames, credits and reuse metadata",()=>{
   for(const a of [...Object.values(media.portraits),...Object.values(media.logos)]){
     assert.match(a.file,/\.(jpg|jpeg|png|svg|webp)$/i);
     assert.ok(!/[\\/]/.test(a.file));
-    assert.match(a.source, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
-    assert.ok(a.identity && a.reuseBasis && !a.restrictions?.includes("insignia"));
+    assert.equal(new URL(a.source).protocol, "https:");
+    assert.equal(new URL(a.rightsSource).protocol, "https:");
+    assert.ok(a.identity && a.identityEvidence && a.reuseBasis && !a.restrictions?.includes("insignia"));
+    if (a.provider === "Wikimedia Commons") assert.match(a.source, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    else if (a.provider === "Flickr") assert.match(a.source, /^https:\/\/www\.flickr\.com\/photos\//);
+    else {
+      assert.equal(a.provider, "Official media kit");
+      assert.ok(a.licenseUrl && a.uncropped);
+    }
     if(a.license.startsWith("CC "))assert.match(a.licenseUrl,/^https:\/\/creativecommons\.org\/licenses\//);
   }
 });
