@@ -31,6 +31,13 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04"
     },
+    "5": {
+      "file": "Naheed Nenshi cropped.jpg",
+      "credit": "5of7; crop by Bdell555",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed": "2026-12-04"
+    },
     "6": {
       "file": "Sylvia Mathews Burwell official portrait.jpg",
       "credit": "US Department of Health and Human Services",
@@ -41,6 +48,20 @@
       "file": "Senator Dave McCormick, 119th Congress portrait.jpg",
       "credit": "U.S. Senate Photography Service",
       "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
+    "8": {
+      "file": "Greg Hunt.jpg",
+      "credit": "Commonwealth of Australia",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "9": {
+      "file": "Parit Wacharasindhu-2023-12-10.png",
+      "credit": "KrebsLovesFiesh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "reviewed": "2026-12-04"
     },
     "10": {
@@ -57,11 +78,39 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed": "2026-12-04"
     },
+    "12": {
+      "file": "Corrado Passera - Festival dell'Economia 2012.JPG",
+      "credit": "Niccolò Caranti",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
     "13": {
       "file": "Hoekstra EC Portrait 2024.jpg",
       "credit": "European Commission Audiovisual Service; © European Union, 2024",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "14": {
+      "file": "JayantSinha.JPG",
+      "credit": "Ranveer.katyal",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "15": {
+      "file": "Dominic Barton.jpg",
+      "credit": "World Economic Forum / Oh Jaehyuk",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "16": {
+      "file": "IsobelColeman.jpg",
+      "credit": "Colourwonderful",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "reviewed": "2026-12-04"
     },
     "17": {
@@ -78,11 +127,102 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "reviewed": "2026-12-04"
     },
+    "19": {
+      "file": "Jorgen Knudstorp.JPG",
+      "credit": "Hidden Isomorph",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "22": {
+      "file": "Sarah Friar MoneyConf 2018.jpg",
+      "credit": "MoneyConf",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "23": {
+      "file": "Joey Wat profile 2019.png",
+      "credit": "Yum China",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "25": {
+      "file": "W. James McNerney, Jr State Department Global Business Conference 2012 cropped.jpg",
+      "credit": "Medill DC; derivative work by January",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "26": {
+      "file": "2017-03-08 DHL Vorstand Frank Appel by Olaf Kosinsky-9.jpg",
+      "credit": "Olaf Kosinsky",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "27": {
+      "file": "Global Investment Game Changers Summit I 2018 (44788377434).jpg",
+      "credit": "UNCTAD",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "28": {
+      "file": "Helmut Panke.jpg",
+      "credit": "Oliver Nanzig",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "30": {
+      "file": "Lou Gerstner IBM CEO 1995.jpg",
+      "credit": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "31": {
+      "file": "Hubert Joly headshot.jpg",
+      "credit": "Best Buy Co., Inc.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
     "35": {
       "file": "Jane Fraser, President of Citigroup at Singapore FinTech Festival.jpg",
       "credit": "Eesan1969",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "39": {
+      "file": "Official portrait of Lord Turner of Ecchinswell crop 2.jpg",
+      "credit": "Roger Harris",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "40": {
+      "file": "Wuffli III.JPG",
+      "credit": "International Students’ Committee",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "41": {
+      "file": "Tidjane Thiam, 2015, London (cropped).jpg",
+      "credit": "Financial Times",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "42": {
+      "file": "Mario Greco (born 1959) at World Economic Forum Davos 2021.png",
+      "credit": "World Economic Forum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "reviewed": "2026-12-04"
     },
     "45": {
@@ -106,9 +246,23 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "reviewed": "2026-12-04"
     },
+    "53": {
+      "file": "Imransimon (cropped).jpg",
+      "credit": "creativeconomy",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
     "54": {
       "file": "TomokoNambaJI1.jpg",
       "credit": "Joi Ito",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "57": {
+      "file": "Bill Drayton (cropped).jpg",
+      "credit": "Joi",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "reviewed": "2026-12-04"
@@ -118,6 +272,13 @@
       "credit": "Kyle Cassidy",
       "license": "CC BY 2.5",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+      "reviewed": "2026-12-04"
+    },
+    "60": {
+      "file": "Brett Wigdortz.jpg",
+      "credit": "Teach First",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "reviewed": "2026-12-04"
     },
     "61": {
@@ -152,6 +313,20 @@
       "file": "Josh Singer in 2018.jpg",
       "credit": "NASA / Aubrey Gemignani",
       "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
+    "66": {
+      "file": "Jason Wright Washington Commanders Reveal (51857915672) (cropped).jpg",
+      "credit": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "96": {
+      "file": "Cyrus Massoumi.jpg",
+      "credit": "Cyrus Massoumi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "reviewed": "2026-12-04"
     }
   },
@@ -240,6 +415,182 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "reviewed": "2026-12-04"
+    },
+    "Alphabet": {
+      "file": "Alphabet Inc Logo 2015.svg",
+      "credit": "Alphabet Inc.",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "LEGO": {
+      "file": "LEGO logo.svg",
+      "credit": "The Lego Group",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Amgen": {
+      "file": "Amgen.svg",
+      "credit": "King of Hearts (Commons uploader)",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "OpenAI": {
+      "file": "OpenAI logo 2025 (wordmark).svg",
+      "credit": "OpenAI",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Deutsche Post DHL": {
+      "file": "DHL Group 06.2023.svg",
+      "credit": "DHL Group",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "BMW": {
+      "file": "Logo BMW Group 2021.svg",
+      "credit": "BMW Group",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Google Cloud": {
+      "file": "Google Cloud logo.svg",
+      "credit": "Google",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "IBM": {
+      "file": "IBM logo.svg",
+      "credit": "Paul Rand / IBM",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Best Buy": {
+      "file": "Best Buy logo 2018.svg",
+      "credit": "Best Buy",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Rolls-Royce": {
+      "file": "Rolls royce holdings logo.svg",
+      "credit": "Author unspecified; see source file",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Standard Chartered": {
+      "file": "Standard Chartered (2021).svg",
+      "credit": "Standard Chartered",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Credit Suisse": {
+      "file": "Credit Suisse Logo 2022.svg",
+      "credit": "Credit Suisse Group AG",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Zurich Insurance": {
+      "file": "Zurich Insurance Group logo.svg",
+      "credit": "Zurich",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "HSBC": {
+      "file": "HSBC logo (2018).svg",
+      "credit": "HSBC",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "NatWest": {
+      "file": "Natwest 2014 logo.svg",
+      "credit": "National Westminster Bank plc",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Sequoia Capital": {
+      "file": "Sequoia Capital logo.svg",
+      "credit": "Sequoia Capital",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "DeNA": {
+      "file": "DeNA Co logo.svg",
+      "credit": "DeNA Co., Ltd.",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Clinton Foundation": {
+      "file": "Clinton Foundation 10313.jpg",
+      "credit": "Clinton Foundation",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Washington Commanders": {
+      "file": "Washington Commanders logo.svg",
+      "credit": "Washington Commanders",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "FanDuel": {
+      "file": "Fanduel logo.svg",
+      "credit": "FanDuel",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Oscar Health": {
+      "file": "Oscar Health logo.svg",
+      "credit": "Oscar Health",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Lazada": {
+      "file": "Lazada (2019).svg",
+      "credit": "Laz Group",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Cabify": {
+      "file": "Cabify logo.svg",
+      "credit": "Cabify España S.L.U.",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Delivery Hero": {
+      "file": "Delivery Hero Logo.svg",
+      "credit": "Delivery Hero",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Scalable Capital": {
+      "file": "Scalable Capital Logo 2024.svg",
+      "credit": "Author unspecified; see source file",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Bending Spoons": {
+      "file": "Bending Spoons Logo Icon.png",
+      "credit": "Bending Spoons S.p.A.",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Mercy Corps": {
+      "file": "MC New Logo Horizontal PMS 186 PC 10-15.jpg",
+      "credit": "Kanderson78",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "Cars24": {
+      "file": "Cars24logo.png",
+      "credit": "Cars24 logo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "UBS": {
+      "file": "UBS Logo.png",
+      "credit": "UBS",
+      "license": "Public domain (per Commons, copyright expired in EU); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
     }
   },
   "roster": [
@@ -294,7 +645,7 @@
       "organization": "Mayor of Calgary",
       "portraitQuery": "Naheed Nenshi",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -321,7 +672,7 @@
       "organization": "Health Minister, Australia",
       "portraitQuery": "Greg Hunt",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -330,7 +681,7 @@
       "organization": "MP, Thailand",
       "portraitQuery": "Parit Wacharasindhu",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -357,7 +708,7 @@
       "organization": "Minister, Italy",
       "portraitQuery": "Corrado Passera",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -375,7 +726,7 @@
       "organization": "Minister, India",
       "portraitQuery": "Jayant Sinha",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -384,7 +735,7 @@
       "organization": "Ambassador to China",
       "portraitQuery": "Dominic Barton",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -393,7 +744,7 @@
       "organization": "US Ambassador, UN",
       "portraitQuery": "Isobel Coleman",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -403,7 +754,7 @@
       "portraitQuery": "Sundar Pichai",
       "logoQuery": "Alphabet Inc.",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 18,
@@ -420,8 +771,8 @@
       "organization": "LEGO",
       "portraitQuery": "Jørgen Vig Knudstorp",
       "logoQuery": "The Lego Group",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 20,
@@ -439,7 +790,7 @@
       "portraitQuery": "Kevin Sharer",
       "logoQuery": "Amgen",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 22,
@@ -447,8 +798,8 @@
       "organization": "OpenAI",
       "portraitQuery": "Sarah Friar",
       "logoQuery": "OpenAI",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 23,
@@ -456,7 +807,7 @@
       "organization": "Yum China",
       "portraitQuery": "Joey Wat",
       "logoQuery": "Yum China",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -474,7 +825,7 @@
       "organization": "Boeing",
       "portraitQuery": "James McNerney",
       "logoQuery": "Boeing",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -483,8 +834,8 @@
       "organization": "Deutsche Post DHL",
       "portraitQuery": "Frank Appel",
       "logoQuery": "DHL Group",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 27,
@@ -492,7 +843,7 @@
       "organization": "Novartis",
       "portraitQuery": "Vas Narasimhan",
       "logoQuery": "Novartis",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -501,8 +852,8 @@
       "organization": "BMW",
       "portraitQuery": "Helmut Panke",
       "logoQuery": "BMW",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 29,
@@ -511,7 +862,7 @@
       "portraitQuery": "Thomas Kurian",
       "logoQuery": "Google Cloud",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 30,
@@ -519,8 +870,8 @@
       "organization": "IBM",
       "portraitQuery": "Lou Gerstner",
       "logoQuery": "IBM",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 31,
@@ -528,8 +879,8 @@
       "organization": "Best Buy",
       "portraitQuery": "Hubert Joly",
       "logoQuery": "Best Buy",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 32,
@@ -538,7 +889,7 @@
       "portraitQuery": "Ian Davis",
       "logoQuery": "Rolls-Royce Holdings",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 33,
@@ -592,7 +943,7 @@
       "portraitQuery": "Peter Sands",
       "logoQuery": "Standard Chartered",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 39,
@@ -600,7 +951,7 @@
       "organization": "UK Financial Services Authority",
       "portraitQuery": "Adair Turner",
       "logoQuery": "Financial Services Authority",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -609,8 +960,8 @@
       "organization": "UBS",
       "portraitQuery": "Peter Wuffli",
       "logoQuery": "UBS",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 41,
@@ -618,8 +969,8 @@
       "organization": "Credit Suisse",
       "portraitQuery": "Tidjane Thiam",
       "logoQuery": "Credit Suisse",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 42,
@@ -627,8 +978,8 @@
       "organization": "Zurich Insurance",
       "portraitQuery": "Mario Greco",
       "logoQuery": "Zurich Insurance",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 43,
@@ -637,7 +988,7 @@
       "portraitQuery": "Stephen Green",
       "logoQuery": "HSBC",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 44,
@@ -646,7 +997,7 @@
       "portraitQuery": "Howard Davies",
       "logoQuery": "NatWest",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 45,
@@ -655,7 +1006,7 @@
       "portraitQuery": "Roelof Botha",
       "logoQuery": "Sequoia Capital",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 46,
@@ -726,7 +1077,7 @@
       "organization": "The Business of Fashion",
       "portraitQuery": "Imran Amed",
       "logoQuery": "The Business of Fashion",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -736,7 +1087,7 @@
       "portraitQuery": "Tomoko Namba",
       "logoQuery": "DeNA",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 55,
@@ -762,7 +1113,7 @@
       "organization": "Ashoka",
       "portraitQuery": "Bill Drayton",
       "logoQuery": "Ashoka",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -772,7 +1123,7 @@
       "portraitQuery": "Tjada D'Oyen McKenna",
       "logoQuery": "Mercy Corps",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 59,
@@ -781,7 +1132,7 @@
       "portraitQuery": "Chelsea Clinton",
       "logoQuery": "Clinton Foundation",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 60,
@@ -789,7 +1140,7 @@
       "organization": "Teach First",
       "portraitQuery": "Brett Wigdortz",
       "logoQuery": "Teach First",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -843,8 +1194,8 @@
       "organization": "Washington Commanders",
       "portraitQuery": "Jason Wright",
       "logoQuery": "Washington Commanders",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 67,
@@ -943,7 +1294,7 @@
       "portraitQuery": "Nigel Eccles",
       "logoQuery": "FanDuel",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 78,
@@ -1024,7 +1375,7 @@
       "portraitQuery": "Mario Schlosser",
       "logoQuery": "Oscar Health",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 87,
@@ -1113,7 +1464,7 @@
       "organization": "Zocdoc",
       "portraitQuery": "Cyrus Massoumi",
       "logoQuery": "Zocdoc",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -1177,7 +1528,7 @@
       "portraitQuery": "Vikram Chopra",
       "logoQuery": "Cars24",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 104,
@@ -1204,7 +1555,7 @@
       "portraitQuery": "Max Bittner",
       "logoQuery": "Lazada",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 107,
@@ -1375,7 +1726,7 @@
       "portraitQuery": "Adeyemi Ajao",
       "logoQuery": "Cabify",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 126,
@@ -1384,7 +1735,7 @@
       "portraitQuery": "Nikita Fahrenholz",
       "logoQuery": "Delivery Hero",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 127,
@@ -1519,7 +1870,7 @@
       "portraitQuery": "Mato Peric",
       "logoQuery": "Scalable Capital",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 142,
@@ -1555,7 +1906,7 @@
       "portraitQuery": "Luca Ferrari",
       "logoQuery": "Bending Spoons",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 146,
@@ -1592,6 +1943,28 @@
       "logoQuery": "Jumia",
       "portraitStatus": "pending",
       "logoStatus": "source-reviewed"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "id": 138,
+      "kind": "portrait",
+      "reason": "Wrong person: Wikidata resolves to Georgian chess player rather than Raisin founder."
+    },
+    {
+      "id": 135,
+      "kind": "logo",
+      "reason": "Wrong organization: Wikidata resolves to animatronic dinosaur rather than fintech company."
+    },
+    {
+      "id": 39,
+      "kind": "logo",
+      "reason": "FCA logo is not the historical FSA logo."
+    },
+    {
+      "id": 49,
+      "kind": "logo",
+      "reason": "Viva Engage is a successor brand rather than the historical Yammer logo."
     }
   ]
 }
