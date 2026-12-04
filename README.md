@@ -5,12 +5,15 @@ An interactive gallery of 150 McKinsey alumni: 91 unicorn founders, heads of gov
 ## Run it
 
 ```bash
+cd app
 pnpm install
 pnpm dev        # local development
-pnpm build      # production build in dist/
+pnpm build      # production build in app/dist/
 ```
 
-`docs/index.html` is a prebuilt single-file version of the page. Open it directly in a browser, or point GitHub Pages at the `docs/` folder.
+`index.html` at the repository root is a prebuilt single-file version of the page, so GitHub Pages works from the root of `main`. `docs/index.html` is the same file, for Pages set to the `/docs` folder. The React source lives in `app/`.
+
+Live: https://zghazaleh.github.io/mckinsey-alumni/
 
 ## Earlier versions
 
@@ -18,11 +21,11 @@ pnpm build      # production build in dist/
 
 ## Stack
 
-React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion. The arc carousel is written for this project in `src/App.tsx`.
+React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion. The arc carousel is written for this project in `app/src/App.tsx`.
 
 ## Data
 
-`src/people.json` holds the 150 entries.
+`app/src/people.json` holds the 150 entries.
 
 - Founders, their offices and their years come from McKinsey's 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since.
 - Other entries were checked in December 2026 against Wikipedia biographies and press profiles. Some exit years are estimates, so the page shows only the decade.
