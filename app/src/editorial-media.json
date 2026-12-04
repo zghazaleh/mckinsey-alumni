@@ -176,6 +176,12 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "reviewed": "2026-12-04"
     },
+    "29": {
+      "file": "Thomas Kurian Google Cloud CEO 2022.jpg",
+      "credit": "Eric Dietrich / U.S. Air Force",
+      "license": "Public domain",
+      "reviewed": "2026-12-04"
+    },
     "30": {
       "file": "Lou Gerstner IBM CEO 1995.jpg",
       "credit": "Kenneth C. Zirkel",
@@ -190,11 +196,46 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "reviewed": "2026-12-04"
     },
+    "33": {
+      "file": "Greg Case Headshot July 2023 v1.jpg",
+      "credit": "Sandy Rosencrans",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "34": {
+      "file": "Vittorio Colao.jpg",
+      "credit": "Niccolò Caranti",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
     "35": {
       "file": "Jane Fraser SFF 2020.jpg",
       "credit": "Eesan1969",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "36": {
+      "file": "JamesPGorman2016.jpg",
+      "credit": "World Economic Forum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "37": {
+      "file": "Oliver Bäte speaking at the 2025 Allianz AGM.jpg",
+      "credit": "MsBlix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "38": {
+      "file": "Peter Sands - World Economic Forum on East Asia 2009.jpg",
+      "credit": "World Economic Forum / Oh Jaehyuk",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "reviewed": "2026-12-04"
     },
     "39": {
@@ -223,6 +264,20 @@
       "credit": "World Economic Forum",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "43": {
+      "file": "Official portrait of Lord Green of Hurstpierpoint crop 2.jpg",
+      "credit": "Chris McAndrew",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "44": {
+      "file": "Howard Davies at the World Economic Forum Summit on the Global Agenda 2008.jpg",
+      "credit": "World Economic Forum on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "reviewed": "2026-12-04"
     },
     "45": {
@@ -265,6 +320,13 @@
       "credit": "Joi",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "58": {
+      "file": "Tjada McKenna at Sustainable Development Impact Summit 2021.png",
+      "credit": "World Economic Forum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
       "reviewed": "2026-12-04"
     },
     "59": {
@@ -322,11 +384,53 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "reviewed": "2026-12-04"
     },
+    "72": {
+      "file": "2021 - Startup University SM7 6872 (51654694323).jpg",
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "73": {
+      "file": "RizwanKoita.jpg",
+      "credit": "CitiusTech",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "84": {
+      "file": "TechCrunch Disrupt San Francisco 2018 - day 1 (43786006294).jpg",
+      "credit": "TechCrunch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
     "96": {
       "file": "Cyrus Massoumi.jpg",
       "credit": "Cyrus Massoumi",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "108": {
+      "file": "Ananth-Narayanan.jpg",
+      "credit": "Narayanan, Ananth",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "128": {
+      "file": "2021 - MoneyConf HM1 3296 (51654176703).jpg",
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "reviewed": "2026-12-04"
+    },
+    "148": {
+      "file": "Web Summit 2017 - Growth Summit SM0 9707 (24398052128).jpg",
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
       "reviewed": "2026-12-04"
     }
   },
@@ -591,6 +695,162 @@
       "credit": "UBS",
       "license": "Public domain (per Commons, copyright expired in EU); trademark restrictions may apply",
       "reviewed": "2026-12-04"
+    },
+    "Dior": {
+      "file": "Dior Logo 2022.svg",
+      "credit": "Christian Dior SE",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Aon": {
+      "file": "Aon Corporation logo.svg",
+      "credit": "Grmike / Aon",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "InMobi and Glance": {
+      "file": "InMobi logo.svg",
+      "credit": "InMobi",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Yammer": {
+      "file": "Yammer logo.svg",
+      "credit": "Yammer",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "The Business of Fashion": {
+      "file": "Business of Fashion logo.svg",
+      "credit": "The Business of Fashion",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "CitiusTech": {
+      "file": "CitiusTech.JPG",
+      "credit": "Webmaster CitiusTech",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Fieldglass": {
+      "file": "Fieldglass Logo.jpg",
+      "credit": "Fieldglass, Inc.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "Gympass": {
+      "file": "Logo de Gympass.svg",
+      "credit": "Gympass",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed": "2026-12-04"
+    },
+    "K Health and Vroom": {
+      "file": "K Health logo.svg",
+      "credit": "K Health",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Match.com": {
+      "file": "Match logo.png",
+      "credit": "Match.com",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "SquareTrade": {
+      "file": "SquareTrade logo with whitespace 2021.png",
+      "credit": "SquareTrade",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Verkada": {
+      "file": "Verkada logo.png",
+      "credit": "Seakittea",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "Zocdoc": {
+      "file": "ZocDoc logo.png",
+      "credit": "ZocDoc, Inc.",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Zymergen": {
+      "file": "Zymergen logo.png",
+      "credit": "Zymergen",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Darwinbox": {
+      "file": "Darwinbox Logo.jpg",
+      "credit": "Darwinbox",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "reviewed": "2026-12-04"
+    },
+    "PharmEasy": {
+      "file": "PharmEasy logo.png",
+      "credit": "PharmEasy",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Rebel Foods": {
+      "file": "Rebel logo.svg",
+      "credit": "Rebel Foods",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Rivigo": {
+      "file": "Rivigo Logo.png",
+      "credit": "Nirmit Arora",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "Tata 1mg": {
+      "file": "TATA 1mg Logo.svg",
+      "credit": "TATA 1mg",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Kavak": {
+      "file": "Logo de Kavak.svg",
+      "credit": "Kavak",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Merama": {
+      "file": "Logo de Merama.svg",
+      "credit": "Merama",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "GoCardless": {
+      "file": "GoCardless-Logo.svg",
+      "credit": "GoCardless design",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "InnovaFeed": {
+      "file": "Innovafeed logo.png",
+      "credit": "ARSSW1993",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Qonto": {
+      "file": "Logo Qonto 2022.jpg",
+      "credit": "Qonto",
+      "license": "Public domain (per Commons); trademark restrictions may apply",
+      "reviewed": "2026-12-04"
+    },
+    "Younited": {
+      "file": "Younited logo.svg",
+      "credit": "Younited SA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "reviewed": "2026-12-04"
     }
   },
   "roster": [
@@ -817,7 +1077,7 @@
       "portraitQuery": "Delphine Arnault",
       "logoQuery": "Christian Dior",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 25,
@@ -861,7 +1121,7 @@
       "organization": "Google Cloud",
       "portraitQuery": "Thomas Kurian",
       "logoQuery": "Google Cloud",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -897,8 +1157,8 @@
       "organization": "Aon",
       "portraitQuery": "Greg Case",
       "logoQuery": "Aon",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 34,
@@ -906,7 +1166,7 @@
       "organization": "Vodafone",
       "portraitQuery": "Vittorio Colao",
       "logoQuery": "Vodafone",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -924,7 +1184,7 @@
       "organization": "Morgan Stanley",
       "portraitQuery": "James Gorman",
       "logoQuery": "Morgan Stanley",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -933,7 +1193,7 @@
       "organization": "Allianz",
       "portraitQuery": "Oliver Bäte",
       "logoQuery": "Allianz",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -942,7 +1202,7 @@
       "organization": "Standard Chartered",
       "portraitQuery": "Peter Sands",
       "logoQuery": "Standard Chartered",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -987,7 +1247,7 @@
       "organization": "HSBC",
       "portraitQuery": "Stephen Green",
       "logoQuery": "HSBC",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -996,7 +1256,7 @@
       "organization": "NatWest",
       "portraitQuery": "Howard Davies",
       "logoQuery": "NatWest",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -1033,7 +1293,7 @@
       "portraitQuery": "Naveen Tewari",
       "logoQuery": "InMobi",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 49,
@@ -1042,7 +1302,7 @@
       "portraitQuery": "David Sacks",
       "logoQuery": "Yammer",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 50,
@@ -1078,7 +1338,7 @@
       "portraitQuery": "Imran Amed",
       "logoQuery": "The Business of Fashion",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 54,
@@ -1122,7 +1382,7 @@
       "organization": "Mercy Corps",
       "portraitQuery": "Tjada D'Oyen McKenna",
       "logoQuery": "Mercy Corps",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -1248,7 +1508,7 @@
       "organization": "Cedar",
       "portraitQuery": "Florian Otto",
       "logoQuery": "Cedar (company)",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -1257,8 +1517,8 @@
       "organization": "CitiusTech",
       "portraitQuery": "Rizwan Koita",
       "logoQuery": "CitiusTech",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 74,
@@ -1303,7 +1563,7 @@
       "portraitQuery": "Jai Shekhawat",
       "logoQuery": "Fieldglass",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 79,
@@ -1312,7 +1572,7 @@
       "portraitQuery": "Cesar Carvalho",
       "logoQuery": "Gympass",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 80,
@@ -1330,7 +1590,7 @@
       "portraitQuery": "Allon Bloch",
       "logoQuery": "K Health",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 82,
@@ -1356,7 +1616,7 @@
       "organization": "Lyra Health",
       "portraitQuery": "Bob Kocher",
       "logoQuery": "Lyra Health",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -1366,7 +1626,7 @@
       "portraitQuery": "Simon Glinsky",
       "logoQuery": "Match.com",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 86,
@@ -1402,7 +1662,7 @@
       "portraitQuery": "Steve Abernethy",
       "logoQuery": "SquareTrade",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 90,
@@ -1411,7 +1671,7 @@
       "portraitQuery": "Ahmed Khaishgi",
       "logoQuery": "SquareTrade",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 91,
@@ -1420,7 +1680,7 @@
       "portraitQuery": "Hans Robertson",
       "logoQuery": "Verkada",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 92,
@@ -1456,7 +1716,7 @@
       "portraitQuery": "Oliver Kharraz",
       "logoQuery": "Zocdoc",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 96,
@@ -1465,7 +1725,7 @@
       "portraitQuery": "Cyrus Massoumi",
       "logoQuery": "Zocdoc",
       "portraitStatus": "source-reviewed",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 97,
@@ -1474,7 +1734,7 @@
       "portraitQuery": "Joshua Hoffman",
       "logoQuery": "Zymergen",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 98,
@@ -1537,7 +1797,7 @@
       "portraitQuery": "Rohit Chennamaneni",
       "logoQuery": "Darwinbox",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 105,
@@ -1572,7 +1832,7 @@
       "organization": "Mensa Brands",
       "portraitQuery": "Ananth Narayanan",
       "logoQuery": "Mensa Brands",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "pending"
     },
     {
@@ -1600,7 +1860,7 @@
       "portraitQuery": "Dhaval Shah",
       "logoQuery": "PharmEasy",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 112,
@@ -1609,7 +1869,7 @@
       "portraitQuery": "Jaydeep Barman",
       "logoQuery": "Rebel Foods",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 113,
@@ -1618,7 +1878,7 @@
       "portraitQuery": "Deepak Garg",
       "logoQuery": "Rivigo",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 114,
@@ -1627,7 +1887,7 @@
       "portraitQuery": "Gazal Kalra",
       "logoQuery": "Rivigo",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 115,
@@ -1636,7 +1896,7 @@
       "portraitQuery": "Prashant Tandon",
       "logoQuery": "Tata 1mg",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 116,
@@ -1681,7 +1941,7 @@
       "portraitQuery": "Carlos García",
       "logoQuery": "Kavak",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 121,
@@ -1690,7 +1950,7 @@
       "portraitQuery": "Loreanne García",
       "logoQuery": "Kavak",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 122,
@@ -1699,7 +1959,7 @@
       "portraitQuery": "Renato Andrade",
       "logoQuery": "Merama",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 123,
@@ -1708,7 +1968,7 @@
       "portraitQuery": "Guilherme Nosralla",
       "logoQuery": "Merama",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 124,
@@ -1744,7 +2004,7 @@
       "portraitQuery": "Matt Robinson",
       "logoQuery": "GoCardless",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 128,
@@ -1752,8 +2012,8 @@
       "organization": "GoCardless",
       "portraitQuery": "Hiroki Takeuchi",
       "logoQuery": "GoCardless",
-      "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "portraitStatus": "source-reviewed",
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 129,
@@ -1771,7 +2031,7 @@
       "portraitQuery": "Aude Guo",
       "logoQuery": "InnovaFeed",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 131,
@@ -1780,7 +2040,7 @@
       "portraitQuery": "Clément Ray",
       "logoQuery": "InnovaFeed",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 132,
@@ -1825,7 +2085,7 @@
       "portraitQuery": "Alexandre Prot",
       "logoQuery": "Qonto",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 137,
@@ -1897,7 +2157,7 @@
       "portraitQuery": "Geoffroy Guigou",
       "logoQuery": "Younited",
       "portraitStatus": "pending",
-      "logoStatus": "pending"
+      "logoStatus": "source-reviewed"
     },
     {
       "id": 145,
@@ -1932,7 +2192,7 @@
       "organization": "Jumia",
       "portraitQuery": "Jeremy Hodara",
       "logoQuery": "Jumia",
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "source-reviewed"
     },
     {
@@ -1960,11 +2220,6 @@
       "id": 39,
       "kind": "logo",
       "reason": "FCA logo is not the historical FSA logo."
-    },
-    {
-      "id": 49,
-      "kind": "logo",
-      "reason": "Viva Engage is a successor brand rather than the historical Yammer logo."
     }
   ]
 }
