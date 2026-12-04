@@ -59,3 +59,51 @@
 .alumni-name { font-size: clamp(13px, 8.5cqw, 28px); text-wrap: balance; overflow-wrap: anywhere; }
 .alumni-organization { gap: 2cqw; font-size: clamp(9px, 4.5cqw, 15px); }
 .alumni-logo { height: 8.5cqw; max-width: 32cqw; padding: 1cqw 1.5cqw; }
+
+/* Keep the transformed arc cards in their own stacking context. The profile
+   portal is a separate viewport layer, never a sibling in the carousel. */
+.alumni-gallery { isolation: isolate; }
+.alumni-profile-backdrop {
+  position: fixed; inset: 0; z-index: 1000;
+  background: rgba(0,0,0,.75); backdrop-filter: blur(5px);
+}
+.alumni-profile-dialog {
+  position: fixed; z-index: 1001; left: 50%; top: 50%;
+  transform: translate(-50%,-50%);
+  width: min(760px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  border: 1px solid rgba(255,255,255,.15);
+  border-radius: 24px; background: #141414;
+  color: hsl(var(--foreground)); box-shadow: 0 24px 100px rgba(0,0,0,.6);
+  overflow: hidden; outline: none;
+}
+.alumni-profile-scroll {
+  max-height: calc(100dvh - 34px); overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+.alumni-profile-layout { display: grid; grid-template-columns: minmax(0, 255px) minmax(0, 1fr); gap: 24px; padding: 20px; }
+.alumni-profile-photo {
+  position: relative; overflow: hidden; border-radius: 15px;
+  aspect-ratio: 3/4; align-self: start;
+  display: flex; align-items: center; justify-content: center;
+}
+.alumni-profile-initials { font-size: 80px; color: rgba(255,255,255,.3); font-weight: 600; }
+.alumni-profile-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #191919; }
+.alumni-profile-copy { min-width: 0; padding: 13px 10px 10px 0; overflow-wrap: anywhere; }
+.alumni-profile-copy header { padding-right: 36px; }
+.alumni-profile-close {
+  position: absolute; z-index: 2; top: 12px; right: 12px;
+  width: 42px; height: 42px; display: grid; place-items: center;
+  color: white; background: #252525; border: 1px solid #505050;
+  border-radius: 50%; cursor: pointer;
+}
+.alumni-profile-close:hover { background: #424242; }
+.alumni-profile-close:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+@media (max-width: 600px) {
+  .alumni-profile-dialog { width: calc(100vw - 24px); max-height: calc(100dvh - 24px); border-radius: 20px; }
+  .alumni-profile-scroll { max-height: calc(100dvh - 26px); }
+  .alumni-profile-layout { grid-template-columns: minmax(0,1fr); padding: 14px; gap: 14px; }
+  .alumni-profile-photo { width: 100%; aspect-ratio: auto; height: clamp(130px, 28dvh, 240px); }
+  .alumni-profile-copy { padding: 0 4px 8px; }
+  .alumni-profile-copy header { padding-right: 0; }
+}

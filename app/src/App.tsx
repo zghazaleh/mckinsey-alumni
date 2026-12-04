@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, LayoutGrid, Search, GalleryHorizontal } from "lucide-react";
+import { ChevronLeft, ChevronRight, LayoutGrid, Search, GalleryHorizontal, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
-import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "@/components/ui/sheet";
+import * as ProfileDialog from "@radix-ui/react-dialog";
 import raw from "./people.json";
 
 type Person = {
@@ -288,11 +288,15 @@ export default function App() {
   }, [lens, q]);
 
   const person = sel === null ? null : PEOPLE.find((p) => p.id === sel) ?? null;
-  const open = useCallback((p: Person) => setSel(p.id), []);
+  const returnFocus = useRef<HTMLElement | null>(null);
+  const open = useCallback((p: Person) => {
+    returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    setSel(p.id);
+  }, []);
 
   return (
     <>
-      <div className={`flex flex-col ${mode === "arc" ? "h-full min-h-[640px] overflow-hidden" : "min-h-full"}`}>
+      <div className={`alumni-gallery isolate flex flex-col ${mode === "arc" ? "h-full min-h-[640px] overflow-hidden" : "min-h-full"}`}>
         <header className="mx-auto w-full max-w-[1448px] px-5 pt-5 md:px-8 md:pt-8">
           <div className="rise flex items-start justify-between gap-4">
             <h1 className="font-display text-[clamp(1.75rem,4vw,2.75rem)] font-medium leading-[1.08]" style={{ textWrap: "balance" }}>
@@ -338,20 +342,32 @@ export default function App() {
         )}
       </div>
 
-      <Sheet open={!!person} onOpenChange={(o) => { if (!o) setSel(null); }}>
-        <SheetContent side={desktop ? "right" : "bottom"} className={`overflow-y-auto border-0 p-0 ${desktop ? "w-[440px] sm:max-w-[440px]" : "max-h-[88%] rounded-t-2xl"}`}>
-          {person && (
-            <div>
-              <div className="relative h-56 w-full overflow-hidden" style={face(person)}>
-                {portrait(person) && <EditorialImage key={person.n} asset={portrait(person)!} alt={person.n} width={500} className="absolute inset-0 h-full w-full object-cover object-[center_20%]" />}
-              </div>
-              <div className="-mt-10 bg-gradient-to-b from-transparent to-[hsl(var(--popover))] px-5 pb-6 pt-10 sm:px-6" style={{ backgroundSize: "100% 40px", backgroundRepeat: "no-repeat" }}>
-                <SheetHeader className="space-y-1 text-left">
-                  <p className="flag text-3xl leading-none" aria-hidden>{flag(person.c)}</p>
-                  <SheetTitle className="font-display pt-2 text-[32px] font-medium leading-[1.02]">{person.n}</SheetTitle>
-                  <SheetDescription className="text-[15px] text-foreground">{person.role}</SheetDescription>
-                  {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
-                </SheetHeader>
+      <ProfileDialog.Root open={!!person} onOpenChange={(o) => { if (!o) setSel(null); }}>
+        <ProfileDialog.Portal>
+          <ProfileDialog.Overlay className="alumni-profile-backdrop" />
+          <ProfileDialog.Content className="alumni-profile-dialog" onCloseAutoFocus={(e) => {
+            e.preventDefault();
+            const target = returnFocus.current;
+            if (target?.isConnected && target !== document.body) target.focus({ preventScroll: true });
+            else document.querySelector<HTMLElement>('button[data-i][tabindex="0"]')?.focus({ preventScroll: true });
+          }}>
+            <ProfileDialog.Close aria-label="Close profile" className="alumni-profile-close">
+              <X className="h-5 w-5" aria-hidden="true" />
+            </ProfileDialog.Close>
+            {person && (
+              <div key={person.id} className="alumni-profile-scroll">
+                <div className="alumni-profile-layout">
+                  <div className="alumni-profile-photo" style={face(person)}>
+                    <div className="alumni-profile-initials" aria-hidden="true">{person.n.split(/\s+/).slice(0,2).map(x=>x[0]).join("")}</div>
+                    {portrait(person) && <EditorialImage key={person.n} asset={portrait(person)!} alt={person.n} width={500} className="alumni-profile-image" />}
+                  </div>
+                  <div className="alumni-profile-copy">
+                    <header className="space-y-2 text-left">
+                      <p className="flag text-2xl leading-none" aria-hidden>{flag(person.c)}</p>
+                      <ProfileDialog.Title className="font-display text-[clamp(26px,4vw,38px)] font-medium leading-[1.05]">{person.n}</ProfileDialog.Title>
+                      <ProfileDialog.Description className="text-[15px] leading-relaxed text-foreground/90">{person.role}</ProfileDialog.Description>
+                      {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
+                    </header>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal" style={{ color: `var(--${person.s})`, borderColor: `var(--${person.s})` }}>{FIELDS[person.s]}</Badge>
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal text-muted-foreground">{person.cn}</Badge>
@@ -363,11 +379,13 @@ export default function App() {
                   <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Afterwards</dt><dd className="mt-1">{person.after}</dd></div>
                 </dl>
                 <MediaCredits p={person} />
+                  </div>
+                </div>
               </div>
-            </div>
-          )}
-        </SheetContent>
-      </Sheet>
+            )}
+          </ProfileDialog.Content>
+        </ProfileDialog.Portal>
+      </ProfileDialog.Root>
     </>
   );
 }
