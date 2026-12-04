@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, LayoutGrid, Search, GalleryHorizontal } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -228,19 +227,13 @@ function Grid({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void 
             {FIELDS[g.k]} <span className="font-mono text-xs tracking-normal text-muted-foreground">{g.people.length}</span>
           </h3>
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-            <AnimatePresence mode="popLayout" initial={false}>
-              {g.people.map((p) => (
-                <motion.div layout key={p.id}
-                  initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.94 }}
-                  transition={{ type: "spring", stiffness: 420, damping: 36, mass: 0.7 }}
-                  className="aspect-[1/1.25] min-w-0">
-                  <button type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
-                    className="block h-full w-full rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white">
-                    <CardFace p={p} />
-                  </button>
-                </motion.div>
-              ))}
-            </AnimatePresence>
+            {g.people.map((p) => (
+              <button key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
+                className="aspect-[1/1.25] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white motion-reduce:transition-none">
+                <CardFace p={p} />
+              </button>
+            ))}
+
           </div>
         </section>
       ))}
@@ -271,7 +264,7 @@ export default function App() {
   const open = useCallback((p: Person) => setSel(p.id), []);
 
   return (
-    <MotionConfig reducedMotion="user">
+    <>
       <div className={`flex flex-col ${mode === "arc" ? "h-full min-h-[640px] overflow-hidden" : "min-h-full"}`}>
         <header className="mx-auto w-full max-w-[1448px] px-5 pt-5 md:px-8 md:pt-8">
           <div className="rise flex items-start justify-between gap-4">
@@ -348,6 +341,6 @@ export default function App() {
           )}
         </SheetContent>
       </Sheet>
-    </MotionConfig>
+    </>
   );
 }
