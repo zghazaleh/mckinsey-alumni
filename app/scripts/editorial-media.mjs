@@ -68,10 +68,15 @@ async function download() {
   const approved=new Map();
   for(const [kind,assets] of Object.entries({portrait:manifest.portraits,logo:manifest.logos}))for(const a of Object.values(assets))approved.set(a.file,{...a,kind});
   const results=[];
+  let prior = []; try { prior = JSON.parse(await readFile("media-download-report.json","utf8")); } catch {}
+  const known = new Map(prior.filter(x=>x.status==="cached").map(x=>[x.file,x]));
   for(const asset of approved.values()) {
     try {
+      const filename=asset.file.replaceAll(" ","_")+".json";
+      if(filename.includes("/")||filename.includes("\\"))throw Error("Unsafe filename");
+      if(known.has(asset.file)) { try { const saved=JSON.parse(await readFile(resolve(cache,filename),"utf8")); if(/^data:image\/(jpeg|png|webp|gif);base64,/.test(saved.data)) { results.push(known.get(asset.file)); continue; } } catch {} }
       const info=await lookupFile(asset.file,asset.kind==="portrait"?500:250);
-      if(!/^(CC BY(?:-SA)?\s|Public domain|PD|OGL|Open Government)/i.test(info.license))throw Error("License needs manual review: "+info.license);
+      if(!/^(CC BY(?:-SA)?\s|CC0|Public domain|PD|OGL|Open Government)/i.test(info.license))throw Error("License needs manual review: "+info.license);
       if(!["upload.wikimedia.org","thumb.wikimedia.org"].includes(new URL(info.url).hostname))throw Error("Invalid image host");
       const response=await request(info.url,true);
       const mime=response.headers.get("content-type")?.split(";")[0];
@@ -79,8 +84,6 @@ async function download() {
       if(Number(response.headers.get("content-length")||0)>2000000)throw Error("Image too large");
       const bytes=Buffer.from(await response.arrayBuffer());
       if(bytes.length>2000000)throw Error("Image too large");
-      const filename=asset.file.replaceAll(" ","_")+".json";
-      if(filename.includes("/")||filename.includes("\\"))throw Error("Unsafe filename");
       await writeFile(resolve(cache,filename),JSON.stringify({data:"data:"+mime+";base64,"+bytes.toString("base64")})+"\n");
       results.push({file:asset.file,status:"cached",bytes:bytes.length,metadata:info});
     }catch(e){results.push({file:asset.file,status:"failed",error:String(e)});}

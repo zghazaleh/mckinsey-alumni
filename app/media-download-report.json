@@ -442,6 +442,23 @@
     }
   },
   {
+    "file": "Thomas Kurian Google Cloud CEO 2022.jpg",
+    "status": "cached",
+    "bytes": 33282,
+    "metadata": {
+      "file": "Thomas Kurian Google Cloud CEO 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_Kurian_Google_Cloud_CEO_2022.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Thomas_Kurian_Google_Cloud_CEO_2022.jpg/500px-Thomas_Kurian_Google_Cloud_CEO_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 5839,
+      "height": 3885,
+      "credit": "Eric Dietrich",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": ""
+    }
+  },
+  {
     "file": "Lou Gerstner IBM CEO 1995.jpg",
     "status": "cached",
     "bytes": 40938,
@@ -476,6 +493,40 @@
     }
   },
   {
+    "file": "Greg Case Headshot July 2023 v1.jpg",
+    "status": "cached",
+    "bytes": 48891,
+    "metadata": {
+      "file": "Greg Case Headshot July 2023 v1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Greg_Case_Headshot_July_2023_v1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Greg_Case_Headshot_July_2023_v1.jpg/500px-Greg_Case_Headshot_July_2023_v1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 2438,
+      "height": 3250,
+      "credit": "Sandy Rosencrans",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Vittorio Colao.jpg",
+    "status": "cached",
+    "bytes": 71926,
+    "metadata": {
+      "file": "Vittorio Colao.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Vittorio_Colao.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Vittorio_Colao.jpg/500px-Vittorio_Colao.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 1810,
+      "height": 2549,
+      "credit": "Niccolò Caranti",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": "personality"
+    }
+  },
+  {
     "file": "Jane Fraser SFF 2020.jpg",
     "status": "cached",
     "bytes": 31097,
@@ -490,6 +541,57 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "restrictions": "personality"
+    }
+  },
+  {
+    "file": "JamesPGorman2016.jpg",
+    "status": "cached",
+    "bytes": 43857,
+    "metadata": {
+      "file": "JamesPGorman2016.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:JamesPGorman2016.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/JamesPGorman2016.jpg/500px-JamesPGorman2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 591,
+      "height": 790,
+      "credit": "World Economic Forum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Oliver Bäte speaking at the 2025 Allianz AGM.jpg",
+    "status": "cached",
+    "bytes": 14968,
+    "metadata": {
+      "file": "Oliver Bäte speaking at the 2025 Allianz AGM.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Oliver_B%C3%A4te_speaking_at_the_2025_Allianz_AGM.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Oliver_B%C3%A4te_speaking_at_the_2025_Allianz_AGM.jpg/500px-Oliver_B%C3%A4te_speaking_at_the_2025_Allianz_AGM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 3969,
+      "height": 2232,
+      "credit": "MsBlix",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Peter Sands - World Economic Forum on East Asia 2009.jpg",
+    "status": "cached",
+    "bytes": 73380,
+    "metadata": {
+      "file": "Peter Sands - World Economic Forum on East Asia 2009.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Peter_Sands_-_World_Economic_Forum_on_East_Asia_2009.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Peter_Sands_-_World_Economic_Forum_on_East_Asia_2009.jpg/500px-Peter_Sands_-_World_Economic_Forum_on_East_Asia_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 718,
+      "height": 1024,
+      "credit": "World Economic Forum",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "restrictions": ""
     }
   },
   {
@@ -558,6 +660,40 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "restrictions": ""
+    }
+  },
+  {
+    "file": "Official portrait of Lord Green of Hurstpierpoint crop 2.jpg",
+    "status": "cached",
+    "bytes": 92406,
+    "metadata": {
+      "file": "Official portrait of Lord Green of Hurstpierpoint crop 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Lord_Green_of_Hurstpierpoint_crop_2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Official_portrait_of_Lord_Green_of_Hurstpierpoint_crop_2.jpg/500px-Official_portrait_of_Lord_Green_of_Hurstpierpoint_crop_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 1554,
+      "height": 2072,
+      "credit": "Chris McAndrew",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "restrictions": "personality"
+    }
+  },
+  {
+    "file": "Howard Davies at the World Economic Forum Summit on the Global Agenda 2008.jpg",
+    "status": "cached",
+    "bytes": 67438,
+    "metadata": {
+      "file": "Howard Davies at the World Economic Forum Summit on the Global Agenda 2008.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Howard_Davies_at_the_World_Economic_Forum_Summit_on_the_Global_Agenda_2008.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Howard_Davies_at_the_World_Economic_Forum_Summit_on_the_Global_Agenda_2008.jpg/500px-Howard_Davies_at_the_World_Economic_Forum_Summit_on_the_Global_Agenda_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 2592,
+      "height": 3586,
+      "credit": "World Economic Forum on Flickr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "restrictions": "personality"
     }
   },
   {
@@ -659,6 +795,23 @@
       "credit": "Joi",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Tjada McKenna at Sustainable Development Impact Summit 2021.png",
+    "status": "cached",
+    "bytes": 337624,
+    "metadata": {
+      "file": "Tjada McKenna at Sustainable Development Impact Summit 2021.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Tjada_McKenna_at_Sustainable_Development_Impact_Summit_2021.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Tjada_McKenna_at_Sustainable_Development_Impact_Summit_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "mime": "image/png",
+      "width": 431,
+      "height": 341,
+      "credit": "World Economic Forum",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "restrictions": ""
     }
   },
@@ -799,6 +952,57 @@
     }
   },
   {
+    "file": "2021 - Startup University SM7 6872 (51654694323).jpg",
+    "status": "cached",
+    "bytes": 17309,
+    "metadata": {
+      "file": "2021 - Startup University SM7 6872 (51654694323).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_-_Startup_University_SM7_6872_(51654694323).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/2021_-_Startup_University_SM7_6872_%2851654694323%29.jpg/500px-2021_-_Startup_University_SM7_6872_%2851654694323%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 5213,
+      "height": 3475,
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "RizwanKoita.jpg",
+    "status": "cached",
+    "bytes": 33046,
+    "metadata": {
+      "file": "RizwanKoita.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:RizwanKoita.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/RizwanKoita.jpg/500px-RizwanKoita.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 1378,
+      "height": 588,
+      "credit": "CitiusTech",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "TechCrunch Disrupt San Francisco 2018 - day 1 (43786006294).jpg",
+    "status": "cached",
+    "bytes": 71174,
+    "metadata": {
+      "file": "TechCrunch Disrupt San Francisco 2018 - day 1 (43786006294).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_1_(43786006294).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/TechCrunch_Disrupt_San_Francisco_2018_-_day_1_%2843786006294%29.jpg/500px-TechCrunch_Disrupt_San_Francisco_2018_-_day_1_%2843786006294%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 1716,
+      "height": 2328,
+      "credit": "TechCrunch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": ""
+    }
+  },
+  {
     "file": "Cyrus Massoumi.jpg",
     "status": "cached",
     "bytes": 34977,
@@ -812,6 +1016,57 @@
       "credit": "Cyrus Massoumi",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Ananth-Narayanan.jpg",
+    "status": "cached",
+    "bytes": 87624,
+    "metadata": {
+      "file": "Ananth-Narayanan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ananth-Narayanan.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ananth-Narayanan.jpg/500px-Ananth-Narayanan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 1199,
+      "height": 1792,
+      "credit": "Narayanan, Ananth",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "2021 - MoneyConf HM1 3296 (51654176703).jpg",
+    "status": "cached",
+    "bytes": 22016,
+    "metadata": {
+      "file": "2021 - MoneyConf HM1 3296 (51654176703).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_-_MoneyConf_HM1_3296_(51654176703).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2021_-_MoneyConf_HM1_3296_%2851654176703%29.jpg/500px-2021_-_MoneyConf_HM1_3296_%2851654176703%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 5119,
+      "height": 3413,
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Web Summit 2017 - Growth Summit SM0 9707 (24398052128).jpg",
+    "status": "cached",
+    "bytes": 29172,
+    "metadata": {
+      "file": "Web Summit 2017 - Growth Summit SM0 9707 (24398052128).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Growth_Summit_SM0_9707_(24398052128).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Web_Summit_2017_-_Growth_Summit_SM0_9707_%2824398052128%29.jpg/500px-Web_Summit_2017_-_Growth_Summit_SM0_9707_%2824398052128%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 5568,
+      "height": 3712,
+      "credit": "Web Summit",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "restrictions": ""
     }
   },
@@ -1544,6 +1799,419 @@
       "license": "Public domain",
       "licenseUrl": null,
       "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Dior Logo 2022.svg",
+    "status": "cached",
+    "bytes": 3393,
+    "metadata": {
+      "file": "Dior Logo 2022.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dior_Logo_2022.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Dior_Logo_2022.svg/250px-Dior_Logo_2022.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 512,
+      "height": 143,
+      "credit": "Christian Dior SE",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Aon Corporation logo.svg",
+    "status": "cached",
+    "bytes": 3889,
+    "metadata": {
+      "file": "Aon Corporation logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aon_Corporation_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Aon_Corporation_logo.svg/250px-Aon_Corporation_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 240,
+      "height": 91,
+      "credit": "Grmike",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "InMobi logo.svg",
+    "status": "cached",
+    "bytes": 3600,
+    "metadata": {
+      "file": "InMobi logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:InMobi_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/InMobi_logo.svg/250px-InMobi_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 141,
+      "height": 21,
+      "credit": "InMobi",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Yammer logo.svg",
+    "status": "cached",
+    "bytes": 3784,
+    "metadata": {
+      "file": "Yammer logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yammer_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Yammer_logo.svg/250px-Yammer_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 512,
+      "height": 107,
+      "credit": "Yammer",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Business of Fashion logo.svg",
+    "status": "cached",
+    "bytes": 4768,
+    "metadata": {
+      "file": "Business of Fashion logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Business_of_Fashion_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Business_of_Fashion_logo.svg/250px-Business_of_Fashion_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 1732,
+      "height": 800,
+      "credit": "The Business of Fashion",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "CitiusTech.JPG",
+    "status": "failed",
+    "error": "Error: HTTP 404"
+  },
+  {
+    "file": "Fieldglass Logo.jpg",
+    "status": "cached",
+    "bytes": 14545,
+    "metadata": {
+      "file": "Fieldglass Logo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fieldglass_Logo.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Fieldglass_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "mime": "image/jpeg",
+      "width": 250,
+      "height": 119,
+      "credit": "Fieldglass, Inc.",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Logo de Gympass.svg",
+    "status": "cached",
+    "bytes": 3624,
+    "metadata": {
+      "file": "Logo de Gympass.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_de_Gympass.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Logo_de_Gympass.svg/250px-Logo_de_Gympass.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 3790,
+      "height": 720,
+      "credit": "Gympass",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "K Health logo.svg",
+    "status": "cached",
+    "bytes": 3552,
+    "metadata": {
+      "file": "K Health logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:K_Health_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/K_Health_logo.svg/250px-K_Health_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 747,
+      "height": 264,
+      "credit": "K Health",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Match logo.png",
+    "status": "cached",
+    "bytes": 2259,
+    "metadata": {
+      "file": "Match logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Match_logo.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Match_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "mime": "image/png",
+      "width": 101,
+      "height": 43,
+      "credit": "Match.com",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "SquareTrade logo with whitespace 2021.png",
+    "status": "cached",
+    "bytes": 6545,
+    "metadata": {
+      "file": "SquareTrade logo with whitespace 2021.png",
+      "source": "https://commons.wikimedia.org/wiki/File:SquareTrade_logo_with_whitespace_2021.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/SquareTrade_logo_with_whitespace_2021.png/250px-SquareTrade_logo_with_whitespace_2021.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 882,
+      "height": 567,
+      "credit": "SquareTrade",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Verkada logo.png",
+    "status": "cached",
+    "bytes": 3563,
+    "metadata": {
+      "file": "Verkada logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Verkada_logo.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Verkada_logo.png/250px-Verkada_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 478,
+      "height": 143,
+      "credit": "Seakittea",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "ZocDoc logo.png",
+    "status": "cached",
+    "bytes": 7796,
+    "metadata": {
+      "file": "ZocDoc logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:ZocDoc_logo.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/ZocDoc_logo.png/250px-ZocDoc_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 1009,
+      "height": 378,
+      "credit": "ZocDoc, Inc.",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Zymergen logo.png",
+    "status": "cached",
+    "bytes": 4447,
+    "metadata": {
+      "file": "Zymergen logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Zymergen_logo.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Zymergen_logo.png/250px-Zymergen_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 1393,
+      "height": 211,
+      "credit": "Zymergen",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Darwinbox Logo.jpg",
+    "status": "cached",
+    "bytes": 4021,
+    "metadata": {
+      "file": "Darwinbox Logo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Darwinbox_Logo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Darwinbox_Logo.jpg/250px-Darwinbox_Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 3381,
+      "height": 965,
+      "credit": "darwinbox",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "PharmEasy logo.png",
+    "status": "cached",
+    "bytes": 6372,
+    "metadata": {
+      "file": "PharmEasy logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:PharmEasy_logo.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/PharmEasy_logo.png/250px-PharmEasy_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 1413,
+      "height": 281,
+      "credit": "PharmEasy",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Rebel logo.svg",
+    "status": "cached",
+    "bytes": 3531,
+    "metadata": {
+      "file": "Rebel logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rebel_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Rebel_logo.svg/250px-Rebel_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 68,
+      "height": 25,
+      "credit": "Rebel Foods",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Rivigo Logo.png",
+    "status": "cached",
+    "bytes": 8521,
+    "metadata": {
+      "file": "Rivigo Logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Rivigo_Logo.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Rivigo_Logo.png/250px-Rivigo_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 633,
+      "height": 143,
+      "credit": "Nirmit Arora",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "TATA 1mg Logo.svg",
+    "status": "cached",
+    "bytes": 2445,
+    "metadata": {
+      "file": "TATA 1mg Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:TATA_1mg_Logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/TATA_1mg_Logo.svg/250px-TATA_1mg_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 512,
+      "height": 114,
+      "credit": "TATA 1mg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Logo de Kavak.svg",
+    "status": "cached",
+    "bytes": 3224,
+    "metadata": {
+      "file": "Logo de Kavak.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_de_Kavak.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Logo_de_Kavak.svg/250px-Logo_de_Kavak.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 2733,
+      "height": 720,
+      "credit": "Kavak",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Logo de Merama.svg",
+    "status": "cached",
+    "bytes": 6324,
+    "metadata": {
+      "file": "Logo de Merama.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_de_Merama.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Logo_de_Merama.svg/250px-Logo_de_Merama.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 3889,
+      "height": 720,
+      "credit": "Merama",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "GoCardless-Logo.svg",
+    "status": "cached",
+    "bytes": 4081,
+    "metadata": {
+      "file": "GoCardless-Logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:GoCardless-Logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/GoCardless-Logo.svg/250px-GoCardless-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 512,
+      "height": 76,
+      "credit": "GoCardless design",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Innovafeed logo.png",
+    "status": "cached",
+    "bytes": 8802,
+    "metadata": {
+      "file": "Innovafeed logo.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Innovafeed_logo.png",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Innovafeed_logo.png/250px-Innovafeed_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/png",
+      "width": 5224,
+      "height": 1273,
+      "credit": "ARSSW1993",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": "trademarked"
+    }
+  },
+  {
+    "file": "Logo Qonto 2022.jpg",
+    "status": "cached",
+    "bytes": 6006,
+    "metadata": {
+      "file": "Logo Qonto 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Logo_Qonto_2022.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Logo_Qonto_2022.jpg/250px-Logo_Qonto_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/jpeg",
+      "width": 600,
+      "height": 171,
+      "credit": "https://qonto.com/",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "restrictions": ""
+    }
+  },
+  {
+    "file": "Younited logo.svg",
+    "status": "cached",
+    "bytes": 4597,
+    "metadata": {
+      "file": "Younited logo.svg",
+      "source": "https://commons.wikimedia.org/wiki/File:Younited_logo.svg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Younited_logo.svg/250px-Younited_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "mime": "image/svg+xml",
+      "width": 512,
+      "height": 183,
+      "credit": "Younited SA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "restrictions": ""
     }
   }
 ]

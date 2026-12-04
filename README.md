@@ -31,8 +31,12 @@ React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion. The arc carouse
 - Other entries were checked in December 2026 against Wikipedia biographies and press profiles. Some exit years are estimates, so the page shows only the decade.
 - This is a selection, not a census, and a showcase: it does not cover the firm's controversies.
 
-The gallery includes 48 sourced portraits and 43 organization logos, with credits and fallback artwork. Logos identify organizations and do not imply endorsement. Independent of McKinsey & Company.
+The gallery includes 63 sourced portraits and 67 organization logos, with credits and fallback artwork. Logos identify organizations and do not imply endorsement. Independent of McKinsey & Company.
 
 ## Editorial imagery
 
 The reviewed registry is in `app/src/editorial-media.json`; cached image assets are bundled in the standalone build. The download report records source and license metadata. Run `cd app && pnpm test:media` to validate the registry. The remaining profiles retain abstract artwork.
+
+## Card interaction update
+
+Native card buttons distinguish click/tap from dragging, with keyboard support. The inset portrait preserves the luminous gradient frame and dedicated identity strip. Browser checks cover desktop and mobile Chromium.

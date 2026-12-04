@@ -45,3 +45,17 @@
   .rise { animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
   @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
 }
+
+/* Inset editorial portrait: preserve the original light-streak frame and
+   keep identity, logo and company on the color field instead of the photo. */
+.alumni-card { container-type: inline-size; }
+.alumni-card-inner { padding: 4cqw; gap: 2.4cqw; }
+.alumni-portrait { box-shadow: inset 0 0 0 1px rgba(255,255,255,.13), 0 4px 14px rgba(0,0,0,.13); }
+.alumni-card-caption { min-height: 25%; gap: 1.2cqw; padding: 0 1.2cqw 0.6cqw; }
+.alumni-initials { font-size: 30cqw; font-weight: 600; letter-spacing: -.08em; }
+.alumni-flag { font-size: 8.5cqw; }
+.alumni-unicorn { font-size: clamp(7px, 3.3cqw, 11px); }
+.alumni-field { font-size: clamp(7px, 3.5cqw, 11px); }
+.alumni-name { font-size: clamp(13px, 8.5cqw, 28px); text-wrap: balance; overflow-wrap: anywhere; }
+.alumni-organization { gap: 2cqw; font-size: clamp(9px, 4.5cqw, 15px); }
+.alumni-logo { height: 8.5cqw; max-width: 32cqw; padding: 1cqw 1.5cqw; }
