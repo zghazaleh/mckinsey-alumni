@@ -47,4 +47,4 @@ Downloaded assets are embedded from `src/media-cache/*.json` at build time; othe
 
 The GitHub Actions workflow runs media validation and the production build. Its optional media job produces the candidate report, bundled assets and a build artifact. The old `docs/index.html` standalone page is still the previous version; do not publish it as the updated gallery until regenerated and tested. Earlier versions remain historical snapshots.
 
-Initial reviewed coverage: 20 portraits and 8 unique organization logos (9 profiles). Remaining profiles require individual review.
+Source/metadata-reviewed coverage: 48 portraits and 43 unique organization logos (46 profiles), with 75 of 150 profiles having at least one sourced asset. This is not full rights clearance or visual QA. Remaining profiles require individual research. See the manifest for current counts and explicit rejected matches. The workflow creates a downloadable standalone gallery at `artifacts/gallery.html`; `docs/index.html` has not been replaced.
