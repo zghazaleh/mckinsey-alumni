@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { AnimatePresence, MotionConfig, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, LayoutGrid, Search, GalleryHorizontal } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -13,6 +12,34 @@ type Person = {
   role: string; at: string; after: string; org: string;
 };
 const PEOPLE = raw as Person[];
+
+/* Source-reviewed media only. Candidate matches are never rendered automatically. */
+import manifest from "./editorial-media.json";
+type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; reviewed: string };
+const portraits = manifest.portraits as Record<string, MediaAsset | undefined>;
+const logos = manifest.logos as Record<string, MediaAsset | undefined>;
+const cached = import.meta.glob("./media-cache/*.json", { eager: true, import: "default" }) as Record<string, { data: string }>;
+const portrait = (p: Person) => portraits[String(p.id)];
+const logo = (p: Person) => logos[p.org];
+const assetFile = (a: MediaAsset) => encodeURIComponent(a.file.replaceAll(" ", "_"));
+const assetSource = (a: MediaAsset) => "https://commons.wikimedia.org/wiki/File:" + assetFile(a);
+const assetUrl = (a: MediaAsset, width: number) => cached["./media-cache/" + a.file.replaceAll(" ", "_") + ".json"]?.data ?? "https://commons.wikimedia.org/wiki/Special:FilePath/" + assetFile(a) + "?width=" + width;
+
+function EditorialImage({ asset, alt, className, width }: { asset: MediaAsset; alt: string; className: string; width: number }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return null;
+  return <img src={assetUrl(asset, width)} alt={alt} className={className} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
+}
+
+function MediaCredits({ p }: { p: Person }) {
+  const items = ([["Portrait", portrait(p)], ["Logo", logo(p)]] as const).filter((entry): entry is readonly ["Portrait" | "Logo", MediaAsset] => Boolean(entry[1]));
+  if (!items.length) return null;
+  return <div className="mt-6 border-t pt-3 text-xs leading-relaxed text-muted-foreground">
+    <p className="mb-1 font-medium text-foreground">Image credits</p>
+    {items.map(([label, a]) => <p key={label}>{label}: <a href={assetSource(a)} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · resized and displayed with a crop." : "."}</p>)}
+  </div>;
+}
+
 
 const FIELDS: Record<string, string> = {
   pol: "Politics & diplomacy", corp: "Corporate", fin: "Finance",
@@ -39,7 +66,7 @@ const order = (a: Person, b: Person) => {
   return a.last.localeCompare(b.last);
 };
 
-/* Light-streak card face, generated per person from their field colour. No photographs. */
+/* Light-streak card face, used as the fallback for missing editorial imagery. */
 function face(p: Person): React.CSSProperties {
   const h = (p.id * 47) % 360, a = 20 + ((p.id * 31) % 60), b = 30 + ((p.id * 17) % 50), ang = 100 + ((p.id * 23) % 70);
   return {
@@ -55,7 +82,8 @@ function face(p: Person): React.CSSProperties {
 function CardFace({ p, big }: { p: Person; big?: boolean }) {
   return (
     <div className="relative h-full w-full overflow-hidden rounded-2xl" style={face(p)}>
-      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/10" />
+      {portrait(p) && <EditorialImage key={p.n} asset={portrait(p)!} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-top" />}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/15" />
       <div className="absolute inset-0 flex flex-col justify-between p-4">
         <div className="flex items-start justify-between">
           <span className={`flag leading-none ${big ? "text-4xl" : "text-3xl"}`} aria-hidden>{flag(p.c)}</span>
@@ -64,7 +92,10 @@ function CardFace({ p, big }: { p: Person; big?: boolean }) {
         <div>
           <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/75">{FIELDS[p.s]}</p>
           <p className={`font-display mt-1 font-medium leading-[1.02] text-white ${big ? "text-[30px]" : "text-[24px]"}`} style={{ textWrap: "balance" }}>{p.n}</p>
-          <p className="mt-1.5 truncate text-[14px] font-light text-white/80">{p.org}</p>
+          <div className="mt-1.5 flex items-center gap-2">
+            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" width={250} className="h-6 max-w-[82px] shrink-0 rounded bg-white px-1.5 py-1 object-contain" />}
+            <p className="truncate text-[14px] font-light text-white/90">{p.org}</p>
+          </div>
         </div>
       </div>
     </div>
@@ -196,16 +227,13 @@ function Grid({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void 
             {FIELDS[g.k]} <span className="font-mono text-xs tracking-normal text-muted-foreground">{g.people.length}</span>
           </h3>
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
-            <AnimatePresence mode="popLayout" initial={false}>
-              {g.people.map((p) => (
-                <motion.button layout key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
-                  initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.94 }}
-                  transition={{ type: "spring", stiffness: 420, damping: 36, mass: 0.7 }}
-                  className="aspect-[1/1.25] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white">
-                  <CardFace p={p} />
-                </motion.button>
-              ))}
-            </AnimatePresence>
+            {g.people.map((p) => (
+              <button key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
+                className="aspect-[1/1.25] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white motion-reduce:transition-none">
+                <CardFace p={p} />
+              </button>
+            ))}
+
           </div>
         </section>
       ))}
@@ -236,7 +264,7 @@ export default function App() {
   const open = useCallback((p: Person) => setSel(p.id), []);
 
   return (
-    <MotionConfig reducedMotion="user">
+    <>
       <div className={`flex flex-col ${mode === "arc" ? "h-full min-h-[640px] overflow-hidden" : "min-h-full"}`}>
         <header className="mx-auto w-full max-w-[1448px] px-5 pt-5 md:px-8 md:pt-8">
           <div className="rise flex items-start justify-between gap-4">
@@ -274,7 +302,7 @@ export default function App() {
 
         {mode === "grid" && (
           <footer className="mx-auto grid w-full max-w-[1280px] gap-2 border-t px-5 py-6 text-[13px] font-light text-muted-foreground md:px-8">
-            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Card artwork is generated. No photographs or company logos are used.</p>
+            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Selected cards use source-reviewed editorial portraits and organization logos; other cards retain abstract artwork. Logos identify organizations and do not imply endorsement.</p>
             <p><b className="font-medium text-foreground">Sources.</b>{" "}
               <a className="text-foreground underline" href="https://en.wikipedia.org/wiki/List_of_former_employees_of_McKinsey_%26_Company">Wikipedia's list of former McKinsey employees</a>;{" "}
               <a className="text-foreground underline" href="https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns">McKinsey's 2023 list of alumni-founded unicorns</a>;{" "}
@@ -287,12 +315,15 @@ export default function App() {
         <SheetContent side={desktop ? "right" : "bottom"} className={`overflow-y-auto border-0 p-0 ${desktop ? "w-[440px] sm:max-w-[440px]" : "max-h-[88%] rounded-t-2xl"}`}>
           {person && (
             <div>
-              <div className="h-40 w-full" style={face(person)} />
+              <div className="relative h-56 w-full overflow-hidden" style={face(person)}>
+                {portrait(person) && <EditorialImage key={person.n} asset={portrait(person)!} alt={person.n} width={500} className="absolute inset-0 h-full w-full object-cover object-[center_20%]" />}
+              </div>
               <div className="-mt-10 bg-gradient-to-b from-transparent to-[hsl(var(--popover))] px-5 pb-6 pt-10 sm:px-6" style={{ backgroundSize: "100% 40px", backgroundRepeat: "no-repeat" }}>
                 <SheetHeader className="space-y-1 text-left">
                   <p className="flag text-3xl leading-none" aria-hidden>{flag(person.c)}</p>
                   <SheetTitle className="font-display pt-2 text-[32px] font-medium leading-[1.02]">{person.n}</SheetTitle>
                   <SheetDescription className="text-[15px] text-foreground">{person.role}</SheetDescription>
+                  {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
                 </SheetHeader>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal" style={{ color: `var(--${person.s})`, borderColor: `var(--${person.s})` }}>{FIELDS[person.s]}</Badge>
@@ -304,11 +335,12 @@ export default function App() {
                   <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">At the firm</dt><dd className="mt-1">{person.at}</dd></div>
                   <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Afterwards</dt><dd className="mt-1">{person.after}</dd></div>
                 </dl>
+                <MediaCredits p={person} />
               </div>
             </div>
           )}
         </SheetContent>
       </Sheet>
-    </MotionConfig>
+    </>
   );
 }
