@@ -1,0 +1,61 @@
+name: Editorial media checks
+on:
+  pull_request:
+  push:
+    branches: [main, 'feature/portraits-and-logos']
+  workflow_dispatch:
+    inputs:
+      discover:
+        description: 'Generate candidate report for full roster'
+        type: boolean
+        default: false
+      cache:
+        description: 'Download source-reviewed assets and build local-image bundle'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global pnpm@10
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test:media
+      - run: pnpm build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gallery-build
+          path: dist/
+  media:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - if: inputs.discover
+        run: node scripts/editorial-media.mjs discover
+      - if: inputs.cache
+        run: node scripts/editorial-media.mjs download
+      - if: inputs.cache
+        run: |
+          npm install --global pnpm@10
+          pnpm install --frozen-lockfile
+          pnpm build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-media-review
+          path: |
+            artifacts/
+            src/media-cache/
+            dist/
+          if-no-files-found: warn
