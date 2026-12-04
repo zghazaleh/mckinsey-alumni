@@ -1,0 +1,58 @@
+name: Verify and stage profile overlay
+on:
+  push:
+    branches: ['release/profile-modal-fix']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: release
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and test
+        working-directory: source/app
+        run: |
+          npm install --global pnpm@10
+          pnpm install --frozen-lockfile
+          pnpm test:media
+          pnpm build
+          node scripts/standalone.mjs
+      - name: Browser verification
+        working-directory: source/app
+        run: |
+          npm install --prefix "$RUNNER_TEMP/gallery-browser" playwright
+          "$RUNNER_TEMP/gallery-browser/node_modules/.bin/playwright" install chromium --with-deps
+          python3 -m http.server 4173 --directory artifacts > /tmp/gallery-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:4173/gallery.html -o /dev/null && break; sleep 1; done
+          PLAYWRIGHT_ROOT="$RUNNER_TEMP/gallery-browser" node scripts/browser-test.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: profile-modal-preview
+          path: source/app/artifacts/
+          if-no-files-found: warn
+      - name: Stage verified release
+        run: |
+          set -euo pipefail
+          test "$(git -C release rev-parse HEAD)" = "109f9398c7682082b0e2295fa5d5512c90496ba7"
+          cp source/app/src/App.tsx source/app/src/index.css release/app/src/
+          cp source/app/scripts/browser-test.mjs release/app/scripts/
+          cp source/app/artifacts/gallery.html release/index.html
+          cp source/app/artifacts/gallery.html release/docs/index.html
+          cd release
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html docs/index.html app
+          git commit -m 'Open alumni details in centered foreground modal'
+          git push origin HEAD:refs/heads/release/profile-modal-ready
