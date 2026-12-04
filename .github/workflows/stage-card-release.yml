@@ -1,0 +1,103 @@
+name: Build and stage card release
+on:
+  push:
+    branches: ['release/card-interaction-and-media']
+    paths: ['.github/workflows/stage-card-release.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: release
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download additional approved media
+        working-directory: source/app
+        run: node scripts/editorial-media.mjs download
+        continue-on-error: true
+      - name: Check cache and reconcile manifest
+        working-directory: source/app
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, base64
+          p=pathlib.Path('src/editorial-media.json')
+          m=json.loads(p.read_text())
+          report=json.loads(pathlib.Path('artifacts/media-download-report.json').read_text())
+          ok={r['file'] for r in report if r['status']=='cached'}
+          prior=json.loads(pathlib.Path('media-download-report.json').read_text())
+          assert {r['file'] for r in prior if r['status']=='cached'} <= ok, 'Existing published media missing'
+          for key in ('portraits','logos'):
+              for name, asset in list(m[key].items()):
+                  file=asset['file']
+                  if file not in ok:
+                      del m[key][name]
+                      continue
+                  cached=pathlib.Path('src/media-cache')/(file.replace(' ','_')+'.json')
+                  data=json.loads(cached.read_text())['data']
+                  assert re.match(r'^data:image/(jpeg|png|webp|gif);base64,',data)
+                  assert len(base64.b64decode(data.split(',',1)[1],validate=True))>100
+          for row in m['roster']:
+              row['portraitStatus']='source-reviewed' if str(row['id']) in m['portraits'] else 'pending'
+              row['logoStatus']='source-reviewed' if row['organization'] in m['logos'] else 'pending' if row['logoQuery'] else 'not-assigned'
+          p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+'\n')
+          summary={'portraits':len(m['portraits']),'logos':len(m['logos']),'profilesWithLogos':sum(r['logoStatus']=='source-reviewed' for r in m['roster']),'profilesWithAny':sum(r['portraitStatus']=='source-reviewed' or r['logoStatus']=='source-reviewed' for r in m['roster']),'failed':[r for r in report if r['status']!='cached']}
+          pathlib.Path('artifacts/release-summary.json').write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,ensure_ascii=False))
+          PY
+      - name: Build and test
+        working-directory: source/app
+        run: |
+          npm install --global pnpm@10
+          pnpm install --frozen-lockfile
+          pnpm test:media
+          pnpm build
+          node scripts/standalone.mjs
+      - name: Browser verification
+        working-directory: source/app
+        run: |
+          npm install --prefix "$RUNNER_TEMP/gallery-browser" playwright
+          "$RUNNER_TEMP/gallery-browser/node_modules/.bin/playwright" install chromium --with-deps
+          python3 -m http.server 4173 --directory artifacts > /tmp/gallery-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:4173/gallery.html -o /dev/null && break; sleep 1; done
+          PLAYWRIGHT_ROOT="$RUNNER_TEMP/gallery-browser" node scripts/browser-test.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-card-release
+          path: source/app/artifacts/
+          if-no-files-found: warn
+      - name: Stage release without overwriting unrelated files
+        run: |
+          set -euo pipefail
+          test "$(git -C release rev-parse HEAD)" = "c6235561dd909a3222fbdea64e26fd74c1531cbd"
+          cp source/app/src/App.tsx source/app/src/index.css source/app/src/editorial-media.json release/app/src/
+          cp source/app/scripts/*.mjs release/app/scripts/
+          cp source/app/src/media-cache/*.json release/app/src/media-cache/
+          cp source/app/artifacts/media-download-report.json release/app/media-download-report.json
+          cp source/app/artifacts/gallery.html release/index.html
+          cp source/app/artifacts/gallery.html release/docs/index.html
+          python - <<'PY'
+          import json,pathlib,re
+          m=json.loads(pathlib.Path('source/app/artifacts/release-summary.json').read_text())
+          p=pathlib.Path('release/README.md')
+          s=p.read_text()
+          s=re.sub(r'The gallery includes \d+ sourced portraits and \d+ organization logos',f"The gallery includes {m['portraits']} sourced portraits and {m['logos']} organization logos",s)
+          s+='\n## Card interaction update\n\nNative card buttons distinguish click/tap from dragging, with keyboard support. The inset portrait preserves the luminous gradient frame and dedicated identity strip. Browser checks cover desktop and mobile Chromium.\n'
+          p.write_text(s)
+          PY
+          cd release
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html docs/index.html README.md app
+          git commit -m 'Improve card interactions, restore colored portrait frames, and expand verified images'
+          git push origin HEAD:refs/heads/release/card-v4-ready
