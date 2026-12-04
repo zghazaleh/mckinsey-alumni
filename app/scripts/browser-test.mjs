@@ -13,9 +13,31 @@ desktop.on("pageerror",e=>errors.push(String(e)));
 await desktop.goto(url);
 const card=(page,name)=>page.getByRole("button",{name:"View profile: "+name,exact:true});
 const close=async page=>{await page.keyboard.press("Escape");await page.getByRole("dialog").waitFor({state:"hidden"});};
-const expectOpen=async(page,name)=>{await page.getByRole("dialog").waitFor();assert.ok((await page.getByRole("dialog").innerText()).includes(name));};
+const expectOpen=async(page,name)=>{
+  const dialog=page.getByRole("dialog");
+  await dialog.waitFor();
+  assert.ok((await dialog.innerText()).includes(name));
+  const geometry=await dialog.evaluate(el=>{
+    const b=el.getBoundingClientRect();
+    const close=el.querySelector(".alumni-profile-close").getBoundingClientRect();
+    const top=document.elementFromPoint(b.x+b.width/2,b.y+b.height/2);
+    const closeTop=document.elementFromPoint(close.x+close.width/2,close.y+close.height/2);
+    const backdrop=document.elementFromPoint(2,2);
+    return {centered:Math.abs(b.x+b.width/2-innerWidth/2)<3&&Math.abs(b.y+b.height/2-innerHeight/2)<3,
+      withinViewport:b.x>=0&&b.y>=0&&b.right<=innerWidth&&b.bottom<=innerHeight,
+      onTop:el.contains(top),closeOnTop:el.contains(closeTop),
+      backdropOnTop:backdrop?.classList.contains("alumni-profile-backdrop"),
+      cardsBehind:[...document.querySelectorAll("button[data-i]")].every(card=>{
+        const a=card.getBoundingClientRect();
+        const x=Math.max(b.left,a.left,0)+2,y=Math.max(b.top,a.top,0)+2;
+        if(x>=Math.min(b.right,a.right,innerWidth)||y>=Math.min(b.bottom,a.bottom,innerHeight))return true;
+        return el.contains(document.elementFromPoint(x,y));
+      })};
+  });
+  assert.ok(Object.values(geometry).every(Boolean),JSON.stringify(geometry));
+};
 await card(desktop,"Tony Xu").click();
-await expectOpen(desktop,"Tony Xu");await close(desktop);
+await expectOpen(desktop,"Tony Xu");await desktop.screenshot({path:"artifacts/desktop-profile.png"});await desktop.getByRole("button",{name:"Close profile"}).click();await desktop.getByRole("dialog").waitFor({state:"hidden"});
 await card(desktop,"Tan Hooi Ling").click();
 await expectOpen(desktop,"Tan Hooi Ling");await close(desktop);
 const centered=card(desktop,"Tan Hooi Ling");
@@ -31,6 +53,10 @@ const active=desktop.locator("button[data-i][tabindex='0']");
 await active.focus();const accessible=await active.getAttribute("aria-label");
 await desktop.keyboard.press("Enter");await expectOpen(desktop,accessible.replace("View profile: ",""));await close(desktop);
 await desktop.screenshot({path:"artifacts/desktop-arc.png"});
+await desktop.getByRole("button",{name:/Unexpected/}).click();
+await card(desktop,"Josh Singer").click();await expectOpen(desktop,"Josh Singer");await desktop.screenshot({path:"artifacts/desktop-josh-singer.png"});
+await desktop.mouse.click(2,2);await desktop.getByRole("dialog").waitFor({state:"hidden"});
+await desktop.getByRole("button",{name:/Unicorn founders/}).click();
 await desktop.getByRole("button",{name:"Grid view"}).click();
 const gridCard=desktop.getByRole("button",{name:/Tony Xu,/}).first();
 await gridCard.click();await expectOpen(desktop,"Tony Xu");await close(desktop);
@@ -39,7 +65,7 @@ const mobileCtx=await browser.newContext({viewport:{width:390,height:844},isMobi
 const mobile=await mobileCtx.newPage();
 mobile.on("pageerror",e=>errors.push(String(e)));
 await mobile.goto(url);
-await card(mobile,"Tony Xu").tap();await expectOpen(mobile,"Tony Xu");await close(mobile);
+await card(mobile,"Tony Xu").tap();await expectOpen(mobile,"Tony Xu");await mobile.screenshot({path:"artifacts/mobile-profile.png"});await mobile.getByRole("button",{name:"Close profile"}).tap();await mobile.getByRole("dialog").waitFor({state:"hidden"});
 const mb=await card(mobile,"Tony Xu").boundingBox();assert.ok(mb);
 const cdp=await mobileCtx.newCDPSession(mobile);
 const x=mb.x+mb.width*.7,y=mb.y+mb.height*.5;
