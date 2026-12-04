@@ -14,6 +14,44 @@ type Person = {
 };
 const PEOPLE = raw as Person[];
 
+/* Editorial assets: exact person matches, source and reuse terms recorded.
+   No automatic name matching or generated portraits. */
+type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string };
+const pd = "Public domain (US government)";
+const portraits: Record<string, MediaAsset> = {
+  "Tony Xu": { file: "TechCrunch Disrupt San Francisco 2018 - day 1 (43784924924) (cropped).jpg", credit: "Kimberly White/Getty Images for TechCrunch; via TechCrunch", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/" },
+  "Sundar Pichai": { file: "Sundar Pichai (2023) cropped 2.jpg", credit: "Lukasz Kobus / European Commission; © European Union", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/" },
+  "Pete Buttigieg": { file: "Pete Buttigieg official photo.jpg", credit: "US Department of Transportation", license: pd },
+  "Susan Rice": { file: "Susan Rice official photo.jpg", credit: "Chuck Kennedy / White House", license: pd },
+  "Tom Cotton": { file: "Tom Cotton official Senate photo.jpg", credit: "U.S. Senate Photo Office", license: pd },
+  "Bobby Jindal": { file: "Bobby Jindal's official congressional portrait.jpg", credit: "United States Congress", license: pd },
+};
+const logos: Record<string, MediaAsset> = {
+  "Tony Xu": { file: "DoorDash Logo.svg", credit: "DoorDash", license: "Public domain text logo; trademark may apply" },
+  "Tan Hooi Ling": { file: "Grab Logo.svg", credit: "Grab Holdings Inc.", license: "Public domain text logo; trademark may apply" },
+  "Sundar Pichai": { file: "Google 2015 logo.png", credit: "Google Inc. (2015–2026 logo)", license: "Public domain text logo; trademark may apply" },
+  "Jane Fraser": { file: "Citi logo March 2023.svg", credit: "Citigroup", license: "Public domain text logo; trademark may apply" },
+};
+const assetFile = (a: MediaAsset) => encodeURIComponent(a.file.replaceAll(" ", "_"));
+const assetSource = (a: MediaAsset) => "https://commons.wikimedia.org/wiki/File:" + assetFile(a);
+const assetUrl = (a: MediaAsset, width: number) => "https://commons.wikimedia.org/wiki/Special:FilePath/" + assetFile(a) + "?width=" + width;
+
+function EditorialImage({ asset, alt, className, width }: { asset: MediaAsset; alt: string; className: string; width: number }) {
+  const [failed, setFailed] = useState(false);
+  if (failed) return null;
+  return <img src={assetUrl(asset, width)} alt={alt} className={className} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
+}
+
+function MediaCredits({ p }: { p: Person }) {
+  const items = ([["Portrait", portraits[p.n]], ["Logo", logos[p.n]]] as const).filter(([, a]) => !!a);
+  if (!items.length) return null;
+  return <div className="mt-6 border-t pt-3 text-xs leading-relaxed text-muted-foreground">
+    <p className="mb-1 font-medium text-foreground">Image credits</p>
+    {items.map(([label, a]) => <p key={label}>{label}: <a href={assetSource(a)} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · displayed with a crop." : "."}</p>)}
+  </div>;
+}
+
+
 const FIELDS: Record<string, string> = {
   pol: "Politics & diplomacy", corp: "Corporate", fin: "Finance",
   found: "Founders", ideas: "Ideas & impact", cult: "Culture & sport",
@@ -39,7 +77,7 @@ const order = (a: Person, b: Person) => {
   return a.last.localeCompare(b.last);
 };
 
-/* Light-streak card face, generated per person from their field colour. No photographs. */
+/* Light-streak card face, used as the fallback for missing editorial imagery. */
 function face(p: Person): React.CSSProperties {
   const h = (p.id * 47) % 360, a = 20 + ((p.id * 31) % 60), b = 30 + ((p.id * 17) % 50), ang = 100 + ((p.id * 23) % 70);
   return {
@@ -55,7 +93,8 @@ function face(p: Person): React.CSSProperties {
 function CardFace({ p, big }: { p: Person; big?: boolean }) {
   return (
     <div className="relative h-full w-full overflow-hidden rounded-2xl" style={face(p)}>
-      <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-black/10" />
+      {portraits[p.n] && <EditorialImage key={p.n} asset={portraits[p.n]} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-top" />}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/15" />
       <div className="absolute inset-0 flex flex-col justify-between p-4">
         <div className="flex items-start justify-between">
           <span className={`flag leading-none ${big ? "text-4xl" : "text-3xl"}`} aria-hidden>{flag(p.c)}</span>
@@ -64,7 +103,10 @@ function CardFace({ p, big }: { p: Person; big?: boolean }) {
         <div>
           <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/75">{FIELDS[p.s]}</p>
           <p className={`font-display mt-1 font-medium leading-[1.02] text-white ${big ? "text-[30px]" : "text-[24px]"}`} style={{ textWrap: "balance" }}>{p.n}</p>
-          <p className="mt-1.5 truncate text-[14px] font-light text-white/80">{p.org}</p>
+          <div className="mt-1.5 flex items-center gap-2">
+            {logos[p.n] && <EditorialImage key={p.n} asset={logos[p.n]} alt="" width={250} className="h-6 max-w-[82px] shrink-0 rounded bg-white px-1.5 py-1 object-contain" />}
+            <p className="truncate text-[14px] font-light text-white/90">{p.org}</p>
+          </div>
         </div>
       </div>
     </div>
@@ -274,7 +316,7 @@ export default function App() {
 
         {mode === "grid" && (
           <footer className="mx-auto grid w-full max-w-[1280px] gap-2 border-t px-5 py-6 text-[13px] font-light text-muted-foreground md:px-8">
-            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Card artwork is generated. No photographs or company logos are used.</p>
+            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Selected cards use attributed editorial portraits and company logos; other cards retain abstract artwork. Logos identify organizations and do not imply endorsement.</p>
             <p><b className="font-medium text-foreground">Sources.</b>{" "}
               <a className="text-foreground underline" href="https://en.wikipedia.org/wiki/List_of_former_employees_of_McKinsey_%26_Company">Wikipedia's list of former McKinsey employees</a>;{" "}
               <a className="text-foreground underline" href="https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns">McKinsey's 2023 list of alumni-founded unicorns</a>;{" "}
@@ -287,12 +329,15 @@ export default function App() {
         <SheetContent side={desktop ? "right" : "bottom"} className={`overflow-y-auto border-0 p-0 ${desktop ? "w-[440px] sm:max-w-[440px]" : "max-h-[88%] rounded-t-2xl"}`}>
           {person && (
             <div>
-              <div className="h-40 w-full" style={face(person)} />
+              <div className="relative h-56 w-full overflow-hidden" style={face(person)}>
+                {portraits[person.n] && <EditorialImage key={person.n} asset={portraits[person.n]} alt={person.n} width={500} className="absolute inset-0 h-full w-full object-cover object-[center_20%]" />}
+              </div>
               <div className="-mt-10 bg-gradient-to-b from-transparent to-[hsl(var(--popover))] px-5 pb-6 pt-10 sm:px-6" style={{ backgroundSize: "100% 40px", backgroundRepeat: "no-repeat" }}>
                 <SheetHeader className="space-y-1 text-left">
                   <p className="flag text-3xl leading-none" aria-hidden>{flag(person.c)}</p>
                   <SheetTitle className="font-display pt-2 text-[32px] font-medium leading-[1.02]">{person.n}</SheetTitle>
                   <SheetDescription className="text-[15px] text-foreground">{person.role}</SheetDescription>
+                  {logos[person.n] && <EditorialImage key={person.n} asset={logos[person.n]} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
                 </SheetHeader>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal" style={{ color: `var(--${person.s})`, borderColor: `var(--${person.s})` }}>{FIELDS[person.s]}</Badge>
@@ -304,6 +349,7 @@ export default function App() {
                   <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">At the firm</dt><dd className="mt-1">{person.at}</dd></div>
                   <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Afterwards</dt><dd className="mt-1">{person.after}</dd></div>
                 </dl>
+                <MediaCredits p={person} />
               </div>
             </div>
           )}
