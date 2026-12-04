@@ -97,6 +97,22 @@ await expectOpen(desktop,"Hiroki Takeuchi");
 assert.ok(await desktop.getByRole("dialog").getByText("Reported historical valuation").isVisible());
 await close(desktop);
 
+await search.fill("Alexandre Prot");
+await desktop.getByRole("button",{name:/Alexandre Prot,/}).click();
+await expectOpen(desktop,"Alexandre Prot");
+const protPortrait=details.getByAltText("Alexandre Prot");
+await protPortrait.waitFor();
+assert.equal(await protPortrait.evaluate(image=>getComputedStyle(image).objectFit),"contain");
+assert.ok(await details.locator('a[href="https://qonto.com/en/press/kit"]').getByText("Qonto",{exact:true}).isVisible());
+await close(desktop);
+await search.fill("Florian Otto");
+await desktop.getByRole("button",{name:/Florian Otto,/}).click();
+await expectOpen(desktop,"Florian Otto");
+const cedarLogo=details.getByAltText("Cedar logo");
+await cedarLogo.waitFor();
+assert.match(await cedarLogo.getAttribute("src"),/^data:image\/png;base64,/);
+await close(desktop);
+
 await search.fill("Felipe Navío");
 await desktop.getByRole("button",{name:/Felipe Navío,/}).click();
 await expectOpen(desktop,"Felipe Navío");
