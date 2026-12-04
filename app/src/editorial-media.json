@@ -1831,12 +1831,12 @@
       "credit": "InMobi",
       "license": "Public domain (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
-      "identity": "InMobi and Glance",
+      "identity": "InMobi",
       "reuseBasis": "Public domain",
       "restrictions": "trademarked",
       "provider": "Wikimedia Commons",
       "rightsSource": "https://commons.wikimedia.org/wiki/File:InMobi_logo.svg",
-      "identityEvidence": "The Commons file identifies the mark associated with InMobi and Glance."
+      "identityEvidence": "The file shows the logo of InMobi, one of the organizations named in this profile."
     },
     "Yammer": {
       "file": "Yammer logo.svg",
@@ -1883,12 +1883,12 @@
       "credit": "K Health",
       "license": "Public domain (per Commons); trademark restrictions may apply",
       "reviewed": "2026-12-04",
-      "identity": "K Health and Vroom",
+      "identity": "K Health",
       "reuseBasis": "Public domain",
       "restrictions": "trademarked",
       "provider": "Wikimedia Commons",
       "rightsSource": "https://commons.wikimedia.org/wiki/File:K_Health_logo.svg",
-      "identityEvidence": "The Commons file identifies the mark associated with K Health and Vroom."
+      "identityEvidence": "The file shows the logo of K Health, one of the organizations named in this profile."
     },
     "Match.com": {
       "file": "Match logo.png",
@@ -1961,6 +1961,7 @@
       "identity": "Rebel Foods",
       "reuseBasis": "Public domain",
       "restrictions": "trademarked",
+      "darkBackground": true,
       "provider": "Wikimedia Commons",
       "rightsSource": "https://commons.wikimedia.org/wiki/File:Rebel_logo.svg",
       "identityEvidence": "The Commons file identifies the mark associated with Rebel Foods."
@@ -2056,17 +2057,17 @@
       "identityEvidence": "The Commons file identifies the mark associated with Younited."
     },
     "Westworld": {
-      "file": "HBO logo.svg",
-      "source": "https://commons.wikimedia.org/wiki/File:HBO_logo.svg",
-      "credit": "Gerard Huerta",
-      "license": "Public domain",
-      "reviewed": "2026-12-04",
-      "identity": "Westworld",
-      "reuseBasis": "Public domain",
-      "restrictions": "trademarked",
       "provider": "Wikimedia Commons",
-      "rightsSource": "https://commons.wikimedia.org/wiki/File:HBO_logo.svg",
-      "identityEvidence": "The Commons file identifies the mark associated with Westworld."
+      "source": "https://commons.wikimedia.org/wiki/File:Westworld_(TV_series)_title_logo.jpg",
+      "identity": "Westworld",
+      "identityEvidence": "Commons identifies the title mark from HBO’s official Westworld teaser and classifies the lettering and simple geometry as public domain.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Westworld_(TV_series)_title_logo.jpg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "HBO Channel (YouTube)",
+      "reviewed": "2026-12-04",
+      "file": "Westworld (TV series) title logo.jpg",
+      "restrictions": "trademarked"
     },
     "Gojek": {
       "file": "Gojek logo 2022.svg",
@@ -2610,19 +2611,6 @@
       "provider": "Wikimedia Commons",
       "rightsSource": "https://commons.wikimedia.org/wiki/File:U.S._Bancorp_logo.svg",
       "identityEvidence": "The Commons file identifies the mark associated with U.S. Bancorp."
-    },
-    "European Olympic Committees": {
-      "file": "European Olympic Committees (wordmark).svg",
-      "source": "https://commons.wikimedia.org/wiki/File:European_Olympic_Committees_(wordmark).svg",
-      "credit": "This vector image includes elements that have been taken or adapted from this file:",
-      "license": "Public domain",
-      "reviewed": "2026-12-04",
-      "identity": "European Olympic Committees",
-      "reuseBasis": "Public domain",
-      "restrictions": "trademarked",
-      "provider": "Wikimedia Commons",
-      "rightsSource": "https://commons.wikimedia.org/wiki/File:European_Olympic_Committees_(wordmark).svg",
-      "identityEvidence": "The Commons file identifies the mark associated with European Olympic Committees."
     },
     "Neste": {
       "file": "Neste logo.png",
@@ -5556,8 +5544,9 @@
       "portraitQuery": "Jan Lehmann",
       "logoQuery": "European Olympic Committees",
       "portraitStatus": "pending",
-      "logoStatus": "source-reviewed",
-      "portraitReviewNote": "This portrait depicts the Berlin SPD politician, rather than the European Olympic Committees executive."
+      "logoStatus": "pending",
+      "portraitReviewNote": "This portrait depicts the Berlin SPD politician, rather than the European Olympic Committees executive.",
+      "logoReviewNote": "The emblem contains Olympic rings and the rights available for this independent profile gallery could not be verified."
     },
     {
       "id": 259,
@@ -6199,9 +6188,22 @@
     },
     {
       "kind": "logos",
+      "key": "European Olympic Committees",
+      "reason": "The emblem contains Olympic rings and the rights available for this independent profile gallery could not be verified.",
+      "file": "European Olympic Committees (wordmark).svg",
+      "source": "https://www.eurolympic.org/legal-notice/"
+    },
+    {
+      "kind": "logos",
       "key": "Harvard University",
       "reason": "Harvard’s identity policy requires express permission from the university for third-party logo use.",
       "source": "https://commshub.fas.harvard.edu/use-name"
+    },
+    {
+      "kind": "logos",
+      "key": "European Olympic Committees",
+      "reason": "The emblem contains Olympic rings and the rights available for this independent profile gallery could not be verified.",
+      "source": "https://www.eurolympic.org/legal-notice/"
     },
     {
       "kind": "logos",

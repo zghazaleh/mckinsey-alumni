@@ -20,7 +20,7 @@ const PEOPLE = raw as Person[];
 
 /* Only assets with reviewed reuse terms and a local copy can reach the gallery. */
 import manifest from "./editorial-media.json";
-type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; source: string; identity: string; restrictions?: string; uncropped?: boolean; croppedFromSource?: boolean; detailOnly?: boolean };
+type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; source: string; identity: string; restrictions?: string; uncropped?: boolean; croppedFromSource?: boolean; detailOnly?: boolean; darkBackground?: boolean };
 const portraits = manifest.portraits as Record<string, MediaAsset | undefined>;
 const logos = manifest.logos as Record<string, MediaAsset | undefined>;
 const cached = import.meta.glob("./media-cache/*.json", { eager: true, import: "default" }) as Record<string, { data: string }>;
@@ -52,7 +52,12 @@ function EditorialImage({ asset, alt, className }: { asset: MediaAsset; alt: str
   const [failed, setFailed] = useState(false);
   const src = assetUrl(asset);
   if (failed || !src) return null;
-  return <img src={src} alt={alt} className={className} style={asset.detailOnly ? { objectFit: "contain", width: 124, height: "auto" } : asset.uncropped ? { objectFit: "contain" } : undefined} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
+  return <img src={src} alt={alt} className={className} style={{
+    objectFit: asset.uncropped ? "contain" : undefined,
+    width: asset.detailOnly ? 124 : undefined,
+    height: asset.detailOnly ? "auto" : undefined,
+    backgroundColor: asset.darkBackground ? "#242424" : undefined,
+  }} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
 }
 
 function MediaCredits({ p }: { p: Person }) {

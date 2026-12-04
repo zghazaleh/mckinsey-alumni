@@ -4059,39 +4059,6 @@
     "rightsRechecked": "2026-12-04"
   },
   {
-    "file": "HBO logo.svg",
-    "status": "cached",
-    "bytes": 4900,
-    "sha256": "d56e6bd54faf2d828dd016930d47e499dcd2306bccd7ea2b108eadc9fc27754f",
-    "metadata": {
-      "file": "HBO logo.svg",
-      "resolved": "HBO logo.svg",
-      "source": "https://commons.wikimedia.org/wiki/File:HBO_logo.svg",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/500px-HBO_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/HBO_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "mime": "image/svg+xml",
-      "width": 512,
-      "height": 211,
-      "originalBytes": 3176,
-      "credit": "Gerard Huerta",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "usage": "Public domain",
-      "restrictions": "trademarked",
-      "description": "This is the American/international logo for the cable television service HBO. The original version of this logo was introduced early in the service's existence—in 1975—and this slightly-modified iteration, with the letter \"O\" moved a little to the right, has been used since 1980.",
-      "categories": [
-        "1980 in television",
-        "Black logos with transparent background",
-        "SVG logos of HBO",
-        "SVG logos of Warner Bros. Discovery",
-        "SVG logos of television channels"
-      ],
-      "commonsPageId": 4668353,
-      "commonsRevisionDate": "2026-11-16T07:34:21Z"
-    },
-    "rightsRechecked": "2026-12-04"
-  },
-  {
     "file": "Gojek logo 2022.svg",
     "status": "cached",
     "bytes": 10943,
@@ -5413,35 +5380,6 @@
     "rightsRechecked": "2026-12-04"
   },
   {
-    "file": "European Olympic Committees (wordmark).svg",
-    "status": "cached",
-    "bytes": 29124,
-    "sha256": "8784b25acd5139fde143034a05c34e1aed2fed5f1eddde45e2e557daa9f91c18",
-    "metadata": {
-      "file": "European Olympic Committees (wordmark).svg",
-      "resolved": "European Olympic Committees (wordmark).svg",
-      "source": "https://commons.wikimedia.org/wiki/File:European_Olympic_Committees_(wordmark).svg",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/European_Olympic_Committees_%28wordmark%29.svg/500px-European_Olympic_Committees_%28wordmark%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/European_Olympic_Committees_%28wordmark%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-      "mime": "image/svg+xml",
-      "width": 210,
-      "height": 143,
-      "originalBytes": 12014,
-      "credit": "This vector image includes elements that have been taken or adapted from this file:",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "usage": "Public domain",
-      "restrictions": "trademarked",
-      "description": "Wordmark of the European Olympic Committees",
-      "categories": [
-        "European Olympic Committees logos"
-      ],
-      "commonsPageId": 100305536,
-      "commonsRevisionDate": "2026-06-20T19:47:33Z"
-    },
-    "rightsRechecked": "2026-12-04"
-  },
-  {
     "file": "Neste logo.png",
     "status": "cached",
     "bytes": 7786,
@@ -6400,6 +6338,31 @@
       "height": 657,
       "commonsPageId": 21115826,
       "commonsRevisionDate": "2026-01-16T17:25:20Z"
+    }
+  },
+  {
+    "file": "Westworld (TV series) title logo.jpg",
+    "status": "cached",
+    "bytes": 63399,
+    "sha256": "46e3e0ef76e0ffc17f4f9a5546eb3a91f3393d4bae340649fa363105a45c117c",
+    "rightsRechecked": "2026-12-04",
+    "metadata": {
+      "provider": "Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Westworld_(TV_series)_title_logo.jpg",
+      "identity": "Westworld",
+      "identityEvidence": "Commons identifies the title mark from HBO’s official Westworld teaser and classifies the lettering and simple geometry as public domain.",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Westworld_(TV_series)_title_logo.jpg",
+      "license": "Public domain",
+      "reuseBasis": "Public domain",
+      "credit": "HBO Channel (YouTube)",
+      "reviewed": "2026-12-04",
+      "file": "Westworld (TV series) title logo.jpg",
+      "restrictions": "trademarked",
+      "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Westworld_%28TV_series%29_title_logo.jpg/500px-Westworld_%28TV_series%29_title_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 363,
+      "height": 300,
+      "commonsPageId": 49340441,
+      "commonsRevisionDate": "2025-07-11T15:44:58Z"
     }
   },
   {
