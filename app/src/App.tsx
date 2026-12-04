@@ -116,7 +116,7 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
   const [hh, setHh] = useState(480);
   const posRef = useRef(0);
   const anim = useRef(0);
-  const drag = useRef<{ id: number; x: number; y: number; p: number; moved: boolean; t: number; lx: number; v: number } | null>(null);
+  const drag = useRef<{ id: number; card: number | null; x: number; y: number; p: number; moved: boolean; t: number; lx: number; v: number } | null>(null);
   const suppressClick = useRef(false);
   const wheelT = useRef(0);
   const max = Math.max(items.length - 1, 0);
@@ -161,7 +161,8 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
     suppressClick.current = false;
     cancelAnimationFrame(anim.current);
     window.clearTimeout(wheelT.current);
-    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, p: posRef.current, moved: false, t: performance.now(), lx: e.clientX, v: 0 };
+    const target = (e.target as Element).closest("button[data-i]");
+    drag.current = { id: e.pointerId, card: target ? Number(target.getAttribute("data-i")) : null, x: e.clientX, y: e.clientY, p: posRef.current, moved: false, t: performance.now(), lx: e.clientX, v: 0 };
   };
   const move = (e: React.PointerEvent) => {
     const d = drag.current; if (!d || d.id !== e.pointerId) return;
@@ -180,7 +181,12 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
   const up = (e: React.PointerEvent) => {
     const d = drag.current; if (!d || d.id !== e.pointerId) return;
     drag.current = null;
-    if (d.moved) { suppressClick.current = true; glide(posRef.current - (performance.now() - d.t < 100 ? d.v * 2.2 : 0)); }
+    if (d.moved) { suppressClick.current = true; glide(posRef.current - (performance.now() - d.t < 100 ? d.v * 2.2 : 0)); return; }
+    if (e.pointerType === "touch" && d.card !== null && items[d.card] && Math.hypot(e.clientX-d.x,e.clientY-d.y) <= 9) {
+      suppressClick.current = true;
+      glide(d.card);
+      onOpen(items[d.card]);
+    }
   };
   const cancel = () => { if (drag.current) { suppressClick.current = true; drag.current = null; glide(posRef.current); } };
   const activate = (e: React.MouseEvent<HTMLButtonElement>, i: number) => {
@@ -201,7 +207,7 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div ref={stage} role="group" aria-roledescription="carousel" aria-label="Alumni cards" tabIndex={0}
-        onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={cancel} onLostPointerCapture={cancel} onPointerLeave={() => { if (drag.current && !drag.current.moved) cancel(); }} onDragStart={(e) => e.preventDefault()}
+        onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={cancel} onLostPointerCapture={(e) => { if (e.target === e.currentTarget) cancel(); }} onPointerLeave={(e) => { if (e.pointerType === "mouse" && drag.current && !drag.current.moved) cancel(); }} onDragStart={(e) => e.preventDefault()}
         onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); glide(cur + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); glide(cur - 1); } if ((e.key === "Enter" || e.key === " ") && e.target === e.currentTarget && here) { e.preventDefault(); onOpen(here); } }}
         className="relative min-h-0 flex-1 cursor-grab select-none overflow-hidden outline-none active:cursor-grabbing focus-visible:ring-1 focus-visible:ring-white/40"
         style={{ touchAction: "pan-y", minHeight: 300 }}>
