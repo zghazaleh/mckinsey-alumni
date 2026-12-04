@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* One visual world, by choice: near-black gallery wall, one grotesk, vivid light-streak cards.
+   Layout idea: a deck of name cards riding an arc; swipe to browse, tap the centre card to open. */
+@layer base {
+  :root, .dark {
+    --background: 0 0% 6.5%;
+    --foreground: 0 0% 95%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 0 0% 9%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 0 0% 95%;
+    --primary-foreground: 0 0% 7%;
+    --secondary: 0 0% 14%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 240 3% 62%;
+    --accent: 0 0% 16%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 5 100% 68%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 22%;
+    --ring: 0 0% 95%;
+    --radius: 0.5rem;
+    --pol: #5b8cff; --corp: #1fd6b6; --fin: #a37bff; --found: #ff7a3d; --ideas: #ff4f9a; --cult: #c6e23a;
+    color-scheme: dark;
+  }
+  * { @apply border-border; }
+  html, body, #root { margin: 0; height: 100%; }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Host Grotesk", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .font-display { font-family: "Host Grotesk", "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.025em; }
+  .font-mono { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+  .flag { font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+  .no-bar { scrollbar-width: none; }
+  .no-bar::-webkit-scrollbar { display: none; }
+  @keyframes rise { from { opacity: 0; transform: translateY(24px); } }
+  .rise { animation: rise 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+}
