@@ -1,0 +1,1806 @@
+{
+  "reviewed": "2026-12-04",
+  "baselineCommit": "d040530fc09b394aff128942d3059bf0ff9f8855",
+  "excludedCandidates": [
+    {
+      "name": "Clayton Christensen",
+      "reason": "Harvard biographies document work at Boston Consulting Group; McKinsey publications featuring his work do not establish employment.",
+      "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8470FB43BA88618B3CF186B15E819BBD/S0007680500070744a.pdf/div-class-title-bhr-volume-67-issue-4-cover-and-front-matter-div.pdf#page=8"
+    },
+    {
+      "name": "Nadia Fettah Alaoui",
+      "reason": "The prospectus documents earlier employment at Arthur Andersen, and the McKinsey interview is evidence of an interview rather than employment.",
+      "source": "https://ocpsiteprodsa.blob.core.windows.net/media/2025-04/OCP%20Eurobond%202025-%20Prospectus.pdf#page=185"
+    },
+    {
+      "name": "Acha Leke",
+      "reason": "Listed as an active McKinsey senior partner on the firm’s public profile.",
+      "source": "https://www.mckinsey.com/our-people/acha-leke"
+    }
+  ],
+  "records": [
+    {
+      "id": 0,
+      "name": "Kyriakos Mitsotakis",
+      "disposition": "published",
+      "sources": [
+        "https://govpresidency.gov.gr/%CF%80%CF%81%CF%89%CE%B8%CF%85%CF%80%CE%BF%CF%85%CF%81%CE%B3%CF%8C%CF%82/%CF%80%CF%81%CF%89%CE%B8%CF%85%CF%80%CE%BF%CF%85%CF%81%CE%B3%CF%8C%CF%82-%CE%B2%CE%B9%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%B9%CE%BA%CF%8C/",
+        "https://www.primeminister.gr/en/the-prime-minister/kyriakos-mitsotakis"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1997) was superseded by documented employment periods or withheld where timing was unclear.",
+        "The earlier text implied uninterrupted service since 2019. The new display uses the documented office title and omits continuous tenure."
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Pete Buttigieg",
+      "disposition": "published",
+      "sources": [
+        "https://www.commerce.senate.gov/wp-content/uploads/media/doc/Pete%20Buttigieg%20117th%20Congress%20Questionnaire_Redacted.pdf",
+        "https://www.simonandschuster.com/authors/Pete-Buttigieg/178579648"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Bobby Jindal",
+      "disposition": "published",
+      "sources": [
+        "https://www.nga.org/governor/bobby-jindal/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1995) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Tom Cotton",
+      "disposition": "published",
+      "sources": [
+        "https://www.cotton.senate.gov/about-tom/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2011) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Susan Rice",
+      "disposition": "published",
+      "sources": [
+        "https://history.stanford.edu/people/susan-rice"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1992) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Naheed Nenshi",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-in-the-news/2024-06-05",
+        "https://www.islam.museum/en/person/naheed-nenshi/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1998) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sylvia Mathews Burwell",
+      "disposition": "published",
+      "sources": [
+        "https://millercenter.org/president/obama/essays/burwell-health-human-services"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1992) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Dave McCormick",
+      "disposition": "published",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/949968/000095012803000372/j9926001e10vk.txt",
+        "https://www.mccormick.senate.gov/about/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1999) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Greg Hunt",
+      "disposition": "published",
+      "sources": [
+        "https://www.aph.gov.au/Senators_and_Members/Parliamentarian?MPID=00AMV"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Parit Wacharasindhu",
+      "disposition": "published",
+      "sources": [
+        "https://election66.moveforwardparty.org/member/partylist_34",
+        "https://www.thaipbsworld.com/profiles/meet-parit-wacharasindhu%2C-the-oxford-educated-mp-leading-thailand%E2%80%99s-charter-change"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "William Hague",
+      "disposition": "published",
+      "sources": [
+        "https://www.gov.uk/government/people/william-hague"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1988) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Toshimitsu Motegi",
+      "disposition": "published",
+      "sources": [
+        "https://www.mofa.go.jp/about/hq/profile/pagewe_000001_00001.html"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Corrado Passera",
+      "disposition": "published",
+      "sources": [
+        "https://www.gruppomps.it/corporate-governance/consiglio-di-amministrazione/corrado-passera.html"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Wopke Hoekstra",
+      "disposition": "published",
+      "sources": [
+        "https://hearings.elections.europa.eu/documents/hoekstra/hoekstra_cv_en.pdf#page=1",
+        "https://climate.ec.europa.eu/areas-action/international-action-climate-change/global-climate-action/eu-cop31/wopke-hoekstra_en"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (Netherlands) with no country assignment pending evidence about the featured work."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Jayant Sinha",
+      "disposition": "published",
+      "sources": [
+        "https://www.lse.ac.uk/global-school-of-sustainability/people/jayant-sinha",
+        "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=146862"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2004) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Dominic Barton",
+      "disposition": "published",
+      "sources": [
+        "https://www.pm.gc.ca/en/news/backgrounders/2026/08/31/dominic-barton",
+        "https://www.mcgill.ca/maxbellschool/our-people/advisory-board/past-advisory-board-members/dominic-barton"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2018) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Isobel Coleman",
+      "disposition": "published",
+      "sources": [
+        "https://cdn.cfr.org/sites/default/files/pdf/Bio_Isobel%20Coleman.pdf#page=1",
+        "https://live.worldbank.org/en/experts/i/isobel-coleman"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2002) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Sundar Pichai",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-in-the-news/2024-06-05",
+        "https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2004) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Sheryl Sandberg",
+      "disposition": "published",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1326801/000132680122000043/meta2022definitiveproxysta.htm",
+        "https://about.fb.com/news/2022/06/mark-zuckerberg-note/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1996) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Jørgen Vig Knudstorp",
+      "disposition": "published",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/320187/000032018725000048/nke-20250717.htm"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 20,
+      "name": "John Malone",
+      "disposition": "published",
+      "sources": [
+        "https://www.libertyglobal.com/about/leadership/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Kevin Sharer",
+      "disposition": "published",
+      "sources": [
+        "https://mdstudentsorgs.healthsciences.ucla.edu/people/kevin-sharer"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1984) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Sarah Friar",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-in-the-news/2024-06-05",
+        "https://openai.com/index/openai-welcomes-cfo-cpo/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The earlier text treated South Africa as the starting office. The alumni roster gives the London term, which the new display lists without extrapolating the broader career."
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Joey Wat",
+      "disposition": "published",
+      "sources": [
+        "https://www.hkubs.hku.hk/sc/people/joey-wat/",
+        "https://ir.yumchina.com/management/joey-wat/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Delphine Arnault",
+      "disposition": "published",
+      "sources": [
+        "https://www.lvmh.com/en/our-group/governance/delphine-arnault/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2000) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 25,
+      "name": "James McNerney",
+      "disposition": "published",
+      "sources": [
+        "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/boeing-founders-and-executives.pdf#page=11"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1982) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Frank Appel",
+      "disposition": "published",
+      "sources": [
+        "https://www.telekom.com/en/about-us/corporate-governance/supervisory-board/profile-dr-frank-appel"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Vas Narasimhan",
+      "disposition": "published",
+      "sources": [
+        "https://www.novartis.com/sites/novartis_com/files/novartis-20-f-2018.pdf#page=194",
+        "https://www.novartis.com/about/executive-committee/vasant-narasimhan"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2005) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Helmut Panke",
+      "disposition": "published",
+      "sources": [
+        "https://www.press.bmwgroup.com/usa/article/detail/T0022119EN_US/bio-for-dr-panke?language=en_US"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Thomas Kurian",
+      "disposition": "published",
+      "sources": [
+        "https://www.googlecloudpresscorner.com/thomas-kurian?pagetemplate=popup"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1996) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Lou Gerstner",
+      "disposition": "published",
+      "sources": [
+        "https://www.ibm.com/history/louis-gerstner",
+        "https://newsroom.ibm.com/2025-12-28-Remembering-Lou-Gerstner"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1977) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Hubert Joly",
+      "disposition": "published",
+      "sources": [
+        "https://www.jnj.com/leadership/hubert-joly"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1996) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Ian Davis",
+      "disposition": "published",
+      "sources": [
+        "https://www.gov.uk/government/people/ian-davis"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2010) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Greg Case",
+      "disposition": "published",
+      "sources": [
+        "https://www.aon.com/en/about/leadership-and-governance/greg-case-profile"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (United States) with no country assignment pending evidence about the featured work.",
+        "The former directory's exit year (2005) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Vittorio Colao",
+      "disposition": "published",
+      "sources": [
+        "https://presidenza.governo.it/AmministrazioneTrasparente/Organizzazione/OrganiIndirizzoPolitico/GovernoDraghi/Min_Colao/Colao_curriculum.pdf#page=1",
+        "https://www.generalatlantic.com/media-article/vittorio-colao-joins-general-atlantic-as-special-advisor/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (Italy) with United Kingdom for the featured work.",
+        "The former directory's exit year (1996) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Jane Fraser",
+      "disposition": "published",
+      "sources": [
+        "https://www.citigroup.com/global/about-us/leadership/jane-fraser"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2004) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 36,
+      "name": "James Gorman",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-in-the-news/2024-10-october-top-headlines",
+        "https://thewaltdisneycompany.com/leadership/james-p-gorman/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The alumni record supports multiple terms across Melbourne and New York. The Disney biography separates Gorman’s Morgan Stanley CEO term from his later chair service."
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Oliver Bäte",
+      "disposition": "published",
+      "sources": [
+        "https://www.allianz.com/en/about-us/corporate-management/board-of-management/members.html"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2007) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Peter Sands",
+      "disposition": "published",
+      "sources": [
+        "https://milkeninstitute.org/events/global-conference-2023/speakers/peter-sands"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2002) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Adair Turner",
+      "disposition": "published",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/books/NBK367972/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1995) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Peter Wuffli",
+      "disposition": "published",
+      "sources": [
+        "https://www.sygnum.com/team/board/peter-wuffli/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1994) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Tidjane Thiam",
+      "disposition": "published",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1838987/000095010321000279/filename1.htm",
+        "https://www.olympics.com/cio/monsieur-tidjane-thiam"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (Côte d’Ivoire) with Switzerland for the featured work.",
+        "The former directory's exit year (1994) was superseded by documented employment periods or withheld where timing was unclear.",
+        "Credit Suisse is the featured role, so the geographic label now refers to Switzerland. The old McKinsey range omitted the later return documented in corporate biographies."
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Mario Greco",
+      "disposition": "published",
+      "sources": [
+        "https://www.zurich.com/about-us/corporate-governance/mario-greco"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1994) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Stephen Green",
+      "disposition": "published",
+      "sources": [
+        "https://bishopradfordtrust.org.uk/team/lord-stephen-green/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Howard Davies",
+      "disposition": "published",
+      "sources": [
+        "https://www.mlp.com/people/leadership/sir-howard-davies/",
+        "https://investors.natwestgroup.com/~/media/Files/R/RBS-IR-V2/documents/agm-display-documents/12-natwest-lts-final-version.pdf#page=16"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1987) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Roelof Botha",
+      "disposition": "published",
+      "sources": [
+        "https://www.gsb.stanford.edu/alumni/news/catalyst/roelof-botha-mba-00",
+        "https://www.axios.com/2025/11/04/sequoia-capital-roelof-botha-pat-grady-alfred-lin"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1998) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Tony Xu",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Tan Hooi Ling",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns",
+        "https://investors.grab.com/news-and-events/news-details/2021/Grab-the-Leading-Superapp-for-Deliveries-Mobility-and-Financial-Services-in-Southeast-Asia-Plans-to-Go-Public-in-Partnership-with-Altimeter/default.aspx"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "The former directory's exit year (2009) was superseded by documented employment periods or withheld where timing was unclear.",
+        "The IPO-era rounding was replaced by the announced $39.6 billion SPAC equity value from Grab."
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Naveen Tewari",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "Replaced the legacy country label (India) with no country assignment pending evidence about the featured work.",
+        "The former directory's exit year (2003) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 49,
+      "name": "David Sacks",
+      "disposition": "published",
+      "sources": [
+        "https://techcrunch.com/2014/12/10/zenefits-david-sacks/",
+        "https://www.law.uchicago.edu/recordings/fireside-chat-david-sacks-98-founder-and-ceo-yammer",
+        "https://news.microsoft.com/source/2012/06/26/microsoft-to-acquire-yammer"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1999) was superseded by documented employment periods or withheld where timing was unclear.",
+        "Replaced the open-ended White House role with the founding role corroborated by the University of Chicago. The acquisition figure is sourced to Microsoft’s announcement."
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Robert Reffkin",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Mudassir Sheikha",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/middle-east-and-africa-unicorns",
+        "https://investor.uber.com/news-events/news/press-release-details/2020/Uber-Completes-Acquisition-of-Careem/default.aspx"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "The Uber deal closed in January 2020. The $3.1 billion figure is identified as acquisition consideration."
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Magnus Olsson",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/middle-east-and-africa-unicorns",
+        "https://investor.uber.com/news-events/news/press-release-details/2020/Uber-Completes-Acquisition-of-Careem/default.aspx"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "The Uber deal closed in January 2020. The $3.1 billion figure is identified as acquisition consideration."
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Imran Amed",
+      "disposition": "published",
+      "sources": [
+        "https://www.businessoffashion.com/imran-amed/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2006) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Tomoko Namba",
+      "disposition": "published",
+      "sources": [
+        "https://www.f-rei.go.jp/english/institution/chairman-advisor.html",
+        "https://dena.com/intl/company/officer.html"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Tom Peters",
+      "disposition": "published",
+      "sources": [
+        "https://tompeters.com/about/toms-bio/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (United States) with no country assignment pending evidence about the featured work.",
+        "The former directory's exit year (1981) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Kenichi Ohmae",
+      "disposition": "published",
+      "sources": [
+        "https://www.kohmae.com/en/profile/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (Japan) with no country assignment pending evidence about the featured work.",
+        "The former directory's exit year (1995) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Bill Drayton",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2025-06-the-right-to-give-entrepreneurial-leadership-in-a-changing-world",
+        "https://www.ashoka.org/en-us/people/bill-drayton"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1977) was superseded by documented employment periods or withheld where timing was unclear.",
+        "McKinsey’s alumni interview lists two New York stints, 1970–77 and 1982–89."
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Tjada D'Oyen McKenna",
+      "disposition": "published",
+      "sources": [
+        "https://www.mercycorps.org/en-gb/blog/new-ceo-qa",
+        "https://nigeria.mercycorps.org/press-room/media-resources/tjada-doyen-mckenna",
+        "https://nigeria.mercycorps.org/press-room/releases/Introducing-Prosper-Global",
+        "https://www.mercycorps.org/press-room/releases/mercy-corps-ceo-named-2025-best-leader"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1998) was superseded by documented employment periods or withheld where timing was unclear.",
+        "Updated the organization name to Prosper Global based on the organization’s September 2026 rebrand."
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Chelsea Clinton",
+      "disposition": "published",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1800227/000110465925045049/tm252484-2_def14a.htm",
+        "https://www.publichealth.columbia.edu/profile/chelsea-clinton-phd",
+        "https://ncwit.org/profile/chelsea-clinton/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them."
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Brett Wigdortz",
+      "disposition": "published",
+      "sources": [
+        "https://www.hachette.co.uk/contributor/brett-wigdortz/",
+        "https://teachforall.org/emeritus-director/brett-wigdortz"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2002) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Angela Duckworth",
+      "disposition": "published",
+      "sources": [
+        "https://www.gallup.com/seniorscientists/694886/angela-duckworth.aspx",
+        "https://www.gse.upenn.edu/faculty/angela-duckworth"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1997) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Anand Giridharadas",
+      "disposition": "published",
+      "sources": [
+        "https://ritholtz.com/2024/05/transcript-anand-giridharadas/",
+        "https://us.macmillan.com/author/anandgiridharadas/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (United States) with no country assignment pending evidence about the featured work.",
+        "The former directory's exit year (2005) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Mohsin Hamid",
+      "disposition": "published",
+      "sources": [
+        "https://www.designweek.co.uk/issues/8-november-2007/profile-mohsin-hamid/",
+        "https://www.mohsinhamid.com/about.html"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "Replaced the legacy country label (Pakistan) with no country assignment pending evidence about the featured work.",
+        "The former directory's exit year (2001) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Lisa Joy",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/how-lisa-joys-leap-of-faith-led-to-one-of-2016s-biggest-tv-hits"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2004) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Josh Singer",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2025-03-meet-grammy-winner-and-former-partner-chandrika-tandon"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (1996) was superseded by documented employment periods or withheld where timing was unclear.",
+        "The alumni award feature provides the New York dates and verifies the Spotlight original-screenplay award."
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Jason Wright",
+      "disposition": "published",
+      "sources": [
+        "https://www.chicagobooth.edu/alumni/distinguished-alumni-award/honorees/jason-wright",
+        "https://www.commitfoundation.org/insights-resources/news/jason-wright-joins-the-commit-foundation-board-of-directors/"
+      ],
+      "notes": [
+        "Rebuilt the affiliation and featured role from cited evidence. Legacy tenure, biography, and valuation details were dropped wherever the cited material did not establish them.",
+        "The former directory's exit year (2020) was superseded by documented employment periods or withheld where timing was unclear."
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Roman Itskovich",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://www.at-bay.com/about/"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Sterling Anderson",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/may/0512-GM-names-Sterling-Anderson-chief-product-officer.html"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Neil Kumar",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Conway Teng",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Saheb Sabharwal",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Florian Otto",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Rizwan Koita",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://eqtgroup.com/about/current-portfolio/citius-tech"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Jean Drouin",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Andrew D'Souza",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Jeff Kolovson",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Nigel Eccles",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://flutter.com/media/41ia4s4e/fanduel-acquisition-2020-investor-presentation.pdf#page=4"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "Flutter reported $4.175 billion for the purchase of a 37.2% interest. The reported whole-company value is not presented as purchase consideration."
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Jai Shekhawat",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Cesar Carvalho",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://wellhub.com/en-us/blog/press-releases/welcome-wellhub-a-note-from-our-cmo/"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "Featured geography now follows the 2023 headquarters reported for Gympass, replacing Brazil.",
+        "Replaced the legacy country label (Brazil) with United States for the featured work."
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Assaf Wand",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Allon Bloch",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Josh Goldman",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 83,
+      "name": "Arif Nathoo",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Bob Kocher",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Simon Glinsky",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "The source supports a launch role. Withheld the Match Group IPO figure, which is for a different entity."
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Mario Schlosser",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Patrick Quigley",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Ikenna Okezie",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Steve Abernethy",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://www.allstateinvestors.com/news-releases/news-release-details/allstate-closes-acquisition-squaretrade"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Ahmed Khaishgi",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://www.allstateinvestors.com/news-releases/news-release-details/allstate-closes-acquisition-squaretrade"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Hans Robertson",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Oren Shoval",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 93,
+      "name": "Brett Huneycutt",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Michael Katchen",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Oliver Kharraz",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Cyrus Massoumi",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Joshua Hoffman",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://www.sec.gov/Archives/edgar/data/1830214/000119312522264928/d413226dex991.htm"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Kelsey Szot",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "The source lists this person in an editorial note. The entry does not establish an applicable valuation or headline unicorn milestone.",
+        "Replaced the legacy country label (United States) with no country assignment pending evidence about the featured work."
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Jeff Elton",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns",
+        "https://www.concertai.com/news/concertai-announces-leadership-transition-to-accelerate-ai-innovation-and-growth"
+      ],
+      "notes": [
+        "The source lists this person in an editorial note. The entry does not establish an applicable valuation or headline unicorn milestone.",
+        "Replaced the legacy country label (United States) with no country assignment pending evidence about the featured work.",
+        "ConcertAI identifies Elton as its founding CEO and documents his succession. The public card uses that narrower title."
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Godard Abel",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/north-america-unicorns"
+      ],
+      "notes": [
+        "The source lists this person in an editorial note. The entry does not establish an applicable valuation or headline unicorn milestone.",
+        "Replaced the legacy country label (United States) with no country assignment pending evidence about the featured work."
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Leigh Jasper",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Yada Piyajomkwan",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Vikram Chopra",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Rohit Chennamaneni",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Sophie Kim",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Max Bittner",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "Withheld an estimate of Lazada’s whole-company valuation from the acquisition, since it is not a verified purchase price."
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Shan He",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Ananth Narayanan",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Ruchi Kalra",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Asish Mohapatra",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Dhaval Shah",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Jaydeep Barman",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Deepak Garg",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Gazal Kalra",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Prashant Tandon",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Naiyya Saggi",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns",
+        "https://drive.altiusinvestech.com/docs/AnnualReports/PharmEasy%20/API_Holdings_One_Pager.pdf#page=1"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 117,
+      "name": "Vaibhav Gupta",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Kavitha Subramanian",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Amrit Acharya",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/asia-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Carlos García",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/latin-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Loreanne García",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/latin-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Renato Andrade",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/latin-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 123,
+      "name": "Guilherme Nosralla",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/latin-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Andrés Bilbao",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/latin-america-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Adeyemi Ajao",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns",
+        "https://base10.vc/team/adeyemi-ajao/"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "Excluded from founder counts. The source distinguishes backing at formation from establishing the company.",
+        "Cabify role revised from co-founder to founding investor."
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Nikita Fahrenholz",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Matt Robinson",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Hiroki Takeuchi",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Marco Pescarmona",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Aude Guo",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Clément Ray",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Felipe Navío",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Steven Mendel",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Caspar Coppetti",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Jeppe Rindom",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 136,
+      "name": "Alexandre Prot",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Frank Freund",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Tamaz Georgadze",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 139,
+      "name": "Michael Stephan",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Oliver Dlugosch",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 141,
+      "name": "Mato Peric",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns",
+        "https://de.scalable.capital/ueber-uns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type.",
+        "Excluded from founder counts. The source distinguishes backing at formation from establishing the company.",
+        "Scalable Capital role revised from co-founder to founding investor."
+      ]
+    },
+    {
+      "id": 142,
+      "name": "Ron Levin",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Akin Babayigit",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 144,
+      "name": "Geoffroy Guigou",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Luca Ferrari",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns"
+      ],
+      "notes": [
+        "The source lists this person in an editorial note. The entry does not establish an applicable valuation or headline unicorn milestone.",
+        "Replaced the legacy country label (Italy) with no country assignment pending evidence about the featured work."
+      ]
+    },
+    {
+      "id": 146,
+      "name": "Sven Schütt",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/europe-unicorns",
+        "https://news.iu-group.com/empowering-people-to-grow--with-high-quality-future-ready-education-for-everyone/",
+        "https://www.mckinsey.com/industries/education/our-insights/education-for-all-an-interview-with-dr-sven-schutt"
+      ],
+      "notes": [
+        "The source names Sven Schütt in connection with IU Group without identifying him as founder. The unsupported co-founder label was withdrawn.",
+        "IU Group documents an executive role. The founder attribution lacked support and was removed."
+      ]
+    },
+    {
+      "id": 147,
+      "name": "Amir Schlachet",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/middle-east-and-africa-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Jeremy Hodara",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/middle-east-and-africa-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    },
+    {
+      "id": 149,
+      "name": "Sacha Poignonnec",
+      "disposition": "published",
+      "sources": [
+        "https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns/middle-east-and-africa-unicorns"
+      ],
+      "notes": [
+        "Cited firm tenure and the founder role to the corresponding 2023 cohort entry. Historical figures are presented with their reported date and event type."
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import assert from "node:assert/strict";
 import test from "node:test";
 const people=JSON.parse(await readFile("src/people.json","utf8"));
@@ -22,6 +23,8 @@ test("approved assets have source filenames, credits and reuse metadata",()=>{
   for(const a of [...Object.values(media.portraits),...Object.values(media.logos)]){
     assert.match(a.file,/\.(jpg|jpeg|png|svg|webp)$/i);
     assert.ok(!/[\\/]/.test(a.file));
+    assert.match(a.source, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+    assert.ok(a.identity && a.reuseBasis && !a.restrictions?.includes("insignia"));
     if(a.license.startsWith("CC "))assert.match(a.licenseUrl,/^https:\/\/creativecommons\.org\/licenses\//);
   }
 });
@@ -30,4 +33,20 @@ test("report coverage without equating candidate records with approved media",()
   const logos=people.filter(p=>media.logos[p.org]).length;
   console.log(JSON.stringify({profiles:people.length,portraits,logos,uniqueLogos:Object.keys(media.logos).length,unassignedLogos:media.roster.filter(r=>r.logoStatus==="not-assigned").length}));
   assert.ok(portraits>0&&logos>0);
+});
+
+test("the standalone build can only bundle individually reviewed assets", async () => {
+  const assets = [...Object.values(media.portraits), ...Object.values(media.logos)];
+  const expectedFiles = new Set(assets.map((asset) => asset.file.replaceAll(" ", "_") + ".json"));
+  const cachedFiles = await readdir("src/media-cache");
+  assert.deepEqual(new Set(cachedFiles), expectedFiles);
+  const report = JSON.parse(await readFile("media-download-report.json", "utf8"));
+  const checksums = new Map(report.map((entry) => [entry.file, entry.sha256]));
+  for (const asset of assets) {
+    const file = asset.file.replaceAll(" ", "_") + ".json";
+    const { data } = JSON.parse(await readFile("src/media-cache/" + file, "utf8"));
+    assert.match(data, /^data:image\/(?:png|jpeg|webp|gif);base64,/);
+    const body = Buffer.from(data.split(",", 2)[1], "base64");
+    assert.equal(createHash("sha256").update(body).digest("hex"), checksums.get(asset.file));
+  }
 });

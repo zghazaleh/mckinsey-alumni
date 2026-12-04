@@ -1,11 +1,12 @@
 import {createRequire} from "node:module";
 import assert from "node:assert/strict";
-import {mkdir} from "node:fs/promises";
+import {mkdir, readFile} from "node:fs/promises";
 const require=createRequire(process.env.PLAYWRIGHT_ROOT+"/package.json");
 const {chromium}=require("playwright");
 await mkdir("artifacts",{recursive:true});
 const browser=await chromium.launch({headless:true});
-const url="http://127.0.0.1:4173/gallery.html";
+const url=process.env.GALLERY_URL || "http://127.0.0.1:4173/gallery.html";
+const roster=JSON.parse(await readFile("src/people.json","utf8"));
 const errors=[];
 const ctx=await browser.newContext({viewport:{width:1440,height:900},reducedMotion:"reduce"});
 const desktop=await ctx.newPage();
@@ -16,6 +17,12 @@ const close=async page=>{await page.keyboard.press("Escape");await page.getByRol
 const expectOpen=async(page,name)=>{
   const dialog=page.getByRole("dialog");
   await dialog.waitFor();
+  await page.waitForFunction(() => {
+    const element = document.querySelector('[role="dialog"]');
+    if (!element) return false;
+    const { x, y, width, height } = element.getBoundingClientRect();
+    return element.contains(document.elementFromPoint(x + width / 2, y + height / 2));
+  });
   assert.ok((await dialog.innerText()).includes(name));
   const geometry=await dialog.evaluate(el=>{
     const b=el.getBoundingClientRect();
@@ -61,6 +68,28 @@ await desktop.getByRole("button",{name:"Grid view"}).click();
 const gridCard=desktop.getByRole("button",{name:/Tony Xu,/}).first();
 await gridCard.click();await expectOpen(desktop,"Tony Xu");await close(desktop);
 await desktop.screenshot({path:"artifacts/desktop-grid.png"});
+assert.ok(await desktop.getByText(new RegExp(`The McKinsey Diaspora · ${roster.length} alumni`)).isVisible());
+const search=desktop.getByRole("searchbox");
+await search.fill("Fred Swaniker");
+await desktop.getByRole("button",{name:/Fred Swaniker, Co-founder/}).click();
+await expectOpen(desktop,"Fred Swaniker");
+const details=desktop.getByRole("dialog");
+assert.ok(await details.getByText("McKinsey affiliation").isVisible());
+assert.ok(await details.getByRole("link",{name:"McKinsey archive of the Academy launch"}).isVisible());
+assert.ok(await details.getByRole("link",{name:"African Leadership Academy founders"}).first().isVisible());
+assert.ok(await details.getByAltText("Fred Swaniker").evaluate(image=>image.complete&&image.naturalWidth>0));
+await close(desktop);
+await search.fill("Adeyemi Ajao");
+await desktop.getByRole("button",{name:/Adeyemi Ajao, Founding investor/}).click();
+await expectOpen(desktop,"Adeyemi Ajao");
+assert.equal(await desktop.getByRole("dialog").getByText(/IPO-era valuation/).count(),0);
+await close(desktop);
+await search.fill("Hiroki Takeuchi");
+await desktop.getByRole("button",{name:/Hiroki Takeuchi, Co-founder/}).click();
+await expectOpen(desktop,"Hiroki Takeuchi");
+assert.ok(await desktop.getByRole("dialog").getByText("Reported historical valuation").isVisible());
+await close(desktop);
+
 const mobileCtx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2,reducedMotion:"reduce"});
 const mobile=await mobileCtx.newPage();
 mobile.on("pageerror",e=>errors.push(String(e)));

@@ -1,42 +1,31 @@
 # The McKinsey Diaspora
 
-An interactive gallery of 150 McKinsey alumni: 91 unicorn founders, heads of government, chief executives, and a few unexpected careers. Cards ride an arc; swipe, drag or scroll to browse, tap the centre card for the profile. A grid view and search are included.
+An independent directory of former McKinsey employees working across entrepreneurship, business, government, academia, culture and social impact. Browse the arc or grid, search the full roster, and open a profile to see evidence and image credits.
 
-## Run it
+[Open the public gallery](https://zghazaleh.github.io/mckinsey-alumni/)
+
+## Build and publish
 
 ```bash
 cd app
-pnpm install
-pnpm dev        # local development
-pnpm build      # production build in app/dist/
+pnpm install --frozen-lockfile
+pnpm test:editorial
+pnpm build
+node scripts/standalone.mjs
+cp artifacts/gallery.html ../index.html
+cp artifacts/gallery.html ../docs/index.html
 ```
 
-`index.html` at the repository root is a prebuilt single-file version of the page, so GitHub Pages works from the root of `main`. `docs/index.html` is the same file, for Pages set to the `/docs` folder. The React source lives in `app/`.
+GitHub Pages serves the standalone file from the root of `main`. The identical copy under `docs/` supports Pages deployments from that directory. The two earlier builds remain in [versions](versions/README.md).
 
-Live: https://zghazaleh.github.io/mckinsey-alumni/
+To run the browser checks against the standalone file, serve `app/artifacts` on port 4173 and run `node scripts/browser-test.mjs` from `app/`. Set `PLAYWRIGHT_ROOT` to the absolute path of a package directory with Playwright installed. Set `GALLERY_URL` to check a deployed gallery.
 
-## Earlier versions
+## Editorial records
 
-`versions/` holds two earlier standalone builds of the page. See `versions/README.md`.
+- [Published profiles](app/src/people.json) store links for McKinsey employment, the featured role, location, and each historical company figure. The verification date records the review of the evidence. A dated appointment can remain useful after the person leaves the role.
+- [Baseline audit](app/editorial-audit.json) covers all 150 profiles at commit `d040530`. It records the publication outcome, evidence, and material corrections. The earlier copy remains available in Git history.
+- Location refers to the featured employer, project or jurisdiction. Founder locations from the 2023 cohort describe the headquarters reported in that source. McKinsey office locations and employment periods are separate. Unknown locations, dates and job titles are omitted.
+- The unicorn deck includes founding roles with a documented historical billion-dollar milestone or inclusion in a named historical cohort. The source determines whether a figure is an estimate, acquisition price, stake purchase, or public-listing value. Values belong to the dated event and are not updated market prices.
+- [Image registry](app/src/editorial-media.json) links to each approved file, credits its creator, and records the reuse terms and identity or organization. The acquisition report records cache checksums. Cards use initials or text until approved artwork is available. Logos identify organizations. No endorsement is implied.
 
-## Stack
-
-React, TypeScript, Vite, Tailwind CSS, shadcn/ui, Framer Motion. The arc carousel is written for this project in `app/src/App.tsx`.
-
-## Data
-
-`app/src/people.json` holds the 150 entries.
-
-- Founders, their offices and their years come from McKinsey's 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since.
-- Other entries were checked in December 2026 against Wikipedia biographies and press profiles. Some exit years are estimates, so the page shows only the decade.
-- This is a selection, not a census, and a showcase: it does not cover the firm's controversies.
-
-The gallery includes 63 sourced portraits and 67 organization logos, with credits and fallback artwork. Logos identify organizations and do not imply endorsement. Independent of McKinsey & Company.
-
-## Editorial imagery
-
-The reviewed registry is in `app/src/editorial-media.json`; cached image assets are bundled in the standalone build. The download report records source and license metadata. Run `cd app && pnpm test:media` to validate the registry. The remaining profiles retain abstract artwork.
-
-## Card interaction update
-
-Native card buttons distinguish click/tap from dragging, with keyboard support. The inset portrait preserves the luminous gradient frame and dedicated identity strip. Browser checks cover desktop and mobile Chromium.
+Run `pnpm media:discover` from `app/` to collect new Wikimedia leads for manual review. `pnpm media:download` downloads only entries already in the approved registry. Record and review the source page, rights and local cache before publishing.

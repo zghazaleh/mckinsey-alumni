@@ -6,29 +6,53 @@ import { Badge } from "@/components/ui/badge";
 import * as ProfileDialog from "@radix-ui/react-dialog";
 import raw from "./people.json";
 
+type Source = { url: string; label: string; locator?: string };
+type Period = { start: number; end: number };
 type Person = {
-  id: number; n: string; last: string; s: string; r: string; y: number; dec: string;
-  c: string; cn: string; co: string | null; uni: boolean; val: string | null;
-  role: string; at: string; after: string; org: string;
+  id: number; n: string; last: string; s: string; uni: boolean; org: string;
+  verification: { status: "verified"; date: string };
+  affiliation: { title?: string; offices?: string[]; periods?: Period[]; sources: Source[] };
+  role: { title: string; organization?: string; status: "historical" | "as-reported" | "founding" | "documented"; start?: number; end?: number; asOf?: string; sources: Source[] };
+  geography?: { code: string; country: string; basis: string; detail?: string; sources: Source[] };
+  milestones?: { company: string; figure: string; date: string; kind: string; amount?: number; amountMin?: number; amountMax?: number; currency?: string; sources: Source[] }[];
 };
 const PEOPLE = raw as Person[];
 
-/* Source-reviewed media only. Candidate matches are never rendered automatically. */
+/* Only assets with reviewed reuse terms and a local copy can reach the gallery. */
 import manifest from "./editorial-media.json";
-type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; reviewed: string };
+type MediaAsset = { file: string; credit: string; license: string; licenseUrl?: string; source: string; restrictions?: string };
 const portraits = manifest.portraits as Record<string, MediaAsset | undefined>;
 const logos = manifest.logos as Record<string, MediaAsset | undefined>;
 const cached = import.meta.glob("./media-cache/*.json", { eager: true, import: "default" }) as Record<string, { data: string }>;
+const assetUrl = (a: MediaAsset) => cached["./media-cache/" + a.file.replaceAll(" ", "_") + ".json"]?.data;
 const portrait = (p: Person) => portraits[String(p.id)];
 const logo = (p: Person) => logos[p.org];
-const assetFile = (a: MediaAsset) => encodeURIComponent(a.file.replaceAll(" ", "_"));
-const assetSource = (a: MediaAsset) => "https://commons.wikimedia.org/wiki/File:" + assetFile(a);
-const assetUrl = (a: MediaAsset, width: number) => cached["./media-cache/" + a.file.replaceAll(" ", "_") + ".json"]?.data ?? "https://commons.wikimedia.org/wiki/Special:FilePath/" + assetFile(a) + "?width=" + width;
+const profileCount = PEOPLE.length;
+const countryCount = new Set(PEOPLE.flatMap(p => p.geography ? [p.geography.code] : [])).size;
+const portraitCount = PEOPLE.filter(p => portrait(p)).length;
 
-function EditorialImage({ asset, alt, className, width }: { asset: MediaAsset; alt: string; className: string; width: number }) {
+function Citations({ sources }: { sources: Source[] }) {
+  return <ul className="mt-1 space-y-1 text-xs font-normal text-muted-foreground">
+    {sources.map(source => <li key={source.url + (source.locator ?? "")}>
+      <a href={source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2">{source.label}</a>
+      {source.locator && <span> · {source.locator}</span>}
+    </li>)}
+  </ul>;
+}
+
+const formatPeriod = ({ start, end }: Period) => start === end ? String(start) : `${start}–${end}`;
+function formatDate(value: string) {
+  if (value.length === 4) return value;
+  return new Intl.DateTimeFormat("en", {
+    month: "long", year: "numeric", ...(value.length === 10 ? { day: "numeric" } : {}), timeZone: "UTC",
+  }).format(new Date(value.length === 7 ? value + "-01" : value));
+}
+
+function EditorialImage({ asset, alt, className }: { asset: MediaAsset; alt: string; className: string }) {
   const [failed, setFailed] = useState(false);
-  if (failed) return null;
-  return <img src={assetUrl(asset, width)} alt={alt} className={className} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
+  const src = assetUrl(asset);
+  if (failed || !src) return null;
+  return <img src={src} alt={alt} className={className} loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={() => setFailed(true)} />;
 }
 
 function MediaCredits({ p }: { p: Person }) {
@@ -36,14 +60,14 @@ function MediaCredits({ p }: { p: Person }) {
   if (!items.length) return null;
   return <div className="mt-6 border-t pt-3 text-xs leading-relaxed text-muted-foreground">
     <p className="mb-1 font-medium text-foreground">Image credits</p>
-    {items.map(([label, a]) => <p key={label}>{label}: <a href={assetSource(a)} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · resized and displayed with a crop." : "."}</p>)}
+    {items.map(([label, a]) => <p key={label}>{label}: <a href={a.source} target="_blank" rel="noreferrer" className="underline">{a.credit}</a> · {a.licenseUrl ? <a href={a.licenseUrl} target="_blank" rel="noreferrer" className="underline">{a.license}</a> : a.license}{label === "Portrait" ? " · resized and may be cropped in cards." : "."}{a.restrictions === "trademarked" && " Used to identify the organization."}</p>)}
   </div>;
 }
 
 
 const FIELDS: Record<string, string> = {
   pol: "Politics & diplomacy", corp: "Corporate", fin: "Finance",
-  found: "Founders", ideas: "Ideas & impact", cult: "Culture & sport",
+  found: "Founders", ideas: "Social impact", acad: "Academia & ideas", cult: "Culture & sport",
 };
 const FIELD_KEYS = Object.keys(FIELDS);
 const flag = (c: string) => String.fromCodePoint(...[...c].map((ch) => 127397 + ch.charCodeAt(0)));
@@ -52,9 +76,10 @@ const count = (f: (p: Person) => boolean) => PEOPLE.filter(f).length;
 type Lens = { key: string; label: string; test: (p: Person) => boolean; title: string };
 const LENSES: Lens[] = [
   { key: "uni", label: "Unicorn founders", test: (p) => p.uni, title: "Unicorn founders." },
+  { key: "found", label: "Entrepreneurs", test: (p) => p.s === "found", title: "Entrepreneurs." },
   { key: "gov", label: "Governments", test: (p) => p.s === "pol", title: "Governments." },
   { key: "biz", label: "Corner offices", test: (p) => p.s === "corp" || p.s === "fin", title: "Corner offices." },
-  { key: "odd", label: "Unexpected", test: (p) => p.s === "ideas" || p.s === "cult", title: "Unexpected careers." },
+  { key: "odd", label: "Unexpected", test: (p) => p.s === "ideas" || p.s === "cult" || p.s === "acad", title: "Unexpected careers." },
   { key: "all", label: "Everyone", test: () => true, title: "McKinsey alumni." },
 ];
 
@@ -89,17 +114,17 @@ function CardFace({ p }: { p: Person }) {
           <div className="absolute inset-0 flex items-center justify-center font-display text-white/25" aria-hidden>
             <span className="alumni-initials">{initials}</span>
           </div>
-          {portrait(p) && <EditorialImage key={p.n} asset={portrait(p)!} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-[center_25%]" />}
+          {portrait(p) && <EditorialImage key={p.n} asset={portrait(p)!} alt="" className="absolute inset-0 h-full w-full object-cover object-[center_25%]" />}
           <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-1 p-1.5">
-            <span className="alumni-flag flag rounded-md bg-black/45 p-1 leading-none" aria-hidden>{flag(p.c)}</span>
-            {p.uni && <span className="alumni-unicorn rounded-full bg-white/95 px-1.5 py-0.5 font-mono font-medium uppercase tracking-wide text-black">Unicorn</span>}
+            {p.geography && <span className="alumni-flag flag rounded-md bg-black/45 p-1 leading-none" aria-hidden>{flag(p.geography.code)}</span>}
+            {p.uni && <span className="alumni-unicorn rounded-full bg-white/95 px-1.5 py-0.5 font-mono font-medium uppercase tracking-wide text-black">Unicorn history</span>}
           </div>
         </div>
         <div className="alumni-card-caption flex shrink-0 flex-col justify-center">
           <p className="alumni-field truncate font-mono uppercase tracking-wider text-white/85">{FIELDS[p.s]}</p>
           <p className="alumni-name font-display font-medium leading-[1.05] text-white">{p.n}</p>
           <div className="alumni-organization flex min-w-0 items-center">
-            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" width={250} className="alumni-logo shrink-0 rounded bg-white object-contain" />}
+            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" className="alumni-logo shrink-0 rounded bg-white object-contain" />}
             <span className="truncate font-medium text-white/90">{p.org}</span>
           </div>
         </div>
@@ -230,7 +255,7 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
 
       {here && (
         <div className="mx-auto w-full max-w-[640px] px-5 pb-5 pt-2 text-center" aria-live="polite">
-          <p className="text-[15px] font-light leading-snug text-muted-foreground" style={{ textWrap: "balance" }}>{here.role}</p>
+          <p className="text-[15px] font-light leading-snug text-muted-foreground" style={{ textWrap: "balance" }}>{here.role.title}</p>
           <div className="mt-3 flex items-center justify-center gap-3">
             <Button variant="outline" size="icon" className="h-11 w-11 rounded-full" aria-label="Previous person" disabled={cur === 0} onClick={() => glide(cur - 1)}><ChevronLeft className="h-5 w-5" /></Button>
             <Button className="h-11 rounded-full px-6 text-sm font-semibold" onClick={() => onOpen(here)}>View {here.last}</Button>
@@ -255,7 +280,7 @@ function Grid({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void 
           </h3>
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {g.people.map((p) => (
-              <button key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
+              <button key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role.title}`}
                 className="aspect-[1/1.36] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white motion-reduce:transition-none">
                 <CardFace p={p} />
               </button>
@@ -281,9 +306,10 @@ export default function App() {
   const lens = LENSES.find((l) => l.key === lensKey)!;
 
   const list = useMemo(() => {
-    const needle = q.trim().toLowerCase();
-    return PEOPLE.filter(lens.test)
-      .filter((p) => !needle || p.n.toLowerCase().includes(needle) || p.org.toLowerCase().includes(needle) || p.cn.toLowerCase().includes(needle))
+    const normalize = (text: string) => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+    const needle = normalize(q.trim());
+    return PEOPLE.filter(p => needle || lens.test(p))
+      .filter(p => !needle || [p.n, p.org, p.role.title, p.geography?.country ?? ""].some(text => normalize(text).includes(needle)))
       .sort(order);
   }, [lens, q]);
 
@@ -300,7 +326,7 @@ export default function App() {
         <header className="mx-auto w-full max-w-[1448px] px-5 pt-5 md:px-8 md:pt-8">
           <div className="rise flex items-start justify-between gap-4">
             <h1 className="font-display text-[clamp(1.75rem,4vw,2.75rem)] font-medium leading-[1.08]" style={{ textWrap: "balance" }}>
-              {lens.title} <span className="text-muted-foreground">{mode === "arc" ? (desktop ? "Drag or click a card." : "Swipe or tap a card.") : `${list.length} people.`}</span>
+              {q.trim() ? "Search results." : lens.title} <span className="text-muted-foreground">{mode === "arc" ? (desktop ? "Drag or click a card." : "Swipe or tap a card.") : `${list.length} people.`}</span>
             </h1>
             <div className="flex flex-none rounded-full border p-0.5" role="group" aria-label="Layout">
               {([["arc", GalleryHorizontal, "Arc"], ["grid", LayoutGrid, "Grid"]] as const).map(([m, Icon, label]) => (
@@ -311,12 +337,12 @@ export default function App() {
               ))}
             </div>
           </div>
-          <p className="rise mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground" style={{ animationDelay: "0.1s" }}>The McKinsey Diaspora · 150 alumni · 80 unicorns · 18 Fortune 500 chiefs</p>
+          <p className="rise mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground" style={{ animationDelay: "0.1s" }}>The McKinsey Diaspora · {profileCount} alumni · {countryCount} countries and territories · {portraitCount} portraits</p>
           <nav aria-label="Choose a deck" className="rise no-bar -mx-5 mt-4 flex gap-1.5 overflow-x-auto px-5 md:mx-0 md:px-0" style={{ animationDelay: "0.2s" }}>
             {LENSES.map((l) => {
-              const on = l.key === lensKey;
+              const on = !q.trim() && l.key === lensKey;
               return (
-                <button key={l.key} type="button" aria-pressed={on} onClick={() => setLensKey(l.key)}
+                <button key={l.key} type="button" aria-pressed={on} onClick={() => { setQ(""); setLensKey(l.key); }}
                   className={`flex h-11 flex-none items-center gap-2 whitespace-nowrap rounded-full border px-4 text-sm outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white ${on ? "border-foreground bg-foreground font-semibold text-background" : "text-muted-foreground hover:text-foreground"}`}>
                   {l.label}<span className="font-mono text-[11px] opacity-70">{count(l.test)}</span>
                 </button>
@@ -333,11 +359,8 @@ export default function App() {
 
         {mode === "grid" && (
           <footer className="mx-auto grid w-full max-w-[1280px] gap-2 border-t px-5 py-6 text-[13px] font-light text-muted-foreground md:px-8">
-            <p><b className="font-medium text-foreground">Method.</b> A selection of 150, not a census. Leaders were checked in December 2026 against Wikipedia biographies and press profiles. Founders, their offices and their years come from McKinsey's own 2023 list of alumni-founded unicorns. Valuations are the figures that list reported, mostly from 2021 to 2023, and many have changed since. This is a showcase and does not cover the firm's controversies. Selected cards use source-reviewed editorial portraits and organization logos; other cards retain abstract artwork. Logos identify organizations and do not imply endorsement.</p>
-            <p><b className="font-medium text-foreground">Sources.</b>{" "}
-              <a className="text-foreground underline" href="https://en.wikipedia.org/wiki/List_of_former_employees_of_McKinsey_%26_Company">Wikipedia's list of former McKinsey employees</a>;{" "}
-              <a className="text-foreground underline" href="https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/2023-09-2023-alumni-founded-unicorns">McKinsey's 2023 list of alumni-founded unicorns</a>;{" "}
-              <a className="text-foreground underline" href="https://fortune.com/2025/09/25/mckinsey-ceo-pipeline-fortune-500-global-500-consulting-ai">Fortune on the chief executive pipeline</a>. Independent of McKinsey &amp; Company.</p>
+            <p>Each profile links to evidence for McKinsey employment and the featured role. Country labels refer to the featured organization, project or jurisdiction. McKinsey office locations appear separately where documented.</p>
+            <p>The unicorn deck covers documented historical milestones. Figures are dated estimates, transaction prices or listing values. Logos identify organizations. Independent of McKinsey &amp; Company.</p>
           </footer>
         )}
       </div>
@@ -359,24 +382,46 @@ export default function App() {
                 <div className="alumni-profile-layout">
                   <div className="alumni-profile-photo" style={face(person)}>
                     <div className="alumni-profile-initials" aria-hidden="true">{person.n.split(/\s+/).slice(0,2).map(x=>x[0]).join("")}</div>
-                    {portrait(person) && <EditorialImage key={person.n} asset={portrait(person)!} alt={person.n} width={500} className="alumni-profile-image" />}
+                    {portrait(person) && <EditorialImage key={person.n} asset={portrait(person)!} alt={person.n} className="alumni-profile-image" />}
                   </div>
                   <div className="alumni-profile-copy">
                     <header className="space-y-2 text-left">
-                      <p className="flag text-2xl leading-none" aria-hidden>{flag(person.c)}</p>
+                      {person.geography && <p className="flag text-2xl leading-none" aria-hidden>{flag(person.geography.code)}</p>}
                       <ProfileDialog.Title className="font-display text-[clamp(26px,4vw,38px)] font-medium leading-[1.05]">{person.n}</ProfileDialog.Title>
-                      <ProfileDialog.Description className="text-[15px] leading-relaxed text-foreground/90">{person.role}</ProfileDialog.Description>
-                      {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} width={250} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
+                      <ProfileDialog.Description className="text-[15px] leading-relaxed text-foreground/90">{person.role.title}{person.role.organization ? ` · ${person.role.organization}` : ""}</ProfileDialog.Description>
+                      {logo(person) && <EditorialImage key={person.n} asset={logo(person)!} alt={person.org + " logo"} className="mt-2 h-10 max-w-[140px] rounded bg-white px-3 py-2 object-contain" />}
                     </header>
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal" style={{ color: `var(--${person.s})`, borderColor: `var(--${person.s})` }}>{FIELDS[person.s]}</Badge>
-                  <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal text-muted-foreground">{person.cn}</Badge>
-                  <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal text-muted-foreground">Left in the {person.dec}</Badge>
+                  <Badge variant="outline" className="rounded-full font-mono text-[11px] font-normal text-muted-foreground">Sources reviewed {formatDate(person.verification.date)}</Badge>
                 </div>
                 <dl className="mt-5 grid gap-4 text-[15px] font-light">
-                  {person.co && person.val && (<div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Built</dt><dd className="mt-1">{person.co}. {person.val}.</dd></div>)}
-                  <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">At the firm</dt><dd className="mt-1">{person.at}</dd></div>
-                  <div><dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Afterwards</dt><dd className="mt-1">{person.after}</dd></div>
+                  <div>
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">McKinsey affiliation</dt>
+                    <dd className="mt-1">
+                      {[person.affiliation.title ?? "Former employee", person.affiliation.offices?.join(", "), person.affiliation.periods?.map(formatPeriod).join(", ")].filter(Boolean).join(" · ")}
+                      <Citations sources={person.affiliation.sources} />
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">Featured role</dt>
+                    <dd className="mt-1">
+                      {person.role.status === "historical" && "Historical role"}
+                      {person.role.status === "founding" && "Founding role"}
+                      {person.role.status === "documented" && "Documented role"}
+                      {person.role.status === "as-reported" && `Reported ${formatDate(person.role.asOf!)}`}
+                      {person.role.start && ` · ${person.role.end ? formatPeriod({ start: person.role.start, end: person.role.end }) : person.role.start}`}
+                      <Citations sources={person.role.sources} />
+                    </dd>
+                  </div>
+                  {person.geography && <div>
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">{person.geography.basis}</dt>
+                    <dd className="mt-1">{person.geography.detail ?? person.geography.country}<Citations sources={person.geography.sources} /></dd>
+                  </div>}
+                  {(person.milestones ?? []).map(milestone => <div key={milestone.company + milestone.date}>
+                    <dt className="font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground">{milestone.kind}</dt>
+                    <dd className="mt-1">{milestone.company} · {milestone.figure} · {formatDate(milestone.date)}<Citations sources={milestone.sources} /></dd>
+                  </div>)}
                 </dl>
                 <MediaCredits p={person} />
                   </div>

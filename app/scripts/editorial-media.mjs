@@ -1,5 +1,6 @@
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
+import { createHash } from "node:crypto";
 
 const manifest = JSON.parse(await readFile("src/editorial-media.json", "utf8"));
 const out = resolve("artifacts");
@@ -10,7 +11,7 @@ const params = (url, query) => url + "?" + new URLSearchParams({format:"json", .
 async function request(url, binary = false) {
   if (!["en.wikipedia.org", "www.wikidata.org", "commons.wikimedia.org", "upload.wikimedia.org", "thumb.wikimedia.org"].includes(new URL(url).hostname)) throw Error("Unexpected host");
   for (let i=0;i<4;i++) {
-    const response = await fetch(url, {headers:{"User-Agent":agent}, signal:AbortSignal.timeout(30000),redirect:"error"});
+    const response = await fetch(url, {headers:{"User-Agent":agent,"Api-User-Agent":agent}, signal:AbortSignal.timeout(30000),redirect:"error"});
     if (response.ok) return binary ? response : response.json();
     if (![429,502,503,504].includes(response.status)) throw Error("HTTP " + response.status);
     await sleep(Math.max(1500*(2**i),Number(response.headers.get("retry-after")||0)*1000));
@@ -85,7 +86,7 @@ async function download() {
       const bytes=Buffer.from(await response.arrayBuffer());
       if(bytes.length>2000000)throw Error("Image too large");
       await writeFile(resolve(cache,filename),JSON.stringify({data:"data:"+mime+";base64,"+bytes.toString("base64")})+"\n");
-      results.push({file:asset.file,status:"cached",bytes:bytes.length,metadata:info});
+      results.push({file:asset.file,status:"cached",bytes:bytes.length,sha256:createHash("sha256").update(bytes).digest("hex"),metadata:info});
     }catch(e){results.push({file:asset.file,status:"failed",error:String(e)});}
     await sleep(400);
   }
