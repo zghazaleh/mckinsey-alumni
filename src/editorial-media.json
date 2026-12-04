@@ -13,6 +13,12 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04"
     },
+    "2": {
+      "file": "Bobby Jindal's official congressional portrait.jpg",
+      "credit": "United States Congress",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
     "3": {
       "file": "Tom Cotton official Senate photo.jpg",
       "credit": "U.S. Senate Photo Office",
@@ -31,11 +37,31 @@
       "license": "Public domain (US government)",
       "reviewed": "2026-12-04"
     },
+    "7": {
+      "file": "Senator Dave McCormick, 119th Congress portrait.jpg",
+      "credit": "U.S. Senate Photography Service",
+      "license": "Public domain (US government)",
+      "reviewed": "2026-12-04"
+    },
     "10": {
       "file": "William Hague (2010).jpg",
       "credit": "Rob Hunt / Foreign, Commonwealth and Development Office",
       "license": "Open Government Licence 3.0",
       "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "reviewed": "2026-12-04"
+    },
+    "11": {
+      "file": "Official portrait of Toshimitsu Motegi 2024.jpg",
+      "credit": "Ministry of Foreign Affairs of Japan (MOFA)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "reviewed": "2026-12-04"
+    },
+    "13": {
+      "file": "Hoekstra EC Portrait 2024.jpg",
+      "credit": "European Commission Audiovisual Service; © European Union, 2024",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "reviewed": "2026-12-04"
     },
     "17": {
@@ -80,9 +106,23 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
       "reviewed": "2026-12-04"
     },
+    "62": {
+      "file": "Anand Giridharadas - PopTech 2011 - Camden Maine USA.jpg",
+      "credit": "Thatcher Cook / PopTech",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "reviewed": "2026-12-04"
+    },
     "63": {
       "file": "Mohsin Hamid reading, Brooklyn.jpg",
       "credit": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "reviewed": "2026-12-04"
+    },
+    "64": {
+      "file": "Lisa Joy by Gage Skidmore.jpg",
+      "credit": "Gage Skidmore",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
       "reviewed": "2026-12-04"
@@ -169,7 +209,7 @@
       "organization": "Governor of Louisiana",
       "portraitQuery": "Bobby Jindal",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -214,7 +254,7 @@
       "organization": "US Senator",
       "portraitQuery": "Dave McCormick",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -250,7 +290,7 @@
       "organization": "Foreign Minister, Japan",
       "portraitQuery": "Toshimitsu Motegi",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -268,7 +308,7 @@
       "organization": "EU Commissioner",
       "portraitQuery": "Wopke Hoekstra",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -709,7 +749,7 @@
       "organization": "Winners Take All",
       "portraitQuery": "Anand Giridharadas",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
@@ -727,7 +767,7 @@
       "organization": "Westworld",
       "portraitQuery": "Lisa Joy",
       "logoQuery": null,
-      "portraitStatus": "pending",
+      "portraitStatus": "source-reviewed",
       "logoStatus": "not-assigned"
     },
     {
