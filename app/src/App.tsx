@@ -79,22 +79,28 @@ function face(p: Person): React.CSSProperties {
   };
 }
 
-function CardFace({ p, big }: { p: Person; big?: boolean }) {
+function CardFace({ p }: { p: Person }) {
+  const initials = p.n.trim().split(/\s+/).map(part => part[0]).filter(Boolean).slice(0, 2).join("");
   return (
-    <div className="relative h-full w-full overflow-hidden rounded-2xl" style={face(p)}>
-      {portrait(p) && <EditorialImage key={p.n} asset={portrait(p)!} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-top" />}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-black/15" />
-      <div className="absolute inset-0 flex flex-col justify-between p-4">
-        <div className="flex items-start justify-between">
-          <span className={`flag leading-none ${big ? "text-4xl" : "text-3xl"}`} aria-hidden>{flag(p.c)}</span>
-          {p.uni && <span className="rounded-full bg-white/90 px-2 py-1 font-mono text-[10px] font-medium uppercase tracking-wider text-black">Unicorn</span>}
+    <div className="alumni-card pointer-events-none relative h-full w-full overflow-hidden rounded-2xl text-left" style={face(p)}>
+      <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-white/10" />
+      <div className="alumni-card-inner relative flex h-full w-full min-h-0 flex-col">
+        <div className="alumni-portrait relative min-h-0 flex-1 overflow-hidden rounded-xl bg-black/20">
+          <div className="absolute inset-0 flex items-center justify-center font-display text-white/25" aria-hidden>
+            <span className="alumni-initials">{initials}</span>
+          </div>
+          {portrait(p) && <EditorialImage key={p.n} asset={portrait(p)!} alt="" width={500} className="absolute inset-0 h-full w-full object-cover object-[center_25%]" />}
+          <div className="absolute inset-x-0 top-0 flex items-start justify-between gap-1 p-1.5">
+            <span className="alumni-flag flag rounded-md bg-black/45 p-1 leading-none" aria-hidden>{flag(p.c)}</span>
+            {p.uni && <span className="alumni-unicorn rounded-full bg-white/95 px-1.5 py-0.5 font-mono font-medium uppercase tracking-wide text-black">Unicorn</span>}
+          </div>
         </div>
-        <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-white/75">{FIELDS[p.s]}</p>
-          <p className={`font-display mt-1 font-medium leading-[1.02] text-white ${big ? "text-[30px]" : "text-[24px]"}`} style={{ textWrap: "balance" }}>{p.n}</p>
-          <div className="mt-1.5 flex items-center gap-2">
-            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" width={250} className="h-6 max-w-[82px] shrink-0 rounded bg-white px-1.5 py-1 object-contain" />}
-            <p className="truncate text-[14px] font-light text-white/90">{p.org}</p>
+        <div className="alumni-card-caption flex shrink-0 flex-col justify-center">
+          <p className="alumni-field truncate font-mono uppercase tracking-wider text-white/85">{FIELDS[p.s]}</p>
+          <p className="alumni-name font-display font-medium leading-[1.05] text-white">{p.n}</p>
+          <div className="alumni-organization flex min-w-0 items-center">
+            {logo(p) && <EditorialImage key={p.n} asset={logo(p)!} alt="" width={250} className="alumni-logo shrink-0 rounded bg-white object-contain" />}
+            <span className="truncate font-medium text-white/90">{p.org}</span>
           </div>
         </div>
       </div>
@@ -110,7 +116,8 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
   const [hh, setHh] = useState(480);
   const posRef = useRef(0);
   const anim = useRef(0);
-  const drag = useRef<{ x: number; p: number; moved: boolean; t: number; lx: number; v: number } | null>(null);
+  const drag = useRef<{ id: number; x: number; y: number; p: number; moved: boolean; t: number; lx: number; v: number } | null>(null);
+  const suppressClick = useRef(false);
   const wheelT = useRef(0);
   const max = Math.max(items.length - 1, 0);
   const reduce = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -132,7 +139,8 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
     anim.current = requestAnimationFrame(tick);
   }, [max, reduce, set]);
 
-  useEffect(() => { cancelAnimationFrame(anim.current); set(0); }, [items, set]);
+  useEffect(() => { cancelAnimationFrame(anim.current); window.clearTimeout(wheelT.current); drag.current = null; suppressClick.current = false; set(0); }, [items, set]);
+  useEffect(() => () => { cancelAnimationFrame(anim.current); window.clearTimeout(wheelT.current); }, []);
   useEffect(() => {
     const el = stage.current; if (!el) return;
     const ro = new ResizeObserver(() => { setW(el.clientWidth); setHh(el.clientHeight); }); ro.observe(el); setW(el.clientWidth); setHh(el.clientHeight);
@@ -145,29 +153,42 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
       wheelT.current = window.setTimeout(() => glide(posRef.current), 130);
     };
     el.addEventListener("wheel", onWheel, { passive: false });
-    return () => { ro.disconnect(); el.removeEventListener("wheel", onWheel); };
+    return () => { ro.disconnect(); el.removeEventListener("wheel", onWheel); window.clearTimeout(wheelT.current); };
   }, [glide, max, set]);
 
   const down = (e: React.PointerEvent) => {
+    if (!e.isPrimary || e.button !== 0) return;
+    suppressClick.current = false;
     cancelAnimationFrame(anim.current);
-    drag.current = { x: e.clientX, p: posRef.current, moved: false, t: performance.now(), lx: e.clientX, v: 0 };
+    window.clearTimeout(wheelT.current);
+    drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, p: posRef.current, moved: false, t: performance.now(), lx: e.clientX, v: 0 };
   };
   const move = (e: React.PointerEvent) => {
-    const d = drag.current; if (!d) return;
-    const dx = e.clientX - d.x;
-    if (!d.moved && Math.abs(dx) > 6) { d.moved = true; stage.current?.setPointerCapture(e.pointerId); }
-    if (!d.moved) return;
+    const d = drag.current; if (!d || d.id !== e.pointerId) return;
+    const dx = e.clientX - d.x, dy = e.clientY - d.y;
+    if (!d.moved) {
+      if (Math.abs(dy) > 9 && Math.abs(dy) > Math.abs(dx)) { suppressClick.current = true; drag.current = null; glide(posRef.current); return; }
+      if (Math.abs(dx) <= 9 || Math.abs(dx) < Math.abs(dy)) return;
+      d.moved = true;
+      suppressClick.current = true;
+      stage.current?.setPointerCapture(e.pointerId);
+    }
     const now = performance.now();
     d.v = (e.clientX - d.lx) / Math.max(now - d.t, 1); d.lx = e.clientX; d.t = now;
     set(Math.max(-0.4, Math.min(max + 0.4, d.p - dx / gap)));
   };
   const up = (e: React.PointerEvent) => {
-    const d = drag.current; drag.current = null; if (!d) return;
-    if (d.moved) { glide(posRef.current - d.v * 2.2); return; }
-    const el = (e.target as HTMLElement).closest("[data-i]") as HTMLElement | null;
-    if (!el) return;
-    const i = Number(el.dataset.i);
-    if (i === Math.round(posRef.current)) onOpen(items[i]); else glide(i);
+    const d = drag.current; if (!d || d.id !== e.pointerId) return;
+    drag.current = null;
+    if (d.moved) { suppressClick.current = true; glide(posRef.current - (performance.now() - d.t < 100 ? d.v * 2.2 : 0)); }
+  };
+  const cancel = () => { if (drag.current) { suppressClick.current = true; drag.current = null; glide(posRef.current); } };
+  const activate = (e: React.MouseEvent<HTMLButtonElement>, i: number) => {
+    // Native click also covers keyboard and assistive technology; suppress only pointer clicks after a swipe.
+    if (e.detail !== 0 && suppressClick.current) { e.preventDefault(); return; }
+    suppressClick.current = false;
+    glide(i);
+    onOpen(items[i]);
   };
 
   const cur = Math.max(0, Math.min(max, Math.round(pos)));
@@ -180,23 +201,23 @@ function Arc({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void }
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div ref={stage} role="group" aria-roledescription="carousel" aria-label="Alumni cards" tabIndex={0}
-        onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={() => { drag.current = null; glide(posRef.current); }}
-        onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); glide(cur + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); glide(cur - 1); } if (e.key === "Enter" && here) onOpen(here); }}
+        onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={cancel} onLostPointerCapture={cancel} onPointerLeave={() => { if (drag.current && !drag.current.moved) cancel(); }} onDragStart={(e) => e.preventDefault()}
+        onKeyDown={(e) => { if (e.key === "ArrowRight") { e.preventDefault(); glide(cur + 1); } if (e.key === "ArrowLeft") { e.preventDefault(); glide(cur - 1); } if ((e.key === "Enter" || e.key === " ") && e.target === e.currentTarget && here) { e.preventDefault(); onOpen(here); } }}
         className="relative min-h-0 flex-1 cursor-grab select-none overflow-hidden outline-none active:cursor-grabbing focus-visible:ring-1 focus-visible:ring-white/40"
         style={{ touchAction: "pan-y", minHeight: 300 }}>
         {idx.map((i) => {
           const d = i - pos, a = d * stepA, x = R * Math.sin(a), y = R * (1 - Math.cos(a)), near = Math.abs(d) < 0.5;
           return (
-            <div key={items[i].id} data-i={i}
-              className="absolute left-1/2 will-change-transform"
+            <button key={items[i].id} data-i={i} type="button" aria-label={`View profile: ${items[i].n}`} tabIndex={near ? 0 : -1} onClick={(e) => activate(e, i)}
+              className="absolute left-1/2 cursor-pointer rounded-2xl border-0 bg-transparent p-0 text-left outline-none will-change-transform focus-visible:ring-2 focus-visible:ring-white"
               style={{
                 width: cardW, height: cardH, marginLeft: -cardW / 2, top: topY,
                 transform: `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0) rotate(${a.toFixed(4)}rad) scale(${(1 - Math.min(Math.abs(d), 2) * 0.05).toFixed(3)})`,
-                opacity: Math.max(0, 1 - Math.max(Math.abs(d) - 2.2, 0) * 0.7), zIndex: 100 - Math.round(Math.abs(d) * 10),
+                opacity: Math.max(0, 1 - Math.max(Math.abs(d) - 2.2, 0) * 0.7), pointerEvents: Math.abs(d) > 3.4 ? "none" : "auto", zIndex: 100 - Math.round(Math.abs(d) * 10),
                 boxShadow: near ? "0 30px 60px -20px rgba(0,0,0,0.8)" : "0 18px 36px -18px rgba(0,0,0,0.7)", borderRadius: 16,
               }}>
-              <CardFace p={items[i]} big={w >= 640} />
-            </div>
+              <CardFace p={items[i]} />
+            </button>
           );
         })}
       </div>
@@ -229,7 +250,7 @@ function Grid({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void 
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {g.people.map((p) => (
               <button key={p.id} type="button" onClick={() => onOpen(p)} aria-label={`${p.n}, ${p.role}`}
-                className="aspect-[1/1.25] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white motion-reduce:transition-none">
+                className="aspect-[1/1.36] min-w-0 rounded-2xl text-left outline-none transition-transform hover:-translate-y-1 focus-visible:ring-2 focus-visible:ring-white motion-reduce:transition-none">
                 <CardFace p={p} />
               </button>
             ))}
@@ -269,7 +290,7 @@ export default function App() {
         <header className="mx-auto w-full max-w-[1448px] px-5 pt-5 md:px-8 md:pt-8">
           <div className="rise flex items-start justify-between gap-4">
             <h1 className="font-display text-[clamp(1.75rem,4vw,2.75rem)] font-medium leading-[1.08]" style={{ textWrap: "balance" }}>
-              {lens.title} <span className="text-muted-foreground">{mode === "arc" ? (desktop ? "Scroll or drag." : "Swipe to browse.") : `${list.length} people.`}</span>
+              {lens.title} <span className="text-muted-foreground">{mode === "arc" ? (desktop ? "Drag or click a card." : "Swipe or tap a card.") : `${list.length} people.`}</span>
             </h1>
             <div className="flex flex-none rounded-full border p-0.5" role="group" aria-label="Layout">
               {([["arc", GalleryHorizontal, "Arc"], ["grid", LayoutGrid, "Grid"]] as const).map(([m, Icon, label]) => (
