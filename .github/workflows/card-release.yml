@@ -1,0 +1,57 @@
+name: Card release validation
+on:
+  push:
+    branches: ['release/card-interaction-and-media']
+permissions:
+  contents: read
+concurrency:
+  group: card-release-validation
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --global pnpm@10
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test:media
+      - run: pnpm build
+      - run: node scripts/standalone.mjs
+      - run: |
+          npm install --prefix "$RUNNER_TEMP/gallery-browser" playwright
+          "$RUNNER_TEMP/gallery-browser/node_modules/.bin/playwright" install chromium --with-deps
+      - run: |
+          python3 -m http.server 4173 --directory artifacts > /tmp/gallery-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:4173/gallery.html -o /dev/null && break; sleep 1; done
+          PLAYWRIGHT_ROOT="$RUNNER_TEMP/gallery-browser" node scripts/browser-test.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: card-release-preview
+          path: app/artifacts/
+          if-no-files-found: warn
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/commons-secondary.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: commons-secondary-candidates
+          path: app/artifacts/commons-secondary-candidates.json
+          if-no-files-found: warn
