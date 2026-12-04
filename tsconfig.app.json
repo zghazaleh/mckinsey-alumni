@@ -30,6 +30,7 @@
     "resolveJsonModule": true
   },
   "include": [
-    "src"
+    "src/main.tsx",
+    "src/vite-env.d.ts"
   ]
 }
