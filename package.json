@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "media:discover": "node scripts/editorial-media.mjs discover",
+    "media:download": "node scripts/editorial-media.mjs download",
+    "test:media": "node --test scripts/editorial-media.test.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.10",
