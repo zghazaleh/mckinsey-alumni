@@ -1,0 +1,65 @@
+name: Stage approved imagery release
+on:
+  push:
+    branches: ['feature/portraits-and-logos']
+    paths: ['.github/workflows/stage-imagery-release.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: '7e7d4033d039ee0ad57241d89c3c9609581372cf'
+          path: source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 'main'
+          path: release
+      - uses: actions/download-artifact@v4
+        with:
+          name: gallery-with-reviewed-media
+          run-id: '47345961393'
+          github-token: ${{ github.token }}
+          path: approved
+      - name: Validate artifact and stage release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C release rev-parse HEAD)" = "a2a3f3b4a998f5f0225cf60c45754c23e0c8a026"
+          python - <<'PY'
+          import json, pathlib, re
+          root=pathlib.Path('approved')
+          report=json.loads((root/'artifacts/media-download-report.json').read_text())
+          assert len(report)==91 and all(x['status']=='cached' for x in report)
+          html=(root/'artifacts/gallery.html').read_text()
+          assert len(re.findall('data:image/',html))==91
+          assert not re.search(r'<script[^>]+src=',html)
+          assert 'The McKinsey Diaspora' in html
+          PY
+          cp source/src/App.tsx source/src/editorial-media.json release/app/src/
+          cp source/package.json source/tsconfig.app.json release/app/
+          mkdir -p release/app/scripts release/app/src/media-cache
+          cp source/scripts/*.mjs release/app/scripts/
+          cp approved/src/media-cache/*.json release/app/src/media-cache/
+          cp approved/artifacts/gallery.html release/index.html
+          cp approved/artifacts/gallery.html release/docs/index.html
+          cp approved/artifacts/media-download-report.json release/app/media-download-report.json
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('release/README.md')
+          s=p.read_text()
+          s=s.replace('Card artwork is generated. No photographs or company logos are used. Independent of McKinsey & Company.', 'The gallery includes 48 sourced portraits and 43 organization logos, with credits and fallback artwork. Logos identify organizations and do not imply endorsement. Independent of McKinsey & Company.')
+          s+='\n## Editorial imagery\n\nThe reviewed registry is in `app/src/editorial-media.json`; cached image assets are bundled in the standalone build. The download report records source and license metadata. Run `cd app && pnpm test:media` to validate the registry. The remaining profiles retain abstract artwork.\n'
+          p.write_text(s)
+          PY
+          cd release
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add index.html docs/index.html README.md app
+          git commit -m 'Publish sourced portraits and logos in the existing public gallery'
+          git push origin HEAD:refs/heads/release/imagery-20261204
