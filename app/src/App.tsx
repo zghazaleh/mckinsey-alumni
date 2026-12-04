@@ -77,11 +77,16 @@ const FIELDS: Record<string, string> = {
 const FIELD_KEYS = Object.keys(FIELDS);
 const flag = (c: string) => String.fromCodePoint(...[...c].map((ch) => 127397 + ch.charCodeAt(0)));
 const count = (f: (p: Person) => boolean) => PEOPLE.filter(f).length;
+const isEntrepreneur = (p: Person) => p.s === "found";
+const isUnicornFounder = (p: Person) => isEntrepreneur(p) && p.uni;
+const ENTREPRENEUR_FILTERS = [
+  { key: "all", label: "All entrepreneurs", count: count(isEntrepreneur) },
+  { key: "unicorn", label: "Unicorn founders", count: count(isUnicornFounder) },
+] as const;
 
 type Lens = { key: string; label: string; test: (p: Person) => boolean; title: string };
 const LENSES: Lens[] = [
-  { key: "uni", label: "Unicorn founders", test: (p) => p.uni, title: "Unicorn founders." },
-  { key: "found", label: "Entrepreneurs", test: (p) => p.s === "found", title: "Entrepreneurs." },
+  { key: "found", label: "Entrepreneurs", test: isEntrepreneur, title: "Entrepreneurs." },
   { key: "gov", label: "Governments", test: (p) => p.s === "pol", title: "Governments." },
   { key: "biz", label: "Corner offices", test: (p) => p.s === "corp" || p.s === "fin", title: "Corner offices." },
   { key: "odd", label: "Unexpected", test: (p) => p.s === "ideas" || p.s === "cult" || p.s === "acad", title: "Unexpected careers." },
@@ -299,7 +304,8 @@ function Grid({ items, onOpen }: { items: Person[]; onOpen: (p: Person) => void 
 }
 
 export default function App() {
-  const [lensKey, setLensKey] = useState("uni");
+  const [lensKey, setLensKey] = useState("found");
+  const [entrepreneurFilter, setEntrepreneurFilter] = useState<"all" | "unicorn">("all");
   const [mode, setMode] = useState<"arc" | "grid">("arc");
   const [q, setQ] = useState("");
   const [sel, setSel] = useState<number | null>(null);
@@ -309,14 +315,17 @@ export default function App() {
     m.addEventListener("change", on); return () => m.removeEventListener("change", on);
   }, []);
   const lens = LENSES.find((l) => l.key === lensKey)!;
+  const searching = q.trim().length > 0;
+  const inEntrepreneurs = lensKey === "found" && !searching;
+  const onlyUnicorns = inEntrepreneurs && entrepreneurFilter === "unicorn";
 
   const list = useMemo(() => {
     const normalize = (text: string) => text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
     const needle = normalize(q.trim());
-    return PEOPLE.filter(p => needle || lens.test(p))
+    return PEOPLE.filter(p => needle || (lens.test(p) && (!onlyUnicorns || isUnicornFounder(p))))
       .filter(p => !needle || [p.n, p.org, p.role.title, p.geography?.country ?? ""].some(text => normalize(text).includes(needle)))
       .sort(order);
-  }, [lens, q]);
+  }, [lens, onlyUnicorns, q]);
 
   const person = sel === null ? null : PEOPLE.find((p) => p.id === sel) ?? null;
   const returnFocus = useRef<HTMLElement | null>(null);
@@ -331,7 +340,7 @@ export default function App() {
         <header className="mx-auto w-full max-w-[1448px] px-5 pt-5 md:px-8 md:pt-8">
           <div className="rise flex items-start justify-between gap-4">
             <h1 className="font-display text-[clamp(1.75rem,4vw,2.75rem)] font-medium leading-[1.08]" style={{ textWrap: "balance" }}>
-              {q.trim() ? "Search results." : lens.title} <span className="text-muted-foreground">{mode === "arc" ? (desktop ? "Drag or click a card." : "Swipe or tap a card.") : `${list.length} people.`}</span>
+              {searching ? "Search results." : lens.title} <span className="text-muted-foreground">{mode === "arc" ? (desktop ? "Drag or click a card." : "Swipe or tap a card.") : `${list.length} people.`}</span>
             </h1>
             <div className="flex flex-none rounded-full border p-0.5" role="group" aria-label="Layout">
               {([["arc", GalleryHorizontal, "Arc"], ["grid", LayoutGrid, "Grid"]] as const).map(([m, Icon, label]) => (
@@ -345,7 +354,7 @@ export default function App() {
           <p className="rise mt-2 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground" style={{ animationDelay: "0.1s" }}>Alumni · {profileCount} profiles · {countryCount} countries and territories · {portraitCount} portraits</p>
           <nav aria-label="Choose a deck" className="rise no-bar -mx-5 mt-4 flex gap-1.5 overflow-x-auto px-5 md:mx-0 md:px-0" style={{ animationDelay: "0.2s" }}>
             {LENSES.map((l) => {
-              const on = !q.trim() && l.key === lensKey;
+              const on = !searching && l.key === lensKey;
               return (
                 <button key={l.key} type="button" aria-pressed={on} onClick={() => { setQ(""); setLensKey(l.key); }}
                   className={`flex h-11 flex-none items-center gap-2 whitespace-nowrap rounded-full border px-4 text-sm outline-none transition-colors focus-visible:ring-2 focus-visible:ring-white ${on ? "border-foreground bg-foreground font-semibold text-background" : "text-muted-foreground hover:text-foreground"}`}>
@@ -358,6 +367,16 @@ export default function App() {
               <Input id="search" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name, company, country" aria-label="Search by name, company or country" autoComplete="off" className="h-11 w-56 rounded-full bg-transparent pl-10" />
             </div>
           </nav>
+          {inEntrepreneurs && (
+            <div role="group" aria-label="Entrepreneur filters" className="mt-3 flex flex-wrap gap-1.5">
+              {ENTREPRENEUR_FILTERS.map(({ key, label, count }) => (
+                <button key={key} type="button" aria-pressed={entrepreneurFilter === key} onClick={() => setEntrepreneurFilter(key)}
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full border px-3 text-sm text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-white aria-pressed:border-foreground/50 aria-pressed:bg-foreground/10 aria-pressed:text-foreground md:min-h-9">
+                  {label}<span className="font-mono text-[11px] opacity-70">{count}</span>
+                </button>
+              ))}
+            </div>
+          )}
         </header>
 
         {mode === "arc" ? <Arc items={list} onOpen={open} /> : <Grid items={list} onOpen={open} />}
@@ -365,7 +384,7 @@ export default function App() {
         {mode === "grid" && (
           <footer className="mx-auto grid w-full max-w-[1280px] gap-2 border-t px-5 py-6 text-[13px] font-light text-muted-foreground md:px-8">
             <p>Each profile links to evidence for McKinsey employment and the featured role. Country labels refer to the featured organization, project or jurisdiction. McKinsey office locations appear separately where documented.</p>
-            <p>The unicorn deck covers documented historical milestones. Figures are dated estimates, transaction prices or listing values. Logos identify organizations. Independent of McKinsey &amp; Company.</p>
+            <p>The Unicorn founders filter covers documented historical milestones. Figures are dated estimates, transaction prices or listing values. Logos identify organizations. Independent of McKinsey &amp; Company.</p>
           </footer>
         )}
       </div>
